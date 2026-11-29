@@ -1,70 +1,64 @@
 {
-  "updatedAt": "2026-11-28T04:49:03.367Z",
-  "articleCount": 45,
-  "editorNote": "최근 24시간 기사 중 동일 보도와 단순 부고·스포츠·지역 봉사성 기사는 통합하거나 주요 이슈에서 제외했습니다. 금융시장 변수는 기사 제목에서 확인되는 고금리와 대출 건전성 흐름만 반영했습니다.",
+  "updatedAt": "2026-11-29T03:51:30.513Z",
+  "articleCount": 32,
+  "editorNote": "최근 24시간 기사 중 동일한 감독 이슈와 실손보험·AI 관련 보도를 하나의 이슈로 통합했으며, 기사 제목과 메타데이터에 확인되는 내용만 반영했습니다.",
   "keywords": [
-    "고금리",
-    "대출 연체율",
-    "보험계약대출",
-    "실손·암보험 개편",
-    "AI 보험서비스"
+    "실손보험",
+    "금융당국 판매행위 점검",
+    "보험사 자본확충",
+    "AI·인슈어테크",
+    "건강보험 보장 확대"
   ],
-  "marketSummary": "고금리와 대출 연체 상승이 취약 차주와 보험사 대출 건전성에 부담을 주는 가운데, 보험업계는 보장 범위·가입조건을 조정한 상품과 디지털 보험서비스 경쟁을 확대하는 흐름입니다.",
+  "marketSummary": "미국 지역은행 파산과 예금보험기금 손실 전망이 금융시장 불안을 보여주는 가운데, 국내 보험사들은 금리 부담 속에서 후순위채 발행을 통한 연말 자본확충에 나서는 흐름입니다.",
   "marketContext": [
     {
-      "label": "고금리·차주 신용위험",
-      "summary": "고금리 여파로 중소기업 대출 연체율이 두 배로 올랐다는 보도와 보험계약대출 잔액 증가가 함께 제기됐습니다. 차주의 자금 부담과 보험계약대출 수요 증가는 보험사의 대출자산과 건전성 관리에 연결되는 변수입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tTHA5N3M4RUFyd0lTWVRRSXpybER0SGxqQ3YtMkt6NnkwSjBRNDBBcW8xMC1lTGpvN09lSm5rcnFCWnc0SlJhemQ1a29OQnZFWjlDLW9R?oc=5",
-      "source": "중앙일보"
+      "label": "금리 부담과 보험사 후순위채",
+      "summary": "금리 부담에도 보험사들이 후순위채를 다시 발행하며 연말 자본확충에 나선다는 보도가 나왔습니다. 금리 여건은 보험사의 자본조달 부담과 건전성 관리에 연결되는 변수로 제시됩니다.",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hUVNMT01TZ3ZvNXpkZWRhdlZ5cVV0ZXRXN3R5TWhpRlRvZDJja2JINjZQdlBZZDE5Q2NGbDVRS2gxQktETVlfMUVtSWFKeTJVVTFxUmZlZnBJN03SAWBBVV95cUxPSzRXejM4RHVFR0VCMlJSOWgtSXFhXzJyYzFPN3BBQmROUWtkVExvYmFUdHk2dGNaUVFnZTNFdzR0LU13U3pOMlJBQ1BUSUdZTEV4QUFzc0hEZXpPYlA4V0Q?oc=5",
+      "source": "연합뉴스"
     },
     {
-      "label": "보험사 대출 연체율",
-      "summary": "보험사 대출 잔액은 2조1000억원 줄었지만 연체율은 1.27%로 상승했다는 보도가 나왔습니다. 대출 규모 축소만으로는 건전성 부담이 해소되지 않을 수 있어 보험사의 자산운용과 리스크 관리가 주목됩니다.",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yOXBTZ0g1RjFXYjhONkpjRzA0N0xlcXpUMk9Hd2hWbjdwVHVxZF9mWTZObVl6UnllaC1xd1ZFRzJUUVB6Ym5qdDVRS0ZmZTFwalVOUkVuSFRZNDlDWnY1RGtWOWtIYTRpUURB?oc=5",
-      "source": "한국보험신문"
-    },
-    {
-      "label": "보험계약대출",
-      "summary": "고금리 상황에서 보험계약대출 잔액이 3조원 늘었다는 보도가 제시됐습니다. 보험계약대출 증가는 가입자의 유동성 확보와 보험사의 대출자산 관리가 맞물리는 지점입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tTHA5N3M4RUFyd0lTWVRRSXpybER0SGxqQ3YtMkt6NnkwSjBRNDBBcW8xMC1lTGpvN09lSm5rcnFCWnc0SlJhemQ1a29OQnZFWjlDLW9R?oc=5",
-      "source": "중앙일보"
+      "label": "미국 지역은행 파산과 예금보험기금",
+      "summary": "미국에서 7조8000억원 규모의 지역은행 파산이 발생했고, 예금보험기금의 2조4000억원 손실이 전망된다는 보도가 나왔습니다. 이는 금융시장 위험과 보험 관련 기금 손실 가능성을 함께 보여주는 변수입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WQmNFRlp3WFlCVVVrTEVtRmNLbFE5cnNiMlc3bU5Gb2EzY3dhTHU2azRRcGVmQVB1alNwUmQ0X3EwczVYcFN5OVFiMHJHcGN4LV9VamRMdWJHVHUxVjZF?oc=5",
+      "source": "조세일보"
     }
   ],
   "issues": [
     {
-      "tag": "건전성",
-      "title": "고금리 속 대출 연체 상승…보험계약대출도 증가",
-      "summary": "중소기업 대출 연체율이 두 배로 상승하고 보험계약대출 잔액은 3조원 늘었다는 보도가 나왔으며, 보험사 대출은 잔액 감소에도 연체율이 1.27%로 올랐다는 보도가 이어졌습니다. 고금리와 차주 상환 부담이 보험사의 대출 건전성과 계약자 유동성 수요를 동시에 자극하는 흐름으로 읽힙니다.",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tTHA5N3M4RUFyd0lTWVRRSXpybER0SGxqQ3YtMkt6NnkwSjBRNDBBcW8xMC1lTGpvN09lSm5rcnFCWnc0SlJhemQ1a29OQnZFWjlDLW9R?oc=5",
-      "source": "중앙일보·한국보험신문·서울파이낸스"
+      "tag": "금융당국·판매행위",
+      "title": "금감원, ELS·PB 영업과 실손보험 부당승환 집중 점검",
+      "summary": "금융감독원이 ELS와 PB 영업행태를 점검하고, 국내주식 연계 ELS와 실손보험 부당승환을 집중 관리한다는 보도가 나왔습니다. 단기성과를 좇는 PB 영업에 대한 가이드라인 추진도 거론되며 금융상품 판매 과정의 소비자 보호가 핵심 쟁점으로 부상했습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNOVN4bXRHX29Xamp0eXQ1T1pqeHRwcEpHcEpDNlhHRG1icGRnSWNYZGtQZl85WmJjNWJHV1JLNHJVc1lmcmNCdFk2YWFDckgxZC1yV0VLdmhRZVZwaUhKWE5RY1BhY1F1WWJCYWxHYmZTY3BMOFFfNXl0c2xTcUd4YkpQZ1kxQldhSG42RHktaTJ0TFU4ckVwdUpLbFBvT1RTdk5nUFBaaWJxSE13N2tOTWl6cUJPUDYxQ2xaWmg3NDlSMGplLWJuMGpZbzI1UUtkNjYxb0FPb3VqZ1R2YlBZSXVRcFJ2X194WV84VURxTXUtb1BFQWVrZHc4aWxlUmp4Nnc?oc=5",
+      "source": "데일리안·마켓인·뉴시스"
     },
     {
-      "tag": "상품·가격",
-      "title": "실손·암보험 중심으로 보장과 가입조건 재편",
-      "summary": "5세대 실손보험이 보험료 부담 완화와 건강보험 정상화를 내세우고, 생명보험사들은 암 이력자 가입과 치료비 보장을 반영한 암보험을 내놓거나 상품을 손질하고 있습니다. 설계사 수수료 변화와 유병자·암 이력자 대상 가입조건 조정이 향후 보험료와 상품 선택에 영향을 줄 핵심 쟁점으로 제시됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yNWxOS0E2VFpFLWcybk5jdkVUMjlsSzZRZG5uNlMwNktVSnkwUXRfQXNpZ2Zldy02T00xUEp3SGktOHJGeUh5V0djY1NBYXBtNWpPT05uU2ZORmxlSzRJQg?oc=5",
-      "source": "뉴스1"
+      "tag": "자본·건전성",
+      "title": "금리 부담 속 보험사 후순위채 발행 재개, 연말 자본확충",
+      "summary": "보험사들이 금리 부담에도 후순위채를 다시 발행하며 연말 자본확충에 나선다는 보도가 나왔습니다. 조달 비용 부담과 자본확충 필요성이 동시에 부각되면서 보험사의 건전성 관리가 주요 경영 과제로 제시됐습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hUVNMT01TZ3ZvNXpkZWRhdlZ5cVV0ZXRXN3R5TWhpRlRvZDJja2JINjZQdlBZZDE5Q2NGbDVRS2gxQktETVlfMUVtSWFKeTJVVTFxUmZlZnBJN03SAWBBVV95cUxPSzRXejM4RHVFR0VCMlJSOWgtSXFhXzJyYzFPN3BBQmROUWtkVExvYmFUdHk2dGNaUVFnZTNFdzR0LU13U3pOMlJBQ1BUSUdZTEV4QUFzc0hEZXpPYlA4V0Q?oc=5",
+      "source": "연합뉴스"
     },
     {
-      "tag": "자동차보험",
-      "title": "차량 수리비·손해율이 손보사 실적 변수로 부상",
-      "summary": "자동차 수리비가 자비 부담과 보험 처리 여부에 따라 다르게 나타난다는 보도와 함께, 자동차보험 손해율이 예상보다 양호하다는 분석이 나왔습니다. 수리비 차이와 손해율 흐름은 자동차보험의 보험금 관리와 손해보험사 연말 실적에 영향을 줄 변수로 제시됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZjFFWHUxZnlwd255Z3FyQ0R5NmRhOUJHdjVHWnM0LTdrZXcxQ1RVQlRvNEpRd19WaDc2QkozLTZoZHZaem03TXYtMElUYnNkR2NheVRKWG9JYmZSRThmLXZOSUJCelBNZnl4S1pZUWhja2xGOUxYWUFXaUNFdlRRSw?oc=5",
-      "source": "이데일리"
+      "tag": "상품·실손보험",
+      "title": "5세대 실손보험, 중증 보장 강화와 보험료 인하의 성과·한계",
+      "summary": "5세대 실손보험이 중증 보장을 강화하고 보험료를 낮췄지만 성과와 한계가 함께 있다는 분석이 나왔습니다. 세대별 독감 치료비 보장 차이도 보도되면서 실손보험의 보장 범위와 상품가격 차이가 소비자 관심사로 부각됐습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80aWlIWGhwU2hOLVRHcDdmRnU5ZzFJeG4ySFY2Y3RNX25NZ2ROaGplNW9tRmQ3bWtZdmNDZWk1VlV4dXJlNjUzT3JaMHZYWEJNcmF5SGF1R1QxYXlGY2NOWg?oc=5",
+      "source": "뉴스1·Traders Union"
     },
     {
-      "tag": "디지털·AI",
-      "title": "AI 보험사기 탐지와 초고속 보험금 지급 경쟁",
-      "summary": "일본의 AI 보험사기 탐지 기술과 카카오페이손해보험의 독감 보험금 4.41초 지급 사례가 보도됐고, 의료용 AI 슈퍼앱과 보험청구 앱 관련 협력 소식도 전해졌습니다. 보험업계의 디지털 경쟁이 사기 방지와 청구 간소화라는 두 축으로 확장되고 있음을 보여줍니다.",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVkdPc0U4N3d2UE1vZVVsZi1DdTd1b01JTUNGSENHZmZWNTNtNUtOX2ZFZWFROWFrd2pWZk5lZmx3VndIT1RNZkgzeGctOUlmRzRrRVN4MmMtSm1oX1dBRXNCLWF1RkJQZHJjYUlxRkFQTVgwem1qWjRhOGtSRV9tRg?oc=5",
-      "source": "이데일리"
+      "tag": "AI·디지털 보험",
+      "title": "AI 보험 제안부터 자동차 보상까지, 보안·감독 과제 부상",
+      "summary": "랜섬웨어의 한국 내 주요 표적화와 AI보험제 제안, AI를 활용한 자동차 보상금 1분 확정 사례가 함께 보도됐습니다. 한편 보험사 보안 규제 강화에 따른 인슈어테크 업계의 부담과 금융당국의 AI 해킹 위협 관리 계획도 제시됐습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1nRFEtSE1vb0UwV2R3ZVQtalM0Z1p3RDQtNk40dkFiRF82RV91WmlKY0dscUE4dm9QWHEyanVxZlp4NE90Qk04RlRfUk50VTFJaWc?oc=5",
+      "source": "매일경제 마켓·비즈워치·파이낸셜포스트·마켓인"
     },
     {
-      "tag": "업계전략",
-      "title": "보험사 해외·장기보험 확대와 지배구조 변화 주목",
-      "summary": "삼성의 보험사업 해외 승부, 하나손해보험의 장기보험 확대에 따른 흑자 전환 기반, 롯데손해보험의 신한손해보험 사명 변경 계획이 보도됐습니다. 해외사업·장기보험·브랜드 재편이 보험사별 성장전략과 경영 연속성 논의의 중심으로 부상했습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9oSmVvZTh1VVU4RlZKcG9yWEVKWEtKTXpzV2NjVUlmSUFta0NCc1p0Y3ZfZ2UtWHlVS0ZHVUlneHFhZmVkVVRDbEpSeEhWelU?oc=5",
-      "source": "딜사이트"
+      "tag": "건강보험·보장 확대",
+      "title": "의료·건강보험 적용 확대와 보험청구 혁신 논의",
+      "summary": "심방세동 펄스장 절제술과 바이엘 아뎀파스의 CTEPH 치료가 건강보험 적용 대상이 됐다는 보도가 나왔고, 국적 취득을 기다리는 아동의 건강보험 가입을 열어주는 법안도 발의됐습니다. 행정안전부의 재난 피해자 보험청구 혁신 성과까지 더해지며 건강·재난 보장의 접근성과 청구 편의 개선이 주요 흐름으로 나타났습니다.",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYnpXWVZWRGlLRjRpR1RSQ1lSSGxTX3lvYWwwZ1hYUno3aDl1MVc3LVdDWmxqbkh5NmpwWGpsQ1VMU2M5Z1BkeXJsZ1VGTTNlWFR2ZWp6Wk5XYVdwSmtHTURoNjlqN0pGZXozTF9XS25GZThBM1pWQTE2RWowTzZxVg?oc=5",
+      "source": "이데일리·약사공론·머니투데이·연합뉴스"
     }
   ]
 }
