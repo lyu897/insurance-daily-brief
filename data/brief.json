@@ -1,64 +1,64 @@
 {
-  "updatedAt": "2026-11-29T03:51:30.513Z",
-  "articleCount": 32,
-  "editorNote": "최근 24시간 기사 중 동일한 감독 이슈와 실손보험·AI 관련 보도를 하나의 이슈로 통합했으며, 기사 제목과 메타데이터에 확인되는 내용만 반영했습니다.",
+  "updatedAt": "2026-11-30T04:22:04.126Z",
+  "articleCount": 45,
+  "editorNote": "최근 24시간 기사 메타데이터를 기준으로 동일 사안을 통합했습니다. 미국 금리·국내외 채권금리·환율·부동산 관련 기사는 확인되지 않아, 기사에서 직접 확인 가능한 증시 자금 흐름만 시장 변수로 반영했습니다.",
   "keywords": [
-    "실손보험",
-    "금융당국 판매행위 점검",
-    "보험사 자본확충",
-    "AI·인슈어테크",
-    "건강보험 보장 확대"
+    "건강보험 보장확대",
+    "유튜브 보험광고 제재",
+    "고령화·간병보험",
+    "드론보험",
+    "금융소비자보호"
   ],
-  "marketSummary": "미국 지역은행 파산과 예금보험기금 손실 전망이 금융시장 불안을 보여주는 가운데, 국내 보험사들은 금리 부담 속에서 후순위채 발행을 통한 연말 자본확충에 나서는 흐름입니다.",
+  "marketSummary": "제공 기사에서는 증시로 향했던 자금이 저축성보험으로 이동하면서 관련 실적이 확대되는 흐름이 포착됐으며, 보험시장에서는 자금 유입과 수익성 과제가 함께 부각됐다.",
   "marketContext": [
     {
-      "label": "금리 부담과 보험사 후순위채",
-      "summary": "금리 부담에도 보험사들이 후순위채를 다시 발행하며 연말 자본확충에 나선다는 보도가 나왔습니다. 금리 여건은 보험사의 자본조달 부담과 건전성 관리에 연결되는 변수로 제시됩니다.",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hUVNMT01TZ3ZvNXpkZWRhdlZ5cVV0ZXRXN3R5TWhpRlRvZDJja2JINjZQdlBZZDE5Q2NGbDVRS2gxQktETVlfMUVtSWFKeTJVVTFxUmZlZnBJN03SAWBBVV95cUxPSzRXejM4RHVFR0VCMlJSOWgtSXFhXzJyYzFPN3BBQmROUWtkVExvYmFUdHk2dGNaUVFnZTNFdzR0LU13U3pOMlJBQ1BUSUdZTEV4QUFzc0hEZXpPYlA4V0Q?oc=5",
-      "source": "연합뉴스"
+      "label": "증시 자금의 저축성보험 이동",
+      "summary": "한 기사에서 증시로 향했던 자금이 저축성보험으로 이동했고, 저축성보험 실적이 연간 실적을 이미 넘어섰다고 전했다. 보험사 입장에서는 금융시장 내 자금 이동이 저축성보험 판매와 자산운용 여건에 연결되는 변수로 제시된다.",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB0NWFfaWRYdThOaWFINWxERDE0QmhoZWVScEdNQ2dLd3RnTHAzaS1uR215Rk5qTHE1SHplVjdEUHJ0N1JhRTVfcVVZbGhEV1dTbXRyQk51M0tjZGFIcUxNT0Y1RQ?oc=5",
+      "source": "에너지경제신문"
     },
     {
-      "label": "미국 지역은행 파산과 예금보험기금",
-      "summary": "미국에서 7조8000억원 규모의 지역은행 파산이 발생했고, 예금보험기금의 2조4000억원 손실이 전망된다는 보도가 나왔습니다. 이는 금융시장 위험과 보험 관련 기금 손실 가능성을 함께 보여주는 변수입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WQmNFRlp3WFlCVVVrTEVtRmNLbFE5cnNiMlc3bU5Gb2EzY3dhTHU2azRRcGVmQVB1alNwUmQ0X3EwczVYcFN5OVFiMHJHcGN4LV9VamRMdWJHVHUxVjZF?oc=5",
-      "source": "조세일보"
+      "label": "보험시장 외형과 수익성",
+      "summary": "보험시장 외형은 크지만 수익성은 여전히 과제라는 진단이 기사 목록에 포함됐다. 이는 보험시장 규모 확대와 보험사의 수익성 관리가 동시에 요구되는 흐름을 보여준다.",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4WTk2ZXhhdUctSnRIRjdvRzUxVHY2TzlQb2JzaDNla3AxYVJseVlBM2NNMXVlWU4ySmR2UlFncTVlblZ1Q2pCWkNBX0xid1pveVhrNDJsMmp6ZTVWMG51V203NmtLY2xzZGp30gFvQVVfeXFMT1VWck02ZV9hZWU4SnBNR2Z3dS1UMVloclYxNmx5SXkyRW1mdDNDYzJDTUJCSGFMLUZuMENaNXYyaUoyWHZFblRCLTZjSzBzUmZkb0dWTG50Qmdkd0dfMkVwdmpMRV9VYXlUbnBucFJZ?oc=5",
+      "source": "한국보험신문"
     }
   ],
   "issues": [
     {
-      "tag": "금융당국·판매행위",
-      "title": "금감원, ELS·PB 영업과 실손보험 부당승환 집중 점검",
-      "summary": "금융감독원이 ELS와 PB 영업행태를 점검하고, 국내주식 연계 ELS와 실손보험 부당승환을 집중 관리한다는 보도가 나왔습니다. 단기성과를 좇는 PB 영업에 대한 가이드라인 추진도 거론되며 금융상품 판매 과정의 소비자 보호가 핵심 쟁점으로 부상했습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNOVN4bXRHX29Xamp0eXQ1T1pqeHRwcEpHcEpDNlhHRG1icGRnSWNYZGtQZl85WmJjNWJHV1JLNHJVc1lmcmNCdFk2YWFDckgxZC1yV0VLdmhRZVZwaUhKWE5RY1BhY1F1WWJCYWxHYmZTY3BMOFFfNXl0c2xTcUd4YkpQZ1kxQldhSG42RHktaTJ0TFU4ckVwdUpLbFBvT1RTdk5nUFBaaWJxSE13N2tOTWl6cUJPUDYxQ2xaWmg3NDlSMGplLWJuMGpZbzI1UUtkNjYxb0FPb3VqZ1R2YlBZSXVRcFJ2X194WV84VURxTXUtb1BFQWVrZHc4aWxlUmp4Nnc?oc=5",
-      "source": "데일리안·마켓인·뉴시스"
+      "tag": "금융소비자보호",
+      "title": "유튜브 보험광고에 금소법 시행 이후 첫 제재",
+      "summary": "금융당국이 필수사항을 누락하거나 사전심의 표시를 하지 않은 유튜브 보험광고를 문제 삼아 보험사·GA·설계사·유튜버에 과태료 등 제재를 가했다. 온라인 보험모집 과정에서 광고 주체와 상품 설명의 준법관리 책임이 한층 중요해졌다는 의미다.",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRhVQOUpqR2hVQjl3RFJvaDZUM2tsMENuUThVNU15andSdGpaN2VST0FnMHBGOTZ0dGZ5OTZKRWZPNHFoV3JmWmVPN3p2TzJFdFJTaTIyaEtCOC1adU5wSFBNM3kzMG1JUm1MeUEzMVVQYUZxem5XN0FxZW1uQkZXNXVUOHpXUtIBlAFBVV95cUxQSEh1VlRObGJ2bWc5WXU5Vkxya2dXME01dmtoVW9DdzJhUW5XR3pUejhNSTBRdzQ2OHloVGhYZVE2TXIyblZiRnQwUDhtbTROT09yS29ZSm5IYjRfYVZtajlPQUR3WGNQQXZ6alpEOFUtWXNxbzloa01CWktyOFc4N3lCbEhHWE8xWWEwT2dFQkJ0UGE5?oc=5",
+      "source": "Chosunbiz"
     },
     {
-      "tag": "자본·건전성",
-      "title": "금리 부담 속 보험사 후순위채 발행 재개, 연말 자본확충",
-      "summary": "보험사들이 금리 부담에도 후순위채를 다시 발행하며 연말 자본확충에 나선다는 보도가 나왔습니다. 조달 비용 부담과 자본확충 필요성이 동시에 부각되면서 보험사의 건전성 관리가 주요 경영 과제로 제시됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hUVNMT01TZ3ZvNXpkZWRhdlZ5cVV0ZXRXN3R5TWhpRlRvZDJja2JINjZQdlBZZDE5Q2NGbDVRS2gxQktETVlfMUVtSWFKeTJVVTFxUmZlZnBJN03SAWBBVV95cUxPSzRXejM4RHVFR0VCMlJSOWgtSXFhXzJyYzFPN3BBQmROUWtkVExvYmFUdHk2dGNaUVFnZTNFdzR0LU13U3pOMlJBQ1BUSUdZTEV4QUFzc0hEZXpPYlA4V0Q?oc=5",
+      "tag": "건강보험",
+      "title": "고가·중증 치료제의 건강보험 적용 확대",
+      "summary": "12월부터 국산 CAR-T 치료제 림카토를 비롯해 혈액암·혈우병 치료제와 림카토·하임파지·리툭시맙 등에 건강보험 적용이 확대된다. 고가 치료제의 보험 적용 범위가 넓어지면서 환자의 치료 접근성과 건강보험 보장 범위가 주요 이슈로 부상했다.",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMkVMZmNNbndMLUpkNGJ2NzU2bUlhbU9fd3psWjhFLXFJZWhLODdjMExnYXZ0RnlpeHNYVVpkN1VWWjVCRlRCNnQ1TjJ5OXM2MGhJZzB6eEJfTE80SjhHTGdTenQ5ZDk5RC1vaV9mYzd2Q2NDQmJOQzlHWVQ4RWhQODM5a3JfM0XSAZsBQVVfeXFMTUFMMXFOSnpuS0hnbmo2T2NlQmduVlFpbl9HTnl0ckpQNTEtYllpdzh4SW1DVG1fYXRjWWRhZWp6OE9LakRZVXMxNkJtRmlrN3NlSGJiUldJNC1NcDZTY1VoRzNNZzVrRlRvZTB4M2FUdzBRR0hGSzlIUmE4X1JyTmYyMGxYLWp4ZnpIWjNabm9tbS1IRFJrd3MybE0?oc=5",
+      "source": "Chosunbiz"
+    },
+    {
+      "tag": "고령화·건강보험재정",
+      "title": "고령화로 커지는 건강보험 진료비와 보장체계 개편",
+      "summary": "건강보험 진료비가 124조원을 넘어섰고 65세 이상 진료비가 58조원으로 전체의 46%를 차지했다는 보도가 나왔다. 지역필수의료 강화를 위한 포괄수가 전면 개정과 고령층 중심의 재정 부담이 건강보험 제도 운영의 핵심 과제로 제시됐다.",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56UU9YTkJMMFJDeU5TbVRRUUxIalJLeGVDWjhGZmVPSzM0c1JWVHg4YVdiTkNCSDJIX0R2eWlmZGtNNVpYN3RRdlJNU0FHT29GYjdocU9UaGxUa01WZHJ3eDBMNjVqUQ?oc=5",
+      "source": "한겨레"
+    },
+    {
+      "tag": "특수보험",
+      "title": "드론보험, 의무보험부터 개인·경기용 보장까지 확대",
+      "summary": "드론보험 시장이 의무보험과 고가 특수기체 영역으로 넓어지는 가운데, 배상한도와 면책조항 확인이 중요하다는 지적이 나왔다. KB손해보험은 가족 운전과 경기 중 사고까지 보장하는 개인용 드론보험 및 드론배상책임보험 개정 상품을 출시했다.",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JZlRMYUNuUklQR3FrLTg1SEV4ajBUX3JsU2FCaXR6UUF1c0stdDlWSGFHYzVoZktqem12M2d4MjBWd0ZFSlpkN0VWRFVLQmVMMnA5RjNWVmwtMVnSAWBBVV95cUxPMVVodTlRNGdqbjVjTkRJTGdLVHJEcER3ZWZhU0dvekk5NHp6OG5nUjI1YW9jYlB4ZGJEb19leGtGbWZma1dobFZ5blVFVFpfSU1USXNvLXZvQm5nRDVlN1o?oc=5",
       "source": "연합뉴스"
     },
     {
-      "tag": "상품·실손보험",
-      "title": "5세대 실손보험, 중증 보장 강화와 보험료 인하의 성과·한계",
-      "summary": "5세대 실손보험이 중증 보장을 강화하고 보험료를 낮췄지만 성과와 한계가 함께 있다는 분석이 나왔습니다. 세대별 독감 치료비 보장 차이도 보도되면서 실손보험의 보장 범위와 상품가격 차이가 소비자 관심사로 부각됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80aWlIWGhwU2hOLVRHcDdmRnU5ZzFJeG4ySFY2Y3RNX25NZ2ROaGplNW9tRmQ3bWtZdmNDZWk1VlV4dXJlNjUzT3JaMHZYWEJNcmF5SGF1R1QxYXlGY2NOWg?oc=5",
-      "source": "뉴스1·Traders Union"
-    },
-    {
-      "tag": "AI·디지털 보험",
-      "title": "AI 보험 제안부터 자동차 보상까지, 보안·감독 과제 부상",
-      "summary": "랜섬웨어의 한국 내 주요 표적화와 AI보험제 제안, AI를 활용한 자동차 보상금 1분 확정 사례가 함께 보도됐습니다. 한편 보험사 보안 규제 강화에 따른 인슈어테크 업계의 부담과 금융당국의 AI 해킹 위협 관리 계획도 제시됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1nRFEtSE1vb0UwV2R3ZVQtalM0Z1p3RDQtNk40dkFiRF82RV91WmlKY0dscUE4dm9QWHEyanVxZlp4NE90Qk04RlRfUk50VTFJaWc?oc=5",
-      "source": "매일경제 마켓·비즈워치·파이낸셜포스트·마켓인"
-    },
-    {
-      "tag": "건강보험·보장 확대",
-      "title": "의료·건강보험 적용 확대와 보험청구 혁신 논의",
-      "summary": "심방세동 펄스장 절제술과 바이엘 아뎀파스의 CTEPH 치료가 건강보험 적용 대상이 됐다는 보도가 나왔고, 국적 취득을 기다리는 아동의 건강보험 가입을 열어주는 법안도 발의됐습니다. 행정안전부의 재난 피해자 보험청구 혁신 성과까지 더해지며 건강·재난 보장의 접근성과 청구 편의 개선이 주요 흐름으로 나타났습니다.",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYnpXWVZWRGlLRjRpR1RSQ1lSSGxTX3lvYWwwZ1hYUno3aDl1MVc3LVdDWmxqbkh5NmpwWGpsQ1VMU2M5Z1BkeXJsZ1VGTTNlWFR2ZWp6Wk5XYVdwSmtHTURoNjlqN0pGZXozTF9XS25GZThBM1pWQTE2RWowTzZxVg?oc=5",
-      "source": "이데일리·약사공론·머니투데이·연합뉴스"
+      "tag": "간병보험·신시장",
+      "title": "치매·간병 수요에 대응한 보험 역할과 판매 채널 확대",
+      "summary": "치매 환자 100만명 시대를 맞아 보험의 역할을 넓혀야 한다는 제언과 함께, 롯데손해보험 원더가 간병 플랫폼 ‘돌봄의신’과 가족 간병인의 보험영업을 지원하는 제휴를 진행했다. 고령화에 따른 간병 수요가 상품뿐 아니라 플랫폼·제휴형 판매 모델로도 확장되는 흐름이다.",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE42SE94aW5yWG1UYzUzamFQTGM1X1VwZEx6aXJibkR1Yzd1a1Jwa0Vtd2xSZUJuZmtmQXg5cENaZVBsaHRJUmpVNXZXb2M5QQ?oc=5",
+      "source": "전자신문"
     }
   ]
 }
