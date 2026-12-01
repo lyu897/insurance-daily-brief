@@ -1,64 +1,64 @@
 {
-  "updatedAt": "2026-11-30T04:22:04.126Z",
+  "updatedAt": "2026-12-01T11:58:28.076Z",
   "articleCount": 45,
-  "editorNote": "최근 24시간 기사 메타데이터를 기준으로 동일 사안을 통합했습니다. 미국 금리·국내외 채권금리·환율·부동산 관련 기사는 확인되지 않아, 기사에서 직접 확인 가능한 증시 자금 흐름만 시장 변수로 반영했습니다.",
+  "editorNote": "최근 24시간 기사 메타데이터를 기준으로 동일 사건·동일 발표를 통합했습니다. 금융시장 관련 정보는 제공된 기사에 나타난 코스피와 변액보험 순자산 흐름으로 한정했습니다.",
   "keywords": [
-    "건강보험 보장확대",
-    "유튜브 보험광고 제재",
-    "고령화·간병보험",
-    "드론보험",
-    "금융소비자보호"
+    "개인정보 유출",
+    "변액보험",
+    "간병보험 경쟁",
+    "자율주행차보험",
+    "보험이익·배당"
   ],
-  "marketSummary": "제공 기사에서는 증시로 향했던 자금이 저축성보험으로 이동하면서 관련 실적이 확대되는 흐름이 포착됐으며, 보험시장에서는 자금 유입과 수익성 과제가 함께 부각됐다.",
+  "marketSummary": "코스피 급락과 국내 주식형 자산 감소가 변액보험 순자산을 끌어내린 가운데, 보험업계는 본업 수익성·배당 정상화와 신상품·보장 구조 재검토 이슈가 부각됐습니다.",
   "marketContext": [
     {
-      "label": "증시 자금의 저축성보험 이동",
-      "summary": "한 기사에서 증시로 향했던 자금이 저축성보험으로 이동했고, 저축성보험 실적이 연간 실적을 이미 넘어섰다고 전했다. 보험사 입장에서는 금융시장 내 자금 이동이 저축성보험 판매와 자산운용 여건에 연결되는 변수로 제시된다.",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB0NWFfaWRYdThOaWFINWxERDE0QmhoZWVScEdNQ2dLd3RnTHAzaS1uR215Rk5qTHE1SHplVjdEUHJ0N1JhRTVfcVVZbGhEV1dTbXRyQk51M0tjZGFIcUxNT0Y1RQ?oc=5",
-      "source": "에너지경제신문"
+      "label": "코스피 급락",
+      "summary": "코스피 급락이 변액보험 순자산 감소와 함께 보도됐습니다. 국내 주식시장 흐름이 변액보험 자산 규모와 연결되는 양상으로 제시됐습니다.",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wX0NGZjBIVzJpWG5sQ0oyUVRxRTBybEV1ZzJUdUdueUZEclZUUzFMMHdVX2tSODJOY054U2dJdTVMbExaSUJaanRybnZsN2IxekpRam1mUmYyMTJGZ1pTVkd0SUpUQWFIMkc2Mk9iTQ?oc=5",
+      "source": "보험저널"
     },
     {
-      "label": "보험시장 외형과 수익성",
-      "summary": "보험시장 외형은 크지만 수익성은 여전히 과제라는 진단이 기사 목록에 포함됐다. 이는 보험시장 규모 확대와 보험사의 수익성 관리가 동시에 요구되는 흐름을 보여준다.",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4WTk2ZXhhdUctSnRIRjdvRzUxVHY2TzlQb2JzaDNla3AxYVJseVlBM2NNMXVlWU4ySmR2UlFncTVlblZ1Q2pCWkNBX0xid1pveVhrNDJsMmp6ZTVWMG51V203NmtLY2xzZGp30gFvQVVfeXFMT1VWck02ZV9hZWU4SnBNR2Z3dS1UMVloclYxNmx5SXkyRW1mdDNDYzJDTUJCSGFMLUZuMENaNXYyaUoyWHZFblRCLTZjSzBzUmZkb0dWTG50Qmdkd0dfMkVwdmpMRV9VYXlUbnBucFJZ?oc=5",
-      "source": "한국보험신문"
+      "label": "변액보험 자산 흐름",
+      "summary": "변액보험 순자산이 17조3000억원 줄었고, 감소액의 64%가 국내 주식형으로 나타났다고 보도됐습니다. 이는 국내 주식형 자산 변동이 변액보험 자산과 상품 운용 성과에 영향을 줄 수 있음을 보여주는 기사입니다.",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wX0NGZjBIVzJpWG5sQ0oyUVRxRTBybEV1ZzJUdUdueUZEclZUUzFMMHdVX2tSODJOY054U2dJdTVMbExaSUJaanRybnZsN2IxekpRam1mUmYyMTJGZ1pTVkd0SUpUQWFIMkc2Mk9iTQ?oc=5",
+      "source": "보험저널"
     }
   ],
   "issues": [
     {
-      "tag": "금융소비자보호",
-      "title": "유튜브 보험광고에 금소법 시행 이후 첫 제재",
-      "summary": "금융당국이 필수사항을 누락하거나 사전심의 표시를 하지 않은 유튜브 보험광고를 문제 삼아 보험사·GA·설계사·유튜버에 과태료 등 제재를 가했다. 온라인 보험모집 과정에서 광고 주체와 상품 설명의 준법관리 책임이 한층 중요해졌다는 의미다.",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRhVQOUpqR2hVQjl3RFJvaDZUM2tsMENuUThVNU15andSdGpaN2VST0FnMHBGOTZ0dGZ5OTZKRWZPNHFoV3JmWmVPN3p2TzJFdFJTaTIyaEtCOC1adU5wSFBNM3kzMG1JUm1MeUEzMVVQYUZxem5XN0FxZW1uQkZXNXVUOHpXUtIBlAFBVV95cUxQSEh1VlRObGJ2bWc5WXU5Vkxya2dXME01dmtoVW9DdzJhUW5XR3pUejhNSTBRdzQ2OHloVGhYZVE2TXIyblZiRnQwUDhtbTROT09yS29ZSm5IYjRfYVZtajlPQUR3WGNQQXZ6alpEOFUtWXNxbzloa01CWktyOFc4N3lCbEhHWE8xWWEwT2dFQkJ0UGE5?oc=5",
-      "source": "Chosunbiz"
+      "tag": "사이버보안",
+      "title": "한화생명 해킹으로 고객·설계사 288명 개인정보 유출",
+      "summary": "한화생명 외부 공격으로 고객과 보험설계사 288명의 개인정보가 유출됐다는 보도가 여러 매체에서 나왔습니다. 보험업계의 개인정보 보호와 해킹 사고 재발 방지가 핵심 과제로 부각됐습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzeEZFUWhhU3o0RFZVcTFCRXp1UHFqRV9HNjR1QV9fa2IyZjVqMVhoYVA4alp5ZVhhSjJadDNIZjNQS3h2Z2piQmVaUzZQamZmQlJkR3RxWHR4ckFZNktTNExmcDhKRk0?oc=5",
+      "source": "연합뉴스TV"
     },
     {
-      "tag": "건강보험",
-      "title": "고가·중증 치료제의 건강보험 적용 확대",
-      "summary": "12월부터 국산 CAR-T 치료제 림카토를 비롯해 혈액암·혈우병 치료제와 림카토·하임파지·리툭시맙 등에 건강보험 적용이 확대된다. 고가 치료제의 보험 적용 범위가 넓어지면서 환자의 치료 접근성과 건강보험 보장 범위가 주요 이슈로 부상했다.",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMkVMZmNNbndMLUpkNGJ2NzU2bUlhbU9fd3psWjhFLXFJZWhLODdjMExnYXZ0RnlpeHNYVVpkN1VWWjVCRlRCNnQ1TjJ5OXM2MGhJZzB6eEJfTE80SjhHTGdTenQ5ZDk5RC1vaV9mYzd2Q2NDQmJOQzlHWVQ4RWhQODM5a3JfM0XSAZsBQVVfeXFMTUFMMXFOSnpuS0hnbmo2T2NlQmduVlFpbl9HTnl0ckpQNTEtYllpdzh4SW1DVG1fYXRjWWRhZWp6OE9LakRZVXMxNkJtRmlrN3NlSGJiUldJNC1NcDZTY1VoRzNNZzVrRlRvZTB4M2FUdzBRR0hGSzlIUmE4X1JyTmYyMGxYLWp4ZnpIWjNabm9tbS1IRFJrd3MybE0?oc=5",
-      "source": "Chosunbiz"
+      "tag": "자산운용",
+      "title": "코스피 급락에 변액보험 순자산 17조3000억원 감소",
+      "summary": "코스피 급락 속에서 변액보험 순자산이 17조3000억원 줄었고, 감소액의 64%는 국내 주식형에서 발생했다고 보도됐습니다. 주식시장 변동성이 변액보험 자산 규모와 운용 성과에 직접 연결되는 이슈입니다.",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wX0NGZjBIVzJpWG5sQ0oyUVRxRTBybEV1ZzJUdUdueUZEclZUUzFMMHdVX2tSODJOY054U2dJdTVMbExaSUJaanRybnZsN2IxekpRam1mUmYyMTJGZ1pTVkd0SUpUQWFIMkc2Mk9iTQ?oc=5",
+      "source": "보험저널"
     },
     {
-      "tag": "고령화·건강보험재정",
-      "title": "고령화로 커지는 건강보험 진료비와 보장체계 개편",
-      "summary": "건강보험 진료비가 124조원을 넘어섰고 65세 이상 진료비가 58조원으로 전체의 46%를 차지했다는 보도가 나왔다. 지역필수의료 강화를 위한 포괄수가 전면 개정과 고령층 중심의 재정 부담이 건강보험 제도 운영의 핵심 과제로 제시됐다.",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56UU9YTkJMMFJDeU5TbVRRUUxIalJLeGVDWjhGZmVPSzM0c1JWVHg4YVdiTkNCSDJIX0R2eWlmZGtNNVpYN3RRdlJNU0FHT29GYjdocU9UaGxUa01WZHJ3eDBMNjVqUQ?oc=5",
-      "source": "한겨레"
+      "tag": "상품가격·보장",
+      "title": "간병보험 출혈경쟁에 제동…실손형 전환 가능성 주목",
+      "summary": "간병보험 시장의 출혈경쟁에 제동이 필요하다는 분석과 함께 실손형 전환이 해법으로 거론됐습니다. 간병보험의 보장 구조와 상품 경쟁 방식이 재검토될 가능성을 보여주는 이슈입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1BaUNmbEV2RUlLX095MEFmT0stY1NEQVd6eFpvc2tFUEo0REhXNTY1d2U5bkRhZ1kyc3ZoRzV4Yi1GdFRmOU9qalBKMDFUYUR2?oc=5",
+      "source": "톱데일리"
     },
     {
-      "tag": "특수보험",
-      "title": "드론보험, 의무보험부터 개인·경기용 보장까지 확대",
-      "summary": "드론보험 시장이 의무보험과 고가 특수기체 영역으로 넓어지는 가운데, 배상한도와 면책조항 확인이 중요하다는 지적이 나왔다. KB손해보험은 가족 운전과 경기 중 사고까지 보장하는 개인용 드론보험 및 드론배상책임보험 개정 상품을 출시했다.",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JZlRMYUNuUklQR3FrLTg1SEV4ajBUX3JsU2FCaXR6UUF1c0stdDlWSGFHYzVoZktqem12M2d4MjBWd0ZFSlpkN0VWRFVLQmVMMnA5RjNWVmwtMVnSAWBBVV95cUxPMVVodTlRNGdqbjVjTkRJTGdLVHJEcER3ZWZhU0dvekk5NHp6OG5nUjI1YW9jYlB4ZGJEb19leGtGbWZma1dobFZ5blVFVFpfSU1USXNvLXZvQm5nRDVlN1o?oc=5",
-      "source": "연합뉴스"
-    },
-    {
-      "tag": "간병보험·신시장",
-      "title": "치매·간병 수요에 대응한 보험 역할과 판매 채널 확대",
-      "summary": "치매 환자 100만명 시대를 맞아 보험의 역할을 넓혀야 한다는 제언과 함께, 롯데손해보험 원더가 간병 플랫폼 ‘돌봄의신’과 가족 간병인의 보험영업을 지원하는 제휴를 진행했다. 고령화에 따른 간병 수요가 상품뿐 아니라 플랫폼·제휴형 판매 모델로도 확장되는 흐름이다.",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE42SE94aW5yWG1UYzUzamFQTGM1X1VwZEx6aXJibkR1Yzd1a1Jwa0Vtd2xSZUJuZmtmQXg5cENaZVBsaHRJUmpVNXZXb2M5QQ?oc=5",
+      "tag": "자동차보험",
+      "title": "레벨4 자율주행 상용화 앞두고 자동차보험 제도 미비",
+      "summary": "레벨4 자율주행 상용화가 가까워지고 있지만 자동차보험 체계는 아직 미비하다는 보도가 나왔습니다. 자율주행차의 사고 책임과 보장 설계에 대응할 보험 제도 정비 필요성이 제기된 것입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1kM015MWtidFFodzczX20yRGN5Tmg2VUlIWXg1YmdSQU53ek1Jb2ZXRTVnRkI1b19rNE10N0JuSmtyM0U5TC14UTFmdnc4dw?oc=5",
       "source": "전자신문"
+    },
+    {
+      "tag": "보험이익·배당",
+      "title": "현대해상 보험이익 반등에 본업 회복·배당 정상화 주목",
+      "summary": "현대해상의 보험이익 반등으로 본업 회복이 부각됐고, 배당 정상화 여부에 관심이 쏠린다는 보도가 나왔습니다. 보험이익 개선이 주가와 배당 기대에 연결되는 흐름으로 제시됐습니다.",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OVXdnMklINm15d1JCRF9TY1pIRExwdkJEQnp3MlNvdkV5UjBHRFBWNm83YWNVb1dtT0NlTUlsSEpuUFF5N1pTTzIzanpMdHZaYlY4azRsVVdISDVjUl9Db1dvYi1LanVDWldxN0syRUg?oc=5",
+      "source": "인천일보"
     }
   ]
 }
