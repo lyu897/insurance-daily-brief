@@ -1,64 +1,70 @@
 {
-  "updatedAt": "2026-12-01T11:58:28.076Z",
+  "updatedAt": "2026-12-02T18:21:31.080Z",
   "articleCount": 45,
-  "editorNote": "최근 24시간 기사 메타데이터를 기준으로 동일 사건·동일 발표를 통합했습니다. 금융시장 관련 정보는 제공된 기사에 나타난 코스피와 변액보험 순자산 흐름으로 한정했습니다.",
+  "editorNote": "제공된 최근 24시간 기사 메타데이터의 제목과 출처만을 바탕으로 중복 보도를 통합했습니다. 금융시장 관련 기사나 수치가 없어 금리·환율·부동산 변수의 당일 방향과 영향은 판단하지 않았습니다.",
   "keywords": [
-    "개인정보 유출",
-    "변액보험",
-    "간병보험 경쟁",
-    "자율주행차보험",
-    "보험이익·배당"
+    "보험계약법",
+    "보험 AI",
+    "소비자보호",
+    "사이버보안",
+    "의무보험"
   ],
-  "marketSummary": "코스피 급락과 국내 주식형 자산 감소가 변액보험 순자산을 끌어내린 가운데, 보험업계는 본업 수익성·배당 정상화와 신상품·보장 구조 재검토 이슈가 부각됐습니다.",
+  "marketSummary": "제공된 기사 메타데이터에는 미국 금리·국내외 채권금리·환율·부동산 흐름이 없어 오늘의 금융시장 움직임이 보험시장에 미친 영향은 판단할 수 없습니다.",
   "marketContext": [
     {
-      "label": "코스피 급락",
-      "summary": "코스피 급락이 변액보험 순자산 감소와 함께 보도됐습니다. 국내 주식시장 흐름이 변액보험 자산 규모와 연결되는 양상으로 제시됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wX0NGZjBIVzJpWG5sQ0oyUVRxRTBybEV1ZzJUdUdueUZEclZUUzFMMHdVX2tSODJOY054U2dJdTVMbExaSUJaanRybnZsN2IxekpRam1mUmYyMTJGZ1pTVkd0SUpUQWFIMkc2Mk9iTQ?oc=5",
-      "source": "보험저널"
+      "label": "미국 금리",
+      "summary": "제공된 기사 목록에 미국 금리의 변동이나 전망을 다룬 내용이 없어 보험사 자산운용 및 상품가격에 대한 당일 연결점은 확인할 수 없습니다.",
+      "url": "",
+      "source": "제공 기사 목록"
     },
     {
-      "label": "변액보험 자산 흐름",
-      "summary": "변액보험 순자산이 17조3000억원 줄었고, 감소액의 64%가 국내 주식형으로 나타났다고 보도됐습니다. 이는 국내 주식형 자산 변동이 변액보험 자산과 상품 운용 성과에 영향을 줄 수 있음을 보여주는 기사입니다.",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wX0NGZjBIVzJpWG5sQ0oyUVRxRTBybEV1ZzJUdUdueUZEclZUUzFMMHdVX2tSODJOY054U2dJdTVMbExaSUJaanRybnZsN2IxekpRam1mUmYyMTJGZ1pTVkd0SUpUQWFIMkc2Mk9iTQ?oc=5",
-      "source": "보험저널"
+      "label": "국내외 채권금리",
+      "summary": "국내외 채권금리 수준이나 변동에 관한 기사가 없어 보험사 채권 운용과 건전성에 미친 영향은 판단할 수 없습니다.",
+      "url": "",
+      "source": "제공 기사 목록"
+    },
+    {
+      "label": "환율·부동산",
+      "summary": "환율 또는 부동산시장 흐름을 다룬 기사가 없어 외화자산, 부동산 관련 익스포저 및 보험사 건전성에 대한 당일 영향은 확인할 수 없습니다.",
+      "url": "",
+      "source": "제공 기사 목록"
     }
   ],
   "issues": [
     {
+      "tag": "제도·AI",
+      "title": "보험 AI 판단의 설명·재검토 기준과 독립 보험계약법 논의",
+      "summary": "보험 AI 판단의 근거 설명과 재검토 기준을 마련하고 보험계약법을 별도로 추진해야 한다는 제언이 한국보험신문, 매일경제 마켓, 라이센스뉴스에서 반복 보도됐습니다. AI 활용이 확대되는 보험산업에서 소비자보호와 규율 체계를 어떻게 정립할지가 핵심 쟁점으로 제시됐습니다.",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4YmNHSlV2ZVdFT05UV0NmazlsVGs5WjhNSWVxT3JDTFZzZWd3TFZTYmxKWkw3NC1vUlFJMl9NdXJWNTJ6UkZ3UDNGeS1OYi1McS1USDNVRUxmbUNoS0lQSU1zYTY5Y25Ea21F0gFvQVVfeXFMT1VfYTZNay01VjZwVW52Qm5UaUI4MUswaFFlRlhnOGxWUXlfMERheV9sZ0dnVV9MQ3gwZWNXeTdvRDVza0pNLUt2eXpIbGp2WjhJNkFKdUVDWEpRYlAyMGZGa3QwY1NwcXY0M0VUVUJJ?oc=5",
+      "source": "한국보험신문"
+    },
+    {
+      "tag": "소비자보호·판매채널",
+      "title": "소비자보호인증설계사 1기 70명 첫 배출",
+      "summary": "보험GA협회와 손해사정사회가 소비자보호인증설계사 70명을 처음 배출하고 인증서 수여식을 열었다는 보도가 여러 매체에서 나왔습니다. 보험 모집과 손해사정 현장에서 소비자보호 역량을 인증하는 제도가 출범했다는 점이 핵심입니다.",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsb0pxaEIxcEliT2hFd09UU05VdW1WTEhQanNIUThTQXE0eXdsWUdqVFl0NURPcGF6cmVLMWV1ZXVBYTU5TzNfVHJoWFMyYmpjVjNta1gtRlpiOHhVd3ptYkZqd2tKbjZLTEYw?oc=5",
+      "source": "보험신보"
+    },
+    {
       "tag": "사이버보안",
-      "title": "한화생명 해킹으로 고객·설계사 288명 개인정보 유출",
-      "summary": "한화생명 외부 공격으로 고객과 보험설계사 288명의 개인정보가 유출됐다는 보도가 여러 매체에서 나왔습니다. 보험업계의 개인정보 보호와 해킹 사고 재발 방지가 핵심 과제로 부각됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzeEZFUWhhU3o0RFZVcTFCRXp1UHFqRV9HNjR1QV9fa2IyZjVqMVhoYVA4alp5ZVhhSjJadDNIZjNQS3h2Z2piQmVaUzZQamZmQlJkR3RxWHR4ckFZNktTNExmcDhKRk0?oc=5",
-      "source": "연합뉴스TV"
+      "title": "보험업계 고객정보 유출과 보안 비상",
+      "summary": "삼성화재 위탁업체의 고객정보 유출 소식과 미래에셋생명·한화생명 등 보험권의 보안 비상 관련 보도가 나왔습니다. 보험사의 위탁업체 관리와 고객정보 보호가 주요 리스크로 부각됐습니다.",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRczJ3VWlhUlBnSEU3X2E4VVJhbE9CVlNHNUpXckdxLUw1eG1ZNFdxYzJTMG4yUkI2T3lYdG10RW16Z0tfNTBpdFJ5?oc=5",
+      "source": "라이센스뉴스"
     },
     {
-      "tag": "자산운용",
-      "title": "코스피 급락에 변액보험 순자산 17조3000억원 감소",
-      "summary": "코스피 급락 속에서 변액보험 순자산이 17조3000억원 줄었고, 감소액의 64%는 국내 주식형에서 발생했다고 보도됐습니다. 주식시장 변동성이 변액보험 자산 규모와 운용 성과에 직접 연결되는 이슈입니다.",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wX0NGZjBIVzJpWG5sQ0oyUVRxRTBybEV1ZzJUdUdueUZEclZUUzFMMHdVX2tSODJOY054U2dJdTVMbExaSUJaanRybnZsN2IxekpRam1mUmYyMTJGZ1pTVkd0SUpUQWFIMkc2Mk9iTQ?oc=5",
-      "source": "보험저널"
+      "tag": "의무보험·플랫폼",
+      "title": "배달종사자 보험 가입 의무화와 사업자 과태료",
+      "summary": "신규 배달종사자에게 교통안전 교육과 보험 가입을 의무화하는 내용 및 보험 미가입 사업자에 대한 과태료 부과가 보도됐습니다. 배달 플랫폼과 종사자의 보험 가입 관리가 제도상 의무로 다뤄지는 이슈입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GcHhwT2F5OG1oMmlYMWxRMzRER0ZPQnRmWG1yTU56RjBtUDJnNE9zWVkwYWh6RFJYSmtZSDN3bGxWWlItaDhLcDhKbUFCYlMyeDNWc2JpMEhtUQ?oc=5",
+      "source": "한국경제"
     },
     {
-      "tag": "상품가격·보장",
-      "title": "간병보험 출혈경쟁에 제동…실손형 전환 가능성 주목",
-      "summary": "간병보험 시장의 출혈경쟁에 제동이 필요하다는 분석과 함께 실손형 전환이 해법으로 거론됐습니다. 간병보험의 보장 구조와 상품 경쟁 방식이 재검토될 가능성을 보여주는 이슈입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1BaUNmbEV2RUlLX095MEFmT0stY1NEQVd6eFpvc2tFUEo0REhXNTY1d2U5bkRhZ1kyc3ZoRzV4Yi1GdFRmOU9qalBKMDFUYUR2?oc=5",
-      "source": "톱데일리"
-    },
-    {
-      "tag": "자동차보험",
-      "title": "레벨4 자율주행 상용화 앞두고 자동차보험 제도 미비",
-      "summary": "레벨4 자율주행 상용화가 가까워지고 있지만 자동차보험 체계는 아직 미비하다는 보도가 나왔습니다. 자율주행차의 사고 책임과 보장 설계에 대응할 보험 제도 정비 필요성이 제기된 것입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1kM015MWtidFFodzczX20yRGN5Tmg2VUlIWXg1YmdSQU53ek1Jb2ZXRTVnRkI1b19rNE10N0JuSmtyM0U5TC14UTFmdnc4dw?oc=5",
-      "source": "전자신문"
-    },
-    {
-      "tag": "보험이익·배당",
-      "title": "현대해상 보험이익 반등에 본업 회복·배당 정상화 주목",
-      "summary": "현대해상의 보험이익 반등으로 본업 회복이 부각됐고, 배당 정상화 여부에 관심이 쏠린다는 보도가 나왔습니다. 보험이익 개선이 주가와 배당 기대에 연결되는 흐름으로 제시됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OVXdnMklINm15d1JCRF9TY1pIRExwdkJEQnp3MlNvdkV5UjBHRFBWNm83YWNVb1dtT0NlTUlsSEpuUFF5N1pTTzIzanpMdHZaYlY4azRsVVdISDVjUl9Db1dvYi1LanVDWldxN0syRUg?oc=5",
-      "source": "인천일보"
+      "tag": "의료·AI",
+      "title": "의료 AI의 건강보험 등재·수가 보상 원칙 제안",
+      "summary": "의료 AI 기업 61곳과 의료기기산업협회·회원사들이 의료 AI의 건강보험 등재 평가와 수가 보상에 관한 원칙을 제안했다는 보도가 나왔습니다. 의료 AI를 건강보험에 적용할 때 평가와 보상 기준을 마련하는 문제가 쟁점으로 제시됐습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iNHppZGFVMkFhX1l1OXhFR2twbUdLWld6Qjl2WER0U2FQOXBWZl9va3d0OWhRWlNnZG5WQ09OTm1qWmlXcDliejJDRWQ3UHEwZXV1ZHRCRUlZd1pMVlVSZHRDTWk?oc=5",
+      "source": "메디포뉴스"
     }
   ]
 }
