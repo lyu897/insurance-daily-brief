@@ -1,70 +1,70 @@
 {
-  "updatedAt": "2026-12-02T18:21:31.080Z",
+  "updatedAt": "2026-12-03T22:11:21.644Z",
   "articleCount": 45,
-  "editorNote": "제공된 최근 24시간 기사 메타데이터의 제목과 출처만을 바탕으로 중복 보도를 통합했습니다. 금융시장 관련 기사나 수치가 없어 금리·환율·부동산 변수의 당일 방향과 영향은 판단하지 않았습니다.",
+  "editorNote": "실손보험 백서와 정책 토론회, 자기부담률 조정, 비급여·의료공급자 리스크 관련 보도는 하나의 정책 이슈군으로 묶고, 동일 내용의 반복 보도는 대표 기사 중심으로 정리했습니다. 금융시장 관련 보도는 미국 주간 신규 실업보험 청구와 관련된 기사만 확인되며, 국내외 채권금리·환율·부동산 흐름은 기사 목록에 제시되지 않았습니다.",
   "keywords": [
-    "보험계약법",
-    "보험 AI",
-    "소비자보호",
-    "사이버보안",
-    "의무보험"
+    "실손보험",
+    "자기부담률",
+    "비급여",
+    "제3자 리스크",
+    "의료 AI"
   ],
-  "marketSummary": "제공된 기사 메타데이터에는 미국 금리·국내외 채권금리·환율·부동산 흐름이 없어 오늘의 금융시장 움직임이 보험시장에 미친 영향은 판단할 수 없습니다.",
+  "marketSummary": "미국 주간 신규 실업보험 청구가 시장 전망을 밑돌았다는 지표가 제시됐지만, 국내외 금리·환율·부동산 흐름은 확인되지 않아 보험시장에서는 실손보험의 보장구조와 비급여 관리 이슈가 금융시장 변수보다 두드러진 하루였습니다.",
   "marketContext": [
     {
-      "label": "미국 금리",
-      "summary": "제공된 기사 목록에 미국 금리의 변동이나 전망을 다룬 내용이 없어 보험사 자산운용 및 상품가격에 대한 당일 연결점은 확인할 수 없습니다.",
-      "url": "",
-      "source": "제공 기사 목록"
+      "label": "미국 고용지표",
+      "summary": "미국 주간 신규 실업보험 청구는 18만1천건으로 시장 전망치 19만5천건을 밑돌았습니다. 이 지표는 미국 금리 기대와 보험사의 해외채권 운용 여건을 살필 때 참고할 수 있지만, 제공 기사만으로 금리 방향이나 보험사 자산 영향까지 판단할 수는 없습니다.",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rdmg4LUxxbFVRZEJya2hhcXdKTHBRV0RFZDZRdVlZWl9EOUl6QjBuX3IyOEdsU3cwWHlaMFBBX2NJbXcwSGhDMmI3bWxSMjZSRVJnMU9tSFF5SkdBS3hWWlFrSkhNcGx5VUhDbS1WU1JOdw?oc=5",
+      "source": "KB Think"
     },
     {
       "label": "국내외 채권금리",
-      "summary": "국내외 채권금리 수준이나 변동에 관한 기사가 없어 보험사 채권 운용과 건전성에 미친 영향은 판단할 수 없습니다.",
+      "summary": "제공된 기사 목록에는 국내외 채권금리의 상승·하락이나 관련 시장 수치가 포함돼 있지 않습니다. 따라서 보험사 자산운용, 상품가격, 건전성에 미친 당일 채권금리의 영향은 확인할 수 없습니다.",
       "url": "",
-      "source": "제공 기사 목록"
+      "source": "기사 목록 확인 결과"
     },
     {
       "label": "환율·부동산",
-      "summary": "환율 또는 부동산시장 흐름을 다룬 기사가 없어 외화자산, 부동산 관련 익스포저 및 보험사 건전성에 대한 당일 영향은 확인할 수 없습니다.",
+      "summary": "제공된 기사 목록에는 원화 환율이나 국내외 부동산 시장의 당일 흐름에 관한 내용이 없습니다. 이에 따라 환율과 부동산 변수가 보험사의 운용자산 또는 건전성에 미친 영향도 기사만으로는 평가할 수 없습니다.",
       "url": "",
-      "source": "제공 기사 목록"
+      "source": "기사 목록 확인 결과"
     }
   ],
   "issues": [
     {
-      "tag": "제도·AI",
-      "title": "보험 AI 판단의 설명·재검토 기준과 독립 보험계약법 논의",
-      "summary": "보험 AI 판단의 근거 설명과 재검토 기준을 마련하고 보험계약법을 별도로 추진해야 한다는 제언이 한국보험신문, 매일경제 마켓, 라이센스뉴스에서 반복 보도됐습니다. AI 활용이 확대되는 보험산업에서 소비자보호와 규율 체계를 어떻게 정립할지가 핵심 쟁점으로 제시됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4YmNHSlV2ZVdFT05UV0NmazlsVGs5WjhNSWVxT3JDTFZzZWd3TFZTYmxKWkw3NC1vUlFJMl9NdXJWNTJ6UkZ3UDNGeS1OYi1McS1USDNVRUxmbUNoS0lQSU1zYTY5Y25Ea21F0gFvQVVfeXFMT1VfYTZNay01VjZwVW52Qm5UaUI4MUswaFFlRlhnOGxWUXlfMERheV9sZ0dnVV9MQ3gwZWNXeTdvRDVza0pNLUt2eXpIbGp2WjhJNkFKdUVDWEpRYlAyMGZGa3QwY1NwcXY0M0VUVUJJ?oc=5",
-      "source": "한국보험신문"
-    },
-    {
-      "tag": "소비자보호·판매채널",
-      "title": "소비자보호인증설계사 1기 70명 첫 배출",
-      "summary": "보험GA협회와 손해사정사회가 소비자보호인증설계사 70명을 처음 배출하고 인증서 수여식을 열었다는 보도가 여러 매체에서 나왔습니다. 보험 모집과 손해사정 현장에서 소비자보호 역량을 인증하는 제도가 출범했다는 점이 핵심입니다.",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsb0pxaEIxcEliT2hFd09UU05VdW1WTEhQanNIUThTQXE0eXdsWUdqVFl0NURPcGF6cmVLMWV1ZXVBYTU5TzNfVHJoWFMyYmpjVjNta1gtRlpiOHhVd3ptYkZqd2tKbjZLTEYw?oc=5",
+      "tag": "실손 정책",
+      "title": "실손보험 30년 성과·한계 진단과 정책 토론 본격화",
+      "summary": "금융감독원과 보험연구원 등이 실손보험 백서와 정책 토론회를 통해 운영 성과와 한계를 점검하고, 과잉 의료와 보장구조 문제를 논의했습니다. 보도 흐름은 개별 상품을 넘어 실손보험의 구조와 의료 이용 전반에 대한 제도 개선 논의가 본격화됐음을 보여줍니다.",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jWmF0akhyaEZIV1FsLVExLU96Q1E5RHotV2NoZG1PX20zdXhQVGNlblp0cDdlbVp0V3ZlRzBYTHdEMlczS21sS0duNmx2cjM1ZG5GLUNzLVk2VmdqYmw0UF9sNmprcTA5bnBR?oc=5",
       "source": "보험신보"
     },
     {
-      "tag": "사이버보안",
-      "title": "보험업계 고객정보 유출과 보안 비상",
-      "summary": "삼성화재 위탁업체의 고객정보 유출 소식과 미래에셋생명·한화생명 등 보험권의 보안 비상 관련 보도가 나왔습니다. 보험사의 위탁업체 관리와 고객정보 보호가 주요 리스크로 부각됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRczJ3VWlhUlBnSEU3X2E4VVJhbE9CVlNHNUpXckdxLUw1eG1ZNFdxYzJTMG4yUkI2T3lYdG10RW16Z0tfNTBpdFJ5?oc=5",
-      "source": "라이센스뉴스"
+      "tag": "상품·가격",
+      "title": "실손 자기부담률 상향 효과를 둘러싼 논의 확대",
+      "summary": "보도된 분석에서는 자기부담률을 10%포인트 높이면 가입자 연간 의료비가 3만9천원 줄고, 4세대 실손의 경우 연간 59만원 감소할 수 있다고 제시됐습니다. 자기부담률 조정이 의료비 절감과 보험 리스크 관리 수단으로 논의되는 동시에 가입자의 부담 변화도 함께 따져야 할 쟁점으로 부상했습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrTGEyd0szdU4zSFFUc24xOFotR1VSSWRsUEJiNlpKYWNYQ0FsazBIcDZwTi0tRk0waU15c3JJS1pRMV9sN0tkbDBkaWZlUmw0RzZxUXdqNmZmOV94RlcybtIBYEFVX3lxTFBrTGEyd0szdU4zSFFUc24xOFotR1VSSWRsUEJiNlpKYWNYQ0FsazBIcDZwTi0tRk0waU15c3JJS1pRMV9sN0tkbDBkaWZlUmw0RzZxUXdqNmZmOV94Rlcybg?oc=5",
+      "source": "연합뉴스"
     },
     {
-      "tag": "의무보험·플랫폼",
-      "title": "배달종사자 보험 가입 의무화와 사업자 과태료",
-      "summary": "신규 배달종사자에게 교통안전 교육과 보험 가입을 의무화하는 내용 및 보험 미가입 사업자에 대한 과태료 부과가 보도됐습니다. 배달 플랫폼과 종사자의 보험 가입 관리가 제도상 의무로 다뤄지는 이슈입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GcHhwT2F5OG1oMmlYMWxRMzRER0ZPQnRmWG1yTU56RjBtUDJnNE9zWVkwYWh6RFJYSmtZSDN3bGxWWlItaDhLcDhKbUFCYlMyeDNWc2JpMEhtUQ?oc=5",
-      "source": "한국경제"
+      "tag": "비급여·건전성",
+      "title": "고액 이용자와 비급여 쏠림에 보험금 관리 필요성 부각",
+      "summary": "실손 가입자 중 4%가 비급여 보험금의 절반을 받았다는 분석과 함께, 고액 이용자 1~4%에 보험금 최대 49%가 집중됐다는 보도가 나왔습니다. 비급여 가격·공급량과 의료공급자 등 제3자 리스크를 상품 설계 단계부터 관리해야 한다는 요구가 커졌습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RU1Q0eWd3c3lORUhyNXRFY0lwcHp3ZE00TWNuSlgtMW52ZngzUmgzYXlyLTZCQ29NUm1VcUpJWGV2T19ycjdORTNqSjNlZ21zWjBaOQ?oc=5",
+      "source": "매일경제"
     },
     {
-      "tag": "의료·AI",
-      "title": "의료 AI의 건강보험 등재·수가 보상 원칙 제안",
-      "summary": "의료 AI 기업 61곳과 의료기기산업협회·회원사들이 의료 AI의 건강보험 등재 평가와 수가 보상에 관한 원칙을 제안했다는 보도가 나왔습니다. 의료 AI를 건강보험에 적용할 때 평가와 보상 기준을 마련하는 문제가 쟁점으로 제시됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iNHppZGFVMkFhX1l1OXhFR2twbUdLWld6Qjl2WER0U2FQOXBWZl9va3d0OWhRWlNnZG5WQ09OTm1qWmlXcDliejJDRWQ3UHEwZXV1ZHRCRUlZd1pMVlVSZHRDTWk?oc=5",
-      "source": "메디포뉴스"
+      "tag": "건강보장",
+      "title": "중증·희귀난치 환자 197만명에 연 8천억원 지원",
+      "summary": "보건복지부는 중증·희귀난치 환자 197만명에게 연 8천억원을 지원하는 내용의 건강보험 보장 수준 확대를 제시했습니다. 공적 건강보장 확대가 실손보험을 포함한 민간보험의 보장 역할과 상품 설계 논의에 영향을 줄 수 있는 정책 이슈로 제시됐습니다.",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYk5SSFJaVF9SUWtSMktvTG80VE9lWHhDazduSEktcW82RTJLUFZubXl3OVk3dEVpWVg5VjJDV1RDcU80UHl4MHBwOHIzSVRQVHA2UGV2ek5LZmlQQUxGWW5uVjBaODRzakF0a2tzTndWVEdlU1ZEQXUyMEtPM1NCbFY2T3pCQ2x3eG41dEp0dXM0V0t0VVFNWXBud3d1c3dMeDlxV1JPQlhHcGdrWDRxSUp2TW50UFktWjJWVHFPN0I5RmFNNW1aT2M3SUFnMG4zR3d6TnROenY3Zw?oc=5",
+      "source": "보건복지부 대표홈페이지"
+    },
+    {
+      "tag": "신성장·상품",
+      "title": "의료 AI 건강보험 적용 논의 본격화",
+      "summary": "의료 AI의 건강보험 적용을 둘러싼 논의가 본격화됐고, 산업계가 적용 원칙을 제시했습니다. 의료 AI가 보험 보장과 급여체계에 편입될 때 필요한 기준과 이해관계 조정이 보험산업의 신규 상품·보장 논의로 이어질 수 있는 사안입니다.",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NZDl4SHZmbW9hYXpVNTlRZjNaZE9lMklxcm1YNDYxbTdzNDR5RXhsLWFGVFJOaUZEVm53dU1aOEhLc2VYOFYwYXNuaDlnSGJreXJ0NFBXbzNHRFRBMlRWLTE4cVFhME1Ya0hpcVp2eEJLQQ?oc=5",
+      "source": "의협신문"
     }
   ]
 }
