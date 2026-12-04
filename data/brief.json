@@ -1,70 +1,70 @@
 {
-  "updatedAt": "2026-12-03T22:11:21.644Z",
+  "updatedAt": "2026-12-04T11:36:06.467Z",
   "articleCount": 45,
-  "editorNote": "실손보험 백서와 정책 토론회, 자기부담률 조정, 비급여·의료공급자 리스크 관련 보도는 하나의 정책 이슈군으로 묶고, 동일 내용의 반복 보도는 대표 기사 중심으로 정리했습니다. 금융시장 관련 보도는 미국 주간 신규 실업보험 청구와 관련된 기사만 확인되며, 국내외 채권금리·환율·부동산 흐름은 기사 목록에 제시되지 않았습니다.",
+  "editorNote": "최근 24시간 기사 중 동일 사안을 다룬 보도를 통합했으며, 제공된 기사 목록에 없는 금융시장 수치와 방향은 추정하지 않았습니다.",
   "keywords": [
     "실손보험",
-    "자기부담률",
-    "비급여",
     "제3자 리스크",
-    "의료 AI"
+    "수수료 분급제",
+    "의료사고 책임보험",
+    "정보유출 보상보험"
   ],
-  "marketSummary": "미국 주간 신규 실업보험 청구가 시장 전망을 밑돌았다는 지표가 제시됐지만, 국내외 금리·환율·부동산 흐름은 확인되지 않아 보험시장에서는 실손보험의 보장구조와 비급여 관리 이슈가 금융시장 변수보다 두드러진 하루였습니다.",
+  "marketSummary": "제공된 기사에는 미국·국내외 금리, 환율, 부동산 등 금융시장 변수의 당일 흐름이 제시되지 않아 보험시장에 미친 구체적 영향은 확인할 수 없습니다.",
   "marketContext": [
     {
-      "label": "미국 고용지표",
-      "summary": "미국 주간 신규 실업보험 청구는 18만1천건으로 시장 전망치 19만5천건을 밑돌았습니다. 이 지표는 미국 금리 기대와 보험사의 해외채권 운용 여건을 살필 때 참고할 수 있지만, 제공 기사만으로 금리 방향이나 보험사 자산 영향까지 판단할 수는 없습니다.",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rdmg4LUxxbFVRZEJya2hhcXdKTHBRV0RFZDZRdVlZWl9EOUl6QjBuX3IyOEdsU3cwWHlaMFBBX2NJbXcwSGhDMmI3bWxSMjZSRVJnMU9tSFF5SkdBS3hWWlFrSkhNcGx5VUhDbS1WU1JOdw?oc=5",
-      "source": "KB Think"
+      "label": "미국 금리",
+      "summary": "제공된 기사 목록에는 미국 금리의 수준이나 변동이 언급되지 않았습니다. 미국 금리는 일반적으로 보험사의 해외채권 운용과 환헤지 비용, 장기 상품의 가격·수익성 점검에 연결되는 변수이지만 오늘의 영향은 판단할 수 없습니다.",
+      "url": "",
+      "source": "제공 기사 목록"
     },
     {
       "label": "국내외 채권금리",
-      "summary": "제공된 기사 목록에는 국내외 채권금리의 상승·하락이나 관련 시장 수치가 포함돼 있지 않습니다. 따라서 보험사 자산운용, 상품가격, 건전성에 미친 당일 채권금리의 영향은 확인할 수 없습니다.",
+      "summary": "국내외 채권금리의 움직임과 관련된 수치나 보도는 제공된 기사에 없습니다. 채권금리는 보험사의 운용자산 평가와 재투자 수익, 장기 보장성 상품의 가격·건전성 관리와 연결되므로 추가 확인이 필요합니다.",
       "url": "",
-      "source": "기사 목록 확인 결과"
+      "source": "제공 기사 목록"
     },
     {
       "label": "환율·부동산",
-      "summary": "제공된 기사 목록에는 원화 환율이나 국내외 부동산 시장의 당일 흐름에 관한 내용이 없습니다. 이에 따라 환율과 부동산 변수가 보험사의 운용자산 또는 건전성에 미친 영향도 기사만으로는 평가할 수 없습니다.",
+      "summary": "환율이나 부동산 시장의 변동을 다룬 기사는 제공된 목록에서 확인되지 않습니다. 두 변수는 외화자산 운용과 환위험, 부동산 관련 보험의 위험평가에 영향을 줄 수 있지만 기사만으로 당일 방향을 제시할 수 없습니다.",
       "url": "",
-      "source": "기사 목록 확인 결과"
+      "source": "제공 기사 목록"
     }
   ],
   "issues": [
     {
-      "tag": "실손 정책",
-      "title": "실손보험 30년 성과·한계 진단과 정책 토론 본격화",
-      "summary": "금융감독원과 보험연구원 등이 실손보험 백서와 정책 토론회를 통해 운영 성과와 한계를 점검하고, 과잉 의료와 보장구조 문제를 논의했습니다. 보도 흐름은 개별 상품을 넘어 실손보험의 구조와 의료 이용 전반에 대한 제도 개선 논의가 본격화됐음을 보여줍니다.",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jWmF0akhyaEZIV1FsLVExLU96Q1E5RHotV2NoZG1PX20zdXhQVGNlblp0cDdlbVp0V3ZlRzBYTHdEMlczS21sS0duNmx2cjM1ZG5GLUNzLVk2VmdqYmw0UF9sNmprcTA5bnBR?oc=5",
-      "source": "보험신보"
+      "tag": "제도·모집",
+      "title": "수수료 분급제 시행 앞두고 설계사 권익보호·생존권 논란",
+      "summary": "수수료 분급제 시행을 한 달 앞두고 보험설계사 권익보호를 요구하는 국민청원과 제도 전면 재검토 요구가 나왔고, 업계에서는 추가 규제가 생존권을 위협할 수 있다는 주장이 제기됐습니다. 모집 수수료 체계의 시행 방식과 설계사 부담이 제도 정착의 핵심 쟁점으로 부상한 사안입니다.",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9pSERwdV9YM3RjNHpSUEtEM004Q2htdnVkc1hhVnFiNzg2T2dRHWEdjU1o4cHh6eXFrdjdJYXkxTU5DaW5nbmtrR1FZVnNkd2FhSEhkMnNmbW43bXNCXzRlWEktX3RMMTI0QnNkRlBHMA?oc=5",
+      "source": "보험저널"
     },
     {
-      "tag": "상품·가격",
-      "title": "실손 자기부담률 상향 효과를 둘러싼 논의 확대",
-      "summary": "보도된 분석에서는 자기부담률을 10%포인트 높이면 가입자 연간 의료비가 3만9천원 줄고, 4세대 실손의 경우 연간 59만원 감소할 수 있다고 제시됐습니다. 자기부담률 조정이 의료비 절감과 보험 리스크 관리 수단으로 논의되는 동시에 가입자의 부담 변화도 함께 따져야 할 쟁점으로 부상했습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrTGEyd0szdU4zSFFUc24xOFotR1VSSWRsUEJiNlpKYWNYQ0FsazBIcDZwTi0tRk0waU15c3JJS1pRMV9sN0tkbDBkaWZlUmw0RzZxUXdqNmZmOV94RlcybtIBYEFVX3lxTFBrTGEyd0szdU4zSFFUc24xOFotR1VSSWRsUEJiNlpKYWNYQ0FsazBIcDZwTi0tRk0waU15c3JJS1pRMV9sN0tkbDBkaWZlUmw0RzZxUXdqNmZmOV94Rlcybg?oc=5",
-      "source": "연합뉴스"
+      "tag": "실손보험",
+      "title": "실손보험 적자·과잉진료 해법으로 제3자·비급여 관리 부상",
+      "summary": "실손보험이 5년간 9조8000억원 적자를 기록했다는 보도와 함께 제3자 리스크 감독 강화, 의료기관의 비급여 관리 필요성이 제기됐으며, 4세대 가입자의 연간 의료비가 1세대보다 59만원 적었다는 분석도 나왔습니다. 금융감독원·보험연구원 토론회와 30년치·19년치 데이터 논의는 보장 범위와 의료 이용 관리, 세대별 상품 구조를 함께 손봐야 한다는 방향을 보여줍니다.",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBoUHRYaDFQVHM4Zk9JVjcwSlV1djdTV0RTZHBEa2w1TEJMSDJxMUpUME0ydEFDamtQSXZqQbElYRWRYb29Ha3IwVm4yVlFzU1JJZ2VFdTg0aEc5empWN3FUUEd6aw?oc=5",
+      "source": "에너지경제신문"
     },
     {
-      "tag": "비급여·건전성",
-      "title": "고액 이용자와 비급여 쏠림에 보험금 관리 필요성 부각",
-      "summary": "실손 가입자 중 4%가 비급여 보험금의 절반을 받았다는 분석과 함께, 고액 이용자 1~4%에 보험금 최대 49%가 집중됐다는 보도가 나왔습니다. 비급여 가격·공급량과 의료공급자 등 제3자 리스크를 상품 설계 단계부터 관리해야 한다는 요구가 커졌습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RU1Q0eWd3c3lORUhyNXRFY0lwcHp3ZE00TWNuSlgtMW52ZngzUmgzYXlyLTZCQ29NUm1VcUpJWGV2T19ycjdORTNqSjNlZ21zWjBaOQ?oc=5",
-      "source": "매일경제"
+      "tag": "의료배상",
+      "title": "의료사고 책임보험 미가입 병원 제재 법안 논의",
+      "summary": "의료분쟁조정법을 시행 전부터 손보자는 논의와 함께 의료사고 책임보험에 가입하지 않은 병원에 업무정지 등 제재를 부과하는 법안이 발의됐습니다. 의무가입과 제재가 현실화될 경우 병원의 책임보험 가입 수요와 의료배상보험의 제도 설계가 주요 쟁점이 될 수 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MTFlEYjZySGxhZnBfV1B4ZjFfRzJTRGY5XzhrNWQwcHFNRFZvVkdENzNMdzRDU2RpSm1xc2xlbTE0UXBNZG55bk1mdmRSR3IwNjcxQ1c4TmZiM2RUQjk0dW5LSWhza0FzWE10TVdR?oc=5",
+      "source": "간호사신문"
     },
     {
-      "tag": "건강보장",
-      "title": "중증·희귀난치 환자 197만명에 연 8천억원 지원",
-      "summary": "보건복지부는 중증·희귀난치 환자 197만명에게 연 8천억원을 지원하는 내용의 건강보험 보장 수준 확대를 제시했습니다. 공적 건강보장 확대가 실손보험을 포함한 민간보험의 보장 역할과 상품 설계 논의에 영향을 줄 수 있는 정책 이슈로 제시됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYk5SSFJaVF9SUWtSMktvTG80VE9lWHhDazduSEktcW82RTJLUFZubXl3OVk3dEVpWVg5VjJDV1RDcU80UHl4MHBwOHIzSVRQVHA2UGV2ek5LZmlQQUxGWW5uVjBaODRzakF0a2tzTndWVEdlU1ZEQXUyMEtPM1NCbFY2T3pCQ2x3eG41dEp0dXM0V0t0VVFNWXBud3d1c3dMeDlxV1JPQlhHcGdrWDRxSUp2TW50UFktWjJWVHFPN0I5RmFNNW1aT2M3SUFnMG4zR3d6TnROenY3Zw?oc=5",
-      "source": "보건복지부 대표홈페이지"
+      "tag": "사이버·소비자보호",
+      "title": "정보유출 대응에서 보상보험과 사이버보험의 수요 불일치 부각",
+      "summary": "삼성증권이 정보유출 고객에게 지원금과 보상보험을 제공한다는 보도가 반복됐고, 사이버보험 시장은 외형 확대에도 보험사와 기업 사이에서 보장 수요가 엇갈린다는 지적이 나왔습니다. 정보유출 사고 대응과 사이버 위험 보장의 범위·수요를 어떻게 맞출지가 상품 경쟁과 소비자보호의 과제로 제시됐습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wZjgxbUFKa3ZPck9wekxlMW1kX3ZPODJ4YXpnTnFXcEZtbVVmNG1UeUluYmowaHBkTm56OGIwMTc5Z3RSRk5WdFgtcFFtQkhvNDg1akcyWlBaeDZ5ZGdHdnQ4Y0JhVzUt0gFuQVVfeXFMTTJZc0tkd1gzV2paelhPLVNmOUVZekdQN0RxWmZoWGhlRy1Ed3paRWNnX3hHZUhaVXlLRGRsb0M5bkhXcUJRLVpVUHZ3ZW9BYU1XSDVvVnpQdUd3WGVYdlJBeGI3dDNwMDBjbkFVNmc?oc=5",
+      "source": "머니투데이"
     },
     {
-      "tag": "신성장·상품",
-      "title": "의료 AI 건강보험 적용 논의 본격화",
-      "summary": "의료 AI의 건강보험 적용을 둘러싼 논의가 본격화됐고, 산업계가 적용 원칙을 제시했습니다. 의료 AI가 보험 보장과 급여체계에 편입될 때 필요한 기준과 이해관계 조정이 보험산업의 신규 상품·보장 논의로 이어질 수 있는 사안입니다.",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NZDl4SHZmbW9hYXpVNTlRZjNaZE9lMklxcm1YNDYxbTdzNDR5RXhsLWFGVFJOaUZEVm53dU1aOEhLc2VYOFYwYXNuaDlnSGJreXJ0NFBXbzNHRFRBMlRWLTE4cVFhME1Ya0hpcVp2eEJLQQ?oc=5",
-      "source": "의협신문"
+      "tag": "기후·신성장",
+      "title": "기후리스크·해상풍력 보험 인프라 확대 논의",
+      "summary": "금융권이 기후리스크 관리 범위를 여신과 보험 업무로 넓히는 가운데, 금융·보험업계와 한국선급은 해상풍력 단지 인증 활성화를 논의했습니다. 기후위험의 보험 업무 반영과 해상풍력 위험관리·인증 체계 구축이 보험의 새로운 관리·사업 영역으로 다뤄지고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16cFZKX2VjZFh3TUFDc1RrX3pkc3d1SEVBLU5vd1R4dDBnWlNCVmp6MWQ2SzVRX0RoY0hwSDFCek9LUWlHOFZOSDQ5NHZQYjd1THJkU2piSEFGcVNT?oc=5",
+      "source": "뉴스핌"
     }
   ]
 }
