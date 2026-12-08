@@ -1,70 +1,70 @@
 {
-  "updatedAt": "2026-12-07T04:23:10.290Z",
+  "updatedAt": "2026-12-08T08:22:38.327Z",
   "articleCount": 45,
-  "editorNote": "최근 24시간 기사 중 동일 사안을 반복 보도한 기사는 하나의 이슈로 통합했습니다. 제공된 기사 목록에는 미국 금리·국내외 채권금리·환율·부동산 등 금융시장 변동 수치나 방향이 포함돼 있지 않아 시장 흐름과 보험사의 자산운용·가격·건전성 간 영향은 판단을 유보합니다.",
+  "editorNote": "최근 24시간 기사 중 동일 내용을 반복 보도한 기사는 하나의 이슈로 통합했습니다. 제공된 기사 메타데이터에는 미국 금리·채권금리·환율·부동산의 당일 방향이나 수치가 포함되지 않아 시장 흐름은 확인 가능한 범위에서만 정리했습니다.",
   "keywords": [
-    "보험약관 개편",
-    "실손보험·비급여 관리",
-    "보험 가입설계 자동화",
-    "소비자보호",
-    "보험사기"
+    "실손보험료 인상",
+    "보험약관 간소화",
+    "FP AI 비서",
+    "암보험 배타적사용권",
+    "건보공단 특별사법경찰"
   ],
-  "marketSummary": "제공된 기사에는 미국 금리, 국내외 채권금리, 환율, 부동산 등 금융시장 흐름에 관한 정보가 없어 보험시장 관점의 오늘 금융시장 방향은 평가하기 어렵습니다.",
+  "marketSummary": "제공된 기사 목록에는 미국 금리, 국내외 채권금리, 환율, 부동산 등 금융시장 변수의 당일 흐름이 나타나지 않아 보험시장 관점의 시장 방향은 판단하기 어렵습니다.",
   "marketContext": [
     {
       "label": "미국 금리",
-      "summary": "제공된 기사에 미국 금리의 움직임이나 전망에 관한 내용이 없습니다. 따라서 생명보험사의 자산운용과 상품가격에 미치는 영향을 이 기사 목록만으로 연결해 설명할 수 없습니다.",
+      "summary": "제공된 기사 메타데이터에는 미국 금리의 방향이나 수치가 없습니다. 미국 금리는 국내외 채권시장과 보험사의 자산운용 여건, 장기보험 상품가격에 영향을 줄 수 있는 변수지만 이번 목록만으로 현재 영향을 평가할 수 없습니다.",
       "url": "",
       "source": "제공 기사 목록"
     },
     {
       "label": "국내외 채권금리",
-      "summary": "제공된 기사에 국내외 채권금리 수준이나 변동에 관한 내용이 없습니다. 보험사의 채권 운용, 금리 민감형 상품 가격, 건전성에 대한 영향도 판단할 근거가 없습니다.",
+      "summary": "국내외 채권금리의 움직임은 보험사의 채권 운용수익과 상품가격, 건전성에 연결되는 핵심 변수입니다. 다만 제공된 기사에는 관련 금리 수준이나 변동 내용이 없어 당일 영향은 확인되지 않습니다.",
       "url": "",
       "source": "제공 기사 목록"
     },
     {
-      "label": "환율·부동산",
-      "summary": "제공된 기사에 원·달러 환율이나 부동산 시장의 방향과 관련한 내용이 없습니다. 이에 따라 보험사의 외화자산·부동산자산 운용 및 건전성과의 연결점은 확인되지 않습니다.",
+      "label": "환율",
+      "summary": "환율은 외화자산의 평가와 해외투자 손익, 환헤지 여건에 연결될 수 있습니다. 그러나 제공된 기사 목록에는 환율의 변동 방향이나 보험사 영향에 관한 내용이 없습니다.",
       "url": "",
       "source": "제공 기사 목록"
     }
   ],
   "issues": [
     {
-      "tag": "규제·소비자보호",
-      "title": "금감원, 보험약관을 가입 특약 중심으로 개편",
-      "summary": "금융감독원이 보험약관을 가입한 특약만 담는 방식으로 바꾸고, 약관 용어를 쉽게 하며 보험금 지급 기준을 명확히 하는 방안을 추진한다는 보도가 이어졌습니다. 1600쪽 또는 1611쪽을 넘던 약관이 190쪽 수준으로 줄어들 전망이어서 약관 이해도와 보험금 분쟁에 영향을 줄 수 있는 소비자보호 이슈입니다.",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9vbmFZd2tHUW9CbUd0Ql84Yy1LcHd1LTZkRkQzclB3bGtnMmxJUlJ5OUhIQ3RrdHpBbWZGVTNBbU9abG92MU9iUWdPUGtmOVVITGV1UHQ5R2Q0M09pcG83SC0xaGE1SXZad3JUSUlWeGdiYWlV0gF0QVVfeXFMT29uYVl3a0dRb0JtR3RCXzhjLUtwd3UtNmRGRDNyUHdsa2cybElSUnk5SUhDdGt0ekFtZkZVM0FtT1psb3YxT2JRZ09Qa2Y5VUhMZXVQdDlHZDQzT2lwbzdILTFoYTVJdlp3clRJSVZ4Z2JhaVU?oc=5",
-      "source": "연합인포맥스"
+      "tag": "상품가격·실손",
+      "title": "내년 실손보험료 인상 전망과 5세대 전환 논의",
+      "summary": "기사들은 최근 5년간 실손보험 누적 적자와 월 보험료 부담을 배경으로 내년 4세대 실손보험료가 18~20% 오를 수 있다는 전망과 5세대 상품 전환 여부를 다뤘습니다. 실손보험의 손실 누적이 보험료 조정과 소비자의 상품 선택 문제로 이어지고 있다는 의미입니다.",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53Z3JTOE5vV2g5elJVTHBFNVlySUV4allKM1J5LXo0QXNVdndXaEt0MHFYMS1lbkt0SUQxeG1uWXFyNXBmcG1IZzRPODlQRlJaZXR6RnB1bVExVnpwbWJoek1FNmpCRFM0Q0Vz0gFwQVVfeXFMT0hTV2drYTh3aEVnMHlpQjF4UXhmN1A5TmZibkpmY3dndTNBTXVpSVlqOEt1R3FmM19jdTFMbFJZanozcTM0a1BLdlBuU21BY3BZM2ZJRVFJS2JuZFF6YlBDNEViTVE3amc0d0RBd0tUcw?oc=5",
+      "source": "머니투데이"
     },
     {
-      "tag": "디지털 전환",
-      "title": "삼성생명, 보험 가입설계 자동화로 작업시간 단축",
-      "summary": "삼성생명이 보험 가입설계안을 자동으로 제안하는 시스템을 도입해 기존 30분가량 걸리던 설계 작업을 10초 이내로 줄였다는 보도가 나왔습니다. 설계사 업무 효율을 높이고 고객 상담 역량을 강화하는 것이 도입 취지로 제시됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE55UmZLWnVzSmRBNHN5RjloeW5Qb2FmaHRYR0pMbXRLd0JwZFg1RVdONGZYVmloMXg0aXpEV0h5NkZ5M013NmJOMXJyN29uUQ?oc=5",
-      "source": "전자신문"
+      "tag": "소비자보호·약관",
+      "title": "내년 보험약관 간소화 추진…가입 특약과 지급 기준을 명확히",
+      "summary": "내년부터 보험약관에 가입한 특약 중심으로 내용을 담고 지급 기준을 명확히 하는 등 약관을 간소화한다는 기사가 나왔습니다. 같은 날 교보라이프플래닛생명의 치아보험이 보험약관 이해도 평가에서 1위를 기록했다는 보도도 이어져 약관의 가독성과 이해도가 소비자보호의 주요 과제로 부각됐습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5td1p1RUN4VnNpNXhuWUpYWWtfWEM2ZzE4cWpmTDY1dWtPM1VJWjhHZVk4eHgwallQdzh4d3ltUUlqUDdfSzFlZW1WWmdwNWQ5Tnp4Q09CNWo2NTR6dDhYNjZZQklPUk9y?oc=5",
+      "source": "녹색경제신문"
     },
     {
-      "tag": "건강보험",
-      "title": "실손보험, 비급여 관리와 공급자 참여 논의",
-      "summary": "실손보험이 공보험 보완 기능을 넘어섰다는 문제의식과 함께 공급자 참여 및 비급여 관리가 필요하다는 주장이 제기됐습니다. 별도 보도에서는 5세대 실손보험 전환과 이른바 반값 할인에 대한 사실관계가 다뤄져 실손보험 구조와 소비자 선택이 계속 쟁점이 되고 있습니다.",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tT0szQllzcEZRNTBvTjVKSXhuXzk0aUdYbE1tTV9iQ1dQZEc1eVpkbDFBbkxNbTY2ekhSYjRaZ0NILVdiTzhBRWlXaEpXQzBRZlRHWDZKTTNHbW1waHVTNFVjYjBpSW1xa015ag?oc=5",
+      "tag": "디지털전환·판매채널",
+      "title": "한화생명, 설계사 업무에 AI 비서 도입",
+      "summary": "한화생명은 보험설계사의 상담, 고객관리, 계약관리 등을 지원하는 ‘FP AI 비서’를 도입했습니다. 보험 영업 현장에서 AI를 활용해 설계사 업무를 지원하는 움직임이 여러 매체를 통해 반복 보도됐습니다.",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1SbTdlT0ptS294LXp2Y1p1OE9rWkpSSlZlTkFEbU9DYjdZVHRPaVFQRXFTcmdzZHd2LVlRS3FKSUpmeXhGRjFuZUZweWVUcndyUUlXLVlUS1RjR2Z5Z04zU2ZubndjNnNvMzBn?oc=5",
+      "source": "보험신보"
+    },
+    {
+      "tag": "상품혁신·보장확대",
+      "title": "동양생명, 암 치료 중 가입 가능한 암보험에 배타적사용권 9개월",
+      "summary": "동양생명이 암 치료 중에도 가입할 수 있는 암보험 상품으로 배타적사용권 9개월을 획득했다는 보도가 이어졌습니다. 기존 인수심사와 차별화한 가입 가능성이 상품 경쟁력과 보장 확대의 핵심 내용으로 제시됐습니다.",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03MjBFOGczbE9Gdnh6MDRqR1809zN3bTJGFkZpRGdiSkFyOGRLYmIzamlKYmE1VTRaVDNOLVdZbFhEeVRXZjU3MXVaeVFrSllldnFRTC1udDR0MjJBQkcyeE5HQ296WjdUOTZN?oc=5",
+      "source": "보험신보"
+    },
+    {
+      "tag": "보험제도·공공보험",
+      "title": "건강보험공단 특별사법경찰 권한 부여 논의 재부상",
+      "summary": "건강보험공단에 특별사법경찰 권한을 부여하는 방안이 국회 문턱을 넘을 가능성이 커졌다는 보도가 나왔습니다. 관련 권한 부여 논의가 다시 부각되면서 건강보험 관련 조사·수사 체계 변화 여부가 관심사로 제시됐습니다.",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aY1lZdFVVM0hCYTBiX1ZVTWVKMXRtSzQ2d3A0ZVRhaDAyZzEzRkhhMFdGc2k0cUlydW9MdEJsZk1LWXhkdzBWNW45U0w1aEtvTVVBTmV2dENXeUgwUGQ5cE5sc2Q5ejBrVTRHSQ?oc=5",
       "source": "약사공론"
-    },
-    {
-      "tag": "소비자보호",
-      "title": "NH농협손보, 소비자패널 제안 42건 채택",
-      "summary": "NH농협손해보험이 소비자패널 종합결과 발표회를 열고 소비자 제안 42건을 채택했다고 보도됐습니다. 채택 내용에는 치매 보장과 간병인 일당 안내 개선 등 보험상품·서비스 관련 사항이 포함됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYVExxRWQxUmFUenk5UExSRm9sUmdrMFYyS0VXcnFYUHZJWjZOVm92VXFQQWdydmVwcmJ5Z216dm9JTmdlSHFYZjdSc2lVMDJ4bzljZzl4SU80Zw?oc=5",
-      "source": "농민신문"
-    },
-    {
-      "tag": "보험사기",
-      "title": "녹취록·사고 조작 사례로 본 보험사기 대응",
-      "summary": "한 사건에서는 가입 당시 녹취록이 보험사기를 가려내는 근거로 제시됐고, 다른 사건에서는 가해 운전자가 11일 뒤 피해자로 바뀐 사고 조작 일당이 유죄 판결을 받았습니다. 두 보도는 계약 당시 기록과 사고 경위 확인이 보험사기 판단에 활용되는 사례를 보여줍니다.",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aT1VvRWxjT3NsN0w2eE5TUDFaeXdXbklOQ2ZNZmpFaHpfTGIxeTRNY2lZV0xIZlRXZlhkMUpZaExRWlpCNTBpNkRvNnA1UXJIcG9fZWJBbk42dw?oc=5",
-      "source": "한국경제"
     }
   ]
 }
