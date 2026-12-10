@@ -1,70 +1,70 @@
 {
-  "updatedAt": "2026-12-08T08:22:38.327Z",
+  "updatedAt": "2026-12-10T11:22:44.780Z",
   "articleCount": 45,
-  "editorNote": "최근 24시간 기사 중 동일 내용을 반복 보도한 기사는 하나의 이슈로 통합했습니다. 제공된 기사 메타데이터에는 미국 금리·채권금리·환율·부동산의 당일 방향이나 수치가 포함되지 않아 시장 흐름은 확인 가능한 범위에서만 정리했습니다.",
+  "editorNote": "최근 24시간 기사 중 동일한 사건을 반복 보도한 기사는 하나의 이슈로 통합했습니다. 제공된 기사 목록에는 미국 금리·국내외 채권금리·환율·부동산의 구체적 흐름이나 수치가 없어 금융시장 영향은 판단 가능한 범위만 반영했습니다.",
   "keywords": [
-    "실손보험료 인상",
+    "보험사기 대응",
+    "공사손해보험 의무화",
+    "KDB생명·IBK연금보험 합병",
     "보험약관 간소화",
-    "FP AI 비서",
-    "암보험 배타적사용권",
-    "건보공단 특별사법경찰"
+    "신산업보험"
   ],
-  "marketSummary": "제공된 기사 목록에는 미국 금리, 국내외 채권금리, 환율, 부동산 등 금융시장 변수의 당일 흐름이 나타나지 않아 보험시장 관점의 시장 방향은 판단하기 어렵습니다.",
+  "marketSummary": "제공된 기사 목록에서는 금융시장 변수의 방향과 수치가 확인되지 않아 보험사의 자산운용·상품가격·건전성에 미친 당일 영향을 특정하기 어렵습니다.",
   "marketContext": [
     {
       "label": "미국 금리",
-      "summary": "제공된 기사 메타데이터에는 미국 금리의 방향이나 수치가 없습니다. 미국 금리는 국내외 채권시장과 보험사의 자산운용 여건, 장기보험 상품가격에 영향을 줄 수 있는 변수지만 이번 목록만으로 현재 영향을 평가할 수 없습니다.",
+      "summary": "관련 금리의 최근 방향이나 수준이 기사 메타데이터에 제시되지 않아 보험사 자산운용 및 건전성에 대한 당일 영향은 판단할 수 없습니다.",
       "url": "",
-      "source": "제공 기사 목록"
+      "source": "기사 목록 미포함"
     },
     {
       "label": "국내외 채권금리",
-      "summary": "국내외 채권금리의 움직임은 보험사의 채권 운용수익과 상품가격, 건전성에 연결되는 핵심 변수입니다. 다만 제공된 기사에는 관련 금리 수준이나 변동 내용이 없어 당일 영향은 확인되지 않습니다.",
+      "summary": "국내외 채권금리 흐름과 변동 폭이 제공된 기사에 없어 보험상품 가격이나 보험사 자산 평가에 미친 영향을 확인할 수 없습니다.",
       "url": "",
-      "source": "제공 기사 목록"
+      "source": "기사 목록 미포함"
     },
     {
-      "label": "환율",
-      "summary": "환율은 외화자산의 평가와 해외투자 손익, 환헤지 여건에 연결될 수 있습니다. 그러나 제공된 기사 목록에는 환율의 변동 방향이나 보험사 영향에 관한 내용이 없습니다.",
+      "label": "환율·부동산",
+      "summary": "환율 또는 부동산 시장의 움직임을 다룬 기사가 없어 외화자산 운용이나 부동산 관련 보험·건전성에 대한 연결점을 산출할 수 없습니다.",
       "url": "",
-      "source": "제공 기사 목록"
+      "source": "기사 목록 미포함"
     }
   ],
   "issues": [
     {
-      "tag": "상품가격·실손",
-      "title": "내년 실손보험료 인상 전망과 5세대 전환 논의",
-      "summary": "기사들은 최근 5년간 실손보험 누적 적자와 월 보험료 부담을 배경으로 내년 4세대 실손보험료가 18~20% 오를 수 있다는 전망과 5세대 상품 전환 여부를 다뤘습니다. 실손보험의 손실 누적이 보험료 조정과 소비자의 상품 선택 문제로 이어지고 있다는 의미입니다.",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53Z3JTOE5vV2g5elJVTHBFNVlySUV4allKM1J5LXo0QXNVdndXaEt0MHFYMS1lbkt0SUQxeG1uWXFyNXBmcG1IZzRPODlQRlJaZXR6RnB1bVExVnpwbWJoek1FNmpCRFM0Q0Vz0gFwQVVfeXFMT0hTV2drYTh3aEVnMHlpQjF4UXhmN1A5TmZibkpmY3dndTNBTXVpSVlqOEt1R3FmM19jdTFMbFJZanozcTM0a1BLdlBuU21BY3BZM2ZJRVFJS2JuZFF6YlBDNEViTVE3amc0d0RBd0tUcw?oc=5",
-      "source": "머니투데이"
+      "tag": "보험사기",
+      "title": "신한라이프·메리츠화재, 보험사기 대응 성과 잇따라 인정",
+      "summary": "신한라이프와 메리츠화재가 조직적 보험사기 및 백내장·장기요양 관련 보험사기 적발·예방 성과로 금융감독원장상을 받았다는 보도가 여러 매체에서 반복됐습니다. 보험사기 대응 역량이 보험금 누수 방지와 소비자 보호의 핵심 과제로 부각됐지만, 관련 보도에는 소비자 보호 측면의 과제도 함께 언급됐습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBCeEpKLU1kYUVMLXlrUE5LLTBpQUlicUNab0x2ODBDWXZZemp5cDc2NFpTaXJzSmxpa2RfMzBLWTNvRi1rRU80bUJQUWdKUQ?oc=5",
+      "source": "전자신문·뉴스핌·보험신보 등"
     },
     {
-      "tag": "소비자보호·약관",
-      "title": "내년 보험약관 간소화 추진…가입 특약과 지급 기준을 명확히",
-      "summary": "내년부터 보험약관에 가입한 특약 중심으로 내용을 담고 지급 기준을 명확히 하는 등 약관을 간소화한다는 기사가 나왔습니다. 같은 날 교보라이프플래닛생명의 치아보험이 보험약관 이해도 평가에서 1위를 기록했다는 보도도 이어져 약관의 가독성과 이해도가 소비자보호의 주요 과제로 부각됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5td1p1RUN4VnNpNXhuWUpYWWtfWEM2ZzE4cWpmTDY1dWtPM1VJWjhHZVk4eHgwallQdzh4d3ltUUlqUDdfSzFlZW1WWmdwNWQ5Tnp4Q09CNWo2NTR6dDhYNjZZQklPUk9y?oc=5",
-      "source": "녹색경제신문"
+      "tag": "제도·공사보험",
+      "title": "서울시, 100억원 미만 공사에도 공사손해보험 가입 의무화",
+      "summary": "서울시가 화재·붕괴 등에 대비해 100억원 미만 중소 공공공사까지 공사손해보험 가입을 의무화한다는 기사가 여러 매체에 게재됐습니다. 의무가입 대상 확대는 중소 규모 공사의 위험 보장과 복구·보상 체계에 직접 영향을 주는 제도 변화로 제시됐습니다.",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLVlBMUJhOFB0Y2p5Q0M0WDFDYVZLNFhyMEtTa1B1SElCYTJ0U05UaENmYzA5R0ltSXpBMnNsRlR5Mm9GSHE0bG1FZjRqRnM0em1CZTNaaG5RZHlFNG1zTmhhVHNtME5wVkpwTVJqZFo3NGhYczlCdkJ0V0x1VFJOTWhQdDR6SVNKUEJZdUhpdFB0XzNNd0RDZ9IBrAFBVV95cUxOaFhoM093eTFQRUFNTU9QbF93eGF6eGh4eVNHak5WMUNXLVozc0RjdVVoVmsxYTZQRVFRbTdobm5JbG5WYWZhT2dwVE1DUnJMN0YtWXRCX1c3U2ZaQndtb1VKX0lZRHVuam9EQnNQdEwybVRLWVdXMDU3U0h4VFZEdjdGWW5mc05vS2NUMXB4UkVndlJMYTk3MGQ0UWFSYXpUQ25kajVSZVBWTWVV?oc=5",
+      "source": "조선비즈·대한경제·비즈워치 등"
     },
     {
-      "tag": "디지털전환·판매채널",
-      "title": "한화생명, 설계사 업무에 AI 비서 도입",
-      "summary": "한화생명은 보험설계사의 상담, 고객관리, 계약관리 등을 지원하는 ‘FP AI 비서’를 도입했습니다. 보험 영업 현장에서 AI를 활용해 설계사 업무를 지원하는 움직임이 여러 매체를 통해 반복 보도됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1SbTdlT0ptS294LXp2Y1p1OE9rWkpSSlZlTkFEbU9DYjdZVHRPaVFQRXFTcmdzZHd2LVlRS3FKSUpmeXhGRjFuZUZweWVUcndyUUlXLVlUS1RjR2Z5Z04zU2ZubndjNnNvMzBn?oc=5",
-      "source": "보험신보"
+      "tag": "생보 구조조정",
+      "title": "KDB생명·IBK연금보험 합병 검토 보도",
+      "summary": "산업은행이 매각이 여러 차례 무산된 KDB생명과 IBK연금보험의 합병을 검토한다는 보도가 잇따랐습니다. 합병은 KDB생명 매각 난항의 해법으로 거론됐지만, 기사들은 아직 검토 단계로 전했습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zZU41ZmZoTXoyZWlwc1pudEJuSzhFajljanR1SEctakJOeGdlR1I2eE1CSWJvNGt6VTdPUXVueDFneXhVcktkbmM5aEotOExjRmd3blpMQWtKOGZYWlJvRGlGNkl1Q2RBNHc?oc=5",
+      "source": "서울파이낸스·서울경제TV·아시아투데이"
     },
     {
-      "tag": "상품혁신·보장확대",
-      "title": "동양생명, 암 치료 중 가입 가능한 암보험에 배타적사용권 9개월",
-      "summary": "동양생명이 암 치료 중에도 가입할 수 있는 암보험 상품으로 배타적사용권 9개월을 획득했다는 보도가 이어졌습니다. 기존 인수심사와 차별화한 가입 가능성이 상품 경쟁력과 보장 확대의 핵심 내용으로 제시됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03MjBFOGczbE9Gdnh6MDRqR1809zN3bTJGFkZpRGdiSkFyOGRLYmIzamlKYmE1VTRaVDNOLVdZbFhEeVRXZjU3MXVaeVFrSllldnFRTC1udDR0MjJBQkcyeE5HQ296WjdUOTZN?oc=5",
-      "source": "보험신보"
+      "tag": "소비자보호",
+      "title": "보험 약관을 대폭 줄이는 방안, 실효성 논란",
+      "summary": "보험 약관을 현재의 10분의 1 수준으로 줄이는 방안이 소개됐지만, 서울신문은 소비자가 필요한 내용을 충분히 이해할 수 있을지 실효성에 의문을 제기했습니다. 약관 간소화의 핵심 쟁점은 문서 부담을 줄이는 동시에 보장 내용과 소비자 이해를 확보할 수 있느냐로 제시됐습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5GMFFFeElERG84SXpCYjduOW1ZQTY3akRKbnRZOE0tSzVRc3ZoNkxHR2YzZ1dMWlBJRnNKMTN4VEFRNXdhTU1tWWlGZjhaS3lWQ2k2VXB0U19wdWttUTZiWFRPVGlYeFlxTEdyVkJsRmVKeHZUeFRaT2pR?oc=5",
+      "source": "서울신문"
     },
     {
-      "tag": "보험제도·공공보험",
-      "title": "건강보험공단 특별사법경찰 권한 부여 논의 재부상",
-      "summary": "건강보험공단에 특별사법경찰 권한을 부여하는 방안이 국회 문턱을 넘을 가능성이 커졌다는 보도가 나왔습니다. 관련 권한 부여 논의가 다시 부각되면서 건강보험 관련 조사·수사 체계 변화 여부가 관심사로 제시됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aY1lZdFVVM0hCYTBiX1ZVTWVKMXRtSzQ2d3A0ZVRhaDAyZzEzRkhhMFdGc2k0cUlydW9MdEJsZk1LWXhkdzBWNW45U0w1aEtvTVVBTmV2dENXeUgwUGQ5cE5sc2Q5ejBrVTRHSQ?oc=5",
-      "source": "약사공론"
+      "tag": "재해보험",
+      "title": "풍수해보험, 우박 피해 보상 여부 안내",
+      "summary": "정책브리핑은 풍수해보험에서 우박 피해가 보상 대상에 포함되지 않는다고 안내하는 내용을 다뤘습니다. 자연재해별 보상 범위가 다를 수 있어 가입자가 보장 대상과 제외 위험을 확인해야 한다는 의미의 기사입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNS3ppODRlNGZnQzdwOHdDRUJZVUk2clBzRmpWWDNXenZWMTJtd0M1T3Z6QkxrYmZDSmwzcUY0NEZfenFweWNJV1ZIZUNCc2dnVV9KVEk1bmJjVzZsOVY5YXJwcHd4T3dDOTllOFNLdE9TNW1WYmR3V1M4M1FXZDBJT3B3UUJFRGc3T2tickE?oc=5",
+      "source": "정책브리핑"
     }
   ]
 }
