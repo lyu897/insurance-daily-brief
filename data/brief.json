@@ -1,70 +1,70 @@
 {
-  "updatedAt": "2026-12-11T12:10:43.154Z",
-  "articleCount": 45,
-  "editorNote": "최근 24시간 기사 중 동일 사안을 다룬 보도는 하나의 이슈로 통합했습니다. 서초구 AI 마음건강 상담서비스, 대구 동구 발달장애인 생활안심보험, 펫보험 연계 멤버십, IBK연금보험 합병 검토, 현대해상 자동차보험 고도화 관련 기사는 각각 중복 보도를 묶어 반영했습니다.",
+  "updatedAt": "2026-12-12T12:23:16.023Z",
+  "articleCount": 41,
+  "editorNote": "최근 24시간 기사 메타데이터를 기준으로 동일 사안을 통합했습니다. 금융시장 관련 내용은 기사 제목에 명시된 금리·자본조달·전세보증 이슈에 한정해 보험시장과의 연결점을 정리했습니다.",
   "keywords": [
-    "책임보험 의무화",
-    "실손보험",
-    "펫보험",
-    "판매수수료 분급제",
-    "보험정보 유출"
+    "보험사 M&A",
+    "자본·킥스",
+    "AI·사이버 리스크",
+    "상품 진화",
+    "소비자보호"
   ],
-  "marketSummary": "제공된 기사 메타데이터에는 미국 금리·국내외 채권금리·환율·부동산 등 금융시장 흐름이 포함돼 있지 않아, 이를 보험사 자산운용·상품가격·건전성과 연결해 판단할 수 없습니다.",
+  "marketSummary": "기사 흐름상 금리 변화에 따른 저축성보험 선호 가능성, 보험사의 자본조달·킥스 부담, 전세보증 이슈가 상품가격과 건전성 판단에 함께 영향을 주는 국면으로 나타났다.",
   "marketContext": [
     {
-      "label": "미국 금리",
-      "summary": "제공된 기사 메타데이터에 미국 금리의 변동이나 전망에 관한 내용이 없어 보험사 자산운용·상품가격·건전성과의 연결점을 판단할 수 없습니다.",
-      "url": "",
-      "source": "제공 기사 목록"
+      "label": "금리와 상품가격",
+      "summary": "금리가 오르면 저축성보험이 보장성보험보다 먼저 주목받을 수 있다는 분석이 제시됐다. 이는 금리 수준이 저축성보험의 상품 경쟁력과 보험사의 상품 구성에 연결되는 변수임을 보여준다.",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIYTJZY0xQS3pnOHhIdTJTRU95QWZhU1lCTzMyZ1l1SW1PVldLcFg5TTdDR1Q3cGRWWGppRVZTQ2VCci10LUJKRklfMkFSeXdoMUFOU2FDdDd0Yk5HTlBvX0hiMmVyT1Yw?oc=5",
+      "source": "보험매일"
     },
     {
-      "label": "국내외 채권금리",
-      "summary": "제공된 기사 메타데이터에 국내외 채권금리 흐름에 관한 내용이 없어 보험사 채권 운용과 건전성에 미치는 영향을 판단할 수 없습니다.",
-      "url": "",
-      "source": "제공 기사 목록"
+      "label": "자본조달과 킥스",
+      "summary": "KDB생명·IBK연금보험 합병 검토에서 자본 문제가 거론됐고, 별도 기사에서는 비슷한 킥스 수준에서도 자본조달 결과가 달라질 수 있다는 점이 다뤄졌다. 자본조달 여건은 보험사의 건전성 관리와 인수·합병 가능성에 직접 연결되는 변수로 제시됐다.",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iaE5aWkd2a25TWWRsSXZqcDVXek9qQW5yVkJSUnFiaEFDVTdOQkNaMkpKTU0tUWVibFQ4YnNhbzRIODJ4aEYtZ2pUT3lKVVl2UXVsa2gtQS1WTU54SE96V0dfUG1JbGVa?oc=5",
+      "source": "보험매일"
     },
     {
-      "label": "환율·부동산",
-      "summary": "제공된 기사 메타데이터에 환율이나 부동산 시장 흐름에 관한 내용이 없어 보험시장과의 연결점을 판단할 수 없습니다.",
-      "url": "",
-      "source": "제공 기사 목록"
+      "label": "부동산·전세보증",
+      "summary": "보증금을 돌려받지 못한 사례에서 보증보험 가입도 어려웠다는 보도가 나왔다. 부동산·전세보증 여건은 보증상품의 이용 가능성과 보험금 지급 관련 소비자 불안에 연결되는 변수다.",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XZDlTOHdHVVROLUk1ZDVSekF4VFhHYTVISkI2V1JMNXVRTDBvakNlbE9pX3ZqQnNBam9JelNnV3Y4TVBRajJXeC1yR1ZTbzNvVGlWM0pwNFN6dmFidmFfTDBQWXc4OGJvX2o5d0FKNURDTzg5YXFOc3NqNFZZeWPSAXNBVV95cUxPa19UZzNScnJyS0xlRV9MZzZ4TkZQS1lY2hJOTZfZUl5clJrZHEzNmxRc2xqWEZQWUJLazl0UlRPc251aUtQdFlZdTNNd0hmLXplbkRDdU0xckxrSzFKUUJMaEJJeHIyNjRuU1BGTVFVSF9B?oc=5",
+      "source": "땅집고"
     }
   ],
   "issues": [
     {
-      "tag": "제도·보상",
-      "title": "책임보험 의무화와 위험도 수가를 둘러싼 논쟁",
-      "summary": "책임보험 의무화 추진과 함께 위험도에 따른 수가 인상 가능성이 언급됐지만, 의료계에서는 시행 전 제재 법안의 철회를 요구하는 목소리가 나왔습니다. 의무가입 확대와 제재 여부, 위험도별 보상 수준이 책임보험 시장의 주요 쟁점으로 부상한 사안입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQV1ZWUVNtWUkxZ1J0ZUxPR21VMWRKU3ptSENZOF9OTW9aLUJaSTBaUEt1UUFfRjI0czhhbTZ6dVAxbnBzbVlRaU1nYTJ6UU9SWno5RnlmOA?oc=5",
-      "source": "MEDI:GATE NEWS"
+      "tag": "구조개편·자본",
+      "title": "KDB생명·IBK연금보험 합병 검토…생보사 M&A와 자본 문제가 부상",
+      "summary": "KDB생명과 IBK연금보험의 합병 가능성이 거론되는 가운데 기업은행의 고민으로 자본 문제가 지목됐다. 다른 보도에서도 카디프를 둘러싼 한국투자금융과 KDB생명의 행보가 생보사 M&A의 새 국면으로 언급됐다.",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBJWTdCdTNhLUlZTm10YkN1OWJEaE5XWGJEd2ttV2NTWW4wY3Atczljb1NQWXNWa0RFU2Z5NmNYYjRvaDd2ZE82TWc1RXExV0ZPOUo2MEdqZE9lZUc3N2tGemM4MA?oc=5",
+      "source": "에너지경제신문"
     },
     {
-      "tag": "실손·유병자보험",
-      "title": "실손보험 보장 축소와 갈아타기·유병자보험 분쟁 주의",
-      "summary": "백내장 관련 실손보험금이 크게 감소했다는 보도와 함께, 실손보험 갈아타기 때 확인할 사항 및 가입 전 질병을 둘러싼 유병자보험 분쟁이 다뤄졌습니다. 보장 변화와 약관 확인, 가입자 안내가 실손·유병자보험의 핵심 소비자 이슈로 제시됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tQkNubHUwRHZzUFFyQy1vV2pWWFpyVUN3V3R5Yjd1c043WG5qdjhNVTVERkpsSG5rekp5TThJSXQ2TTdORE1ua2lnQkR0R1pnREdWT3pvb29ORmp1X2szWDZhMVN1Vy1GRUE?oc=5",
-      "source": "병원신문"
+      "tag": "사이버·운영리스크",
+      "title": "미국 여러 주 보험·실업보험 시스템 사이버 공격 의심…서비스 중단",
+      "summary": "미국 17개 주 실업보험 시스템에서 사이버 공격이 발생했고 메릴랜드에는 비상사태가 선포됐다는 보도가 나왔다. 별도 보도에서는 9개 주 건강보험 거래소도 사이버 공격 의심으로 중단된 것으로 전해져 보험 관련 공공 시스템의 운영 리스크가 부각됐다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8ySDNDVG1fc3lQX1ZsUUJQWGNqejlCaXRqeVdyRXAwaVdHWG5hVUx3eldpZWFNMC05TDNZOFVkVlJvOXIzRkw3eVNFR1JDbWFDSzBRNDRZcUF3OWlqTmJlakhwd19OOUlCT1E?oc=5",
+      "source": "AI타임스"
     },
     {
-      "tag": "소비자·개인정보",
-      "title": "보험계약·설계사 개인정보 유출 정황…판매채널 보안 부각",
-      "summary": "글로벌금융판매 해킹으로 고객 보험계약 정보와 설계사 주민번호·계좌정보가 유출된 정황이 보도됐습니다. 보험계약 정보와 개인정보를 함께 다루는 판매채널의 사이버 보안이 중요한 관리 과제로 부각된 사안입니다.",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXcFZiTmpNTmRNSzR6RkVpSks0WjZNS1lVaGNLWnRsSUdxNzZtYzdGOHJCMlUxTFhydkNDVzdybVNTMjNGVlFtTGtiLTV4TGRFeXFzMVlqNWQyOEpDa0RYYkdZaXMwSDFlbWNFSg?oc=5",
-      "source": "데일리시큐"
+      "tag": "소비자보호·판매관행",
+      "title": "AI 보험금 거절 설명·재심 요구권부터 연말 절판마케팅까지",
+      "summary": "AI가 보험금 지급을 거절할 때 설명과 재심 요구권을 보장해야 한다는 주장이 제기됐다. 동시에 연말 보험시장에서 보험료 인상과 보장 축소를 내세운 절판마케팅이 한창이라는 보도가 나와 자동화 심사와 판매 과정의 소비자보호가 함께 쟁점이 됐다.",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jT3ItaDlDODZUY3WOW1CbWhQQ1FTRU1GeVc5RHVTWmhvUGtJVTZ4WUZkcGs4eXkyMklPOVNhelZ0TmVjQUlnaFBzclE4dmdOMXdyM3hTUVlCR2xkN3pUSmFMVkVsdUxw?oc=5",
+      "source": "보험매일"
     },
     {
-      "tag": "신시장·상품",
-      "title": "반려동물 600만 가구 시대, 펫보험 경쟁 확대",
-      "summary": "반려동물 가구 600만 시대를 배경으로 펫보험 경쟁이 본격화됐다는 보도가 나왔고, 보험에 가입하지 않아도 사료·숙박 할인 등을 제공하는 멤버십 사례도 소개됐습니다. 펫보험 시장에서 보험상품뿐 아니라 할인·서비스를 결합한 경쟁이 나타나고 있다는 의미입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IbWFBUDVZemhsQ3d1MGp6bHdXTWxZMG1lZ1JSOFFjT1d5SS1nam1VMG9ZVEF1Ml9vUUNKWnVicURhZE5TS0dxeVUwa29lc2ZDcnJwSEJROTJFV0ltRXAxbXA4TTRPTFRFZ1E?oc=5",
-      "source": "스포츠Q"
+      "tag": "상품·보장 진화",
+      "title": "연금·종신·암보험, 수익률·진단비에서 활용·치료·회복 중심으로 확대",
+      "summary": "변액·연금·종신보험은 수익률뿐 아니라 돈의 쓰임새를 강조하는 방향으로, 암보험은 진단비를 넘어 치료와 회복까지 보장하는 방향으로 소개됐다. 상품 설명서 개편과 자동차보험 할인특약 관련 보도까지 이어지며 보험상품의 기능과 전달 방식이 함께 변하고 있음을 보여준다.",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JemZNRW1KMTJ3b0ZiZHB5QVFUYlpJSzhqVThuaGdONjdMUG5UWkpiU1Q0V091dkJWWmpmVVE3WjBGdTZTQmF0UW5rT3RnaS1XRUpjWlRlMUFMenpVeTNacEwtUGJ1Zk9ITUFUems1Yw?oc=5",
+      "source": "보험저널"
     },
     {
-      "tag": "판매·경영전략",
-      "title": "판매수수료 분급제 시행과 보험업계 효율화·재편",
-      "summary": "보험 판매수수료 분급제가 내년 1월 시행될 예정인 가운데 AI 기반 영업 솔루션이 주목받고 있으며, 일부 보험사에서는 희망퇴직과 연금보험 합병 검토 관련 보도가 나왔습니다. 판매체계 변화와 비용 효율화, 계열·업체 간 재편이 보험사의 경영전략 이슈로 함께 부각됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfSnkxWDlhcG0wOVRGQm1oQlRzR0xOMUhlZDlZSHIxc21GNDVqTTE4S0htdUdIbUJNVFFYWnZaS2lpakpCNG1La0h3eTBtYkR3eG1CYlZtSFVYMFNN?oc=5",
-      "source": "뉴스핌"
+      "tag": "판매채널·건전성",
+      "title": "GA 규제 리스크와 자본조달 차이, 보험업계 재편 압력으로 부상",
+      "summary": "대형 GA 한국보험금융이 등록취소 위기에 놓이며 설계사 이탈 우려가 제기됐다. 한편 비슷한 킥스 수준에서도 롯데손보와 ABL생명의 자본조달 결과가 달랐다는 보도와 롯데손보 희망퇴직 소식이 전해져 판매채널과 비용·자본 관리가 업계의 주요 과제로 나타났다.",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTWl1ZEZOLV9iaDhOdEo3N1lLZ2ZzeHVtNTlWejFHYWlqVWVwT3FPaXFHOFNQQlVaRW9sc2NmTEY0Nl9lOS12QV9jRDVFQm1xd3NDNEkyYjlpTG9tRWk4TFdERFdLeVJZNkoxZExqNkdzazM1WDRYWm53OWVpUy1EMNIBlAFBVV95cUxNZzV2NGRJZDFlOUlHM0p5SjlOLUVfYXJEbnpFZzV0c3BLTnVpS1dLcmRQeFhrRjFNSUNFMTRkUEQ0cXF6cDViOHhXY1IzQTdfaEZjVEFYNk9vMlN6Wmhsbjl4TUZfLWRVMEtBMjJZYVBkYjEwVUhuNDhCQ3JZSG5uQjZ0RS0zYUJDNTdzbDZtT1ViWkRO?oc=5",
+      "source": "Chosunbiz"
     }
   ]
 }
