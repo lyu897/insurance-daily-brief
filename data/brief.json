@@ -1,70 +1,70 @@
 {
-  "updatedAt": "2026-12-12T12:23:16.023Z",
-  "articleCount": 41,
-  "editorNote": "최근 24시간 기사 메타데이터를 기준으로 동일 사안을 통합했습니다. 금융시장 관련 내용은 기사 제목에 명시된 금리·자본조달·전세보증 이슈에 한정해 보험시장과의 연결점을 정리했습니다.",
+  "updatedAt": "2026-12-13T10:06:33.798Z",
+  "articleCount": 45,
+  "editorNote": "최근 24시간 기사 메타데이터를 기준으로 동일 사안을 통합했으며, 기사에 명시되지 않은 시장 수치나 사실은 제외했습니다.",
   "keywords": [
-    "보험사 M&A",
-    "자본·킥스",
-    "AI·사이버 리스크",
-    "상품 진화",
-    "소비자보호"
+    "자본건전성",
+    "공동재보험",
+    "보험 수수료 개편",
+    "사이버보험",
+    "고령층·장기요양"
   ],
-  "marketSummary": "기사 흐름상 금리 변화에 따른 저축성보험 선호 가능성, 보험사의 자본조달·킥스 부담, 전세보증 이슈가 상품가격과 건전성 판단에 함께 영향을 주는 국면으로 나타났다.",
+  "marketSummary": "금리 상승이 공동재보험 거래 유인과 보험사의 자본건전성 이슈를 부각시키는 가운데, 고령층·장기요양 관련 보장 수요와 보험산업의 위험관리 과제가 함께 부상했습니다.",
   "marketContext": [
     {
-      "label": "금리와 상품가격",
-      "summary": "금리가 오르면 저축성보험이 보장성보험보다 먼저 주목받을 수 있다는 분석이 제시됐다. 이는 금리 수준이 저축성보험의 상품 경쟁력과 보험사의 상품 구성에 연결되는 변수임을 보여준다.",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIYTJZY0xQS3pnOHhIdTJTRU95QWZhU1lCTzMyZ1l1SW1PVldLcFg5TTdDR1Q3cGRWWGppRVZTQ2VCci10LUJKRklfMkFSeXdoMUFOU2FDdDd0Yk5HTlBvX0hiMmVyT1Yw?oc=5",
-      "source": "보험매일"
+      "label": "금리 상승",
+      "summary": "보험연구원은 금리 상승 시 공동재보험을 선제적으로 활용할 필요가 있다고 제시했지만, 다른 보도에서는 금리 상승으로 공동재보험의 거래 유인이 약화됐다고 전했습니다. 금리 방향은 공동재보험 활용 판단과 보험사의 자본관리 이슈에 연결됩니다.",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83YW5BTkxWYUNHamVTTjNBZGpzb21ZYW85Mm1ScGctRFN3a0RJTXpFdFpDVm1BMlFtLS1mRGYyUlctYUVYaE41dmRRRmZIQkVzeHptTlpVMEw0cERIRW5LTlBlLXlsNFYzYjgzaEVtVk_SAXRBVV95cUxPZV8ySWZfOXdSTzFFemEtQmN6eUdvVDF5enhyc2JDQ1l2aUt0WjFneXpjT3VQZnFYZHdZS2lzay1DNDQxRjZKLWZPVVVOaUI5ZVlxdkh0UGV4ejdVM1owdDJwZkRvM1BSUzNPZW5OS2hKQnRGaw?oc=5",
+      "source": "연합인포맥스"
     },
     {
-      "label": "자본조달과 킥스",
-      "summary": "KDB생명·IBK연금보험 합병 검토에서 자본 문제가 거론됐고, 별도 기사에서는 비슷한 킥스 수준에서도 자본조달 결과가 달라질 수 있다는 점이 다뤄졌다. 자본조달 여건은 보험사의 건전성 관리와 인수·합병 가능성에 직접 연결되는 변수로 제시됐다.",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iaE5aWkd2a25TWWRsSXZqcDVXek9qQW5yVkJSUnFiaEFDVTdOQkNaMkpKTU0tUWVibFQ4YnNhbzRIODJ4aEYtZ2pUT3lKVVl2UXVsa2gtQS1WTU54SE96V0dfUG1JbGVa?oc=5",
-      "source": "보험매일"
+      "label": "공동재보험 거래 유인",
+      "summary": "금리 상승 국면에서 공동재보험의 몸값과 거래 유인이 변하고 있다는 보도가 나왔습니다. 이는 보험사의 자본건전성 관리 수단으로서 공동재보험의 활용 여건과 연결됩니다.",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53X0ZNckRoS24xamFzVFRuNENXTkFrcnNEMzEyTkQ2blZWQWNNOGZ2N1NNTUd3aUV5WUxQQnhiSnhEREM2OFRwOEFwQWVFdHFrRWFnZ0xKMmkyQWt6ZHhYLWwwZXVhdmJ4R01r?oc=5",
+      "source": "라이센스뉴스"
     },
     {
-      "label": "부동산·전세보증",
-      "summary": "보증금을 돌려받지 못한 사례에서 보증보험 가입도 어려웠다는 보도가 나왔다. 부동산·전세보증 여건은 보증상품의 이용 가능성과 보험금 지급 관련 소비자 불안에 연결되는 변수다.",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XZDlTOHdHVVROLUk1ZDVSekF4VFhHYTVISkI2V1JMNXVRTDBvakNlbE9pX3ZqQnNBam9JelNnV3Y4TVBRajJXeC1yR1ZTbzNvVGlWM0pwNFN6dmFidmFfTDBQWXc4OGJvX2o5d0FKNURDTzg5YXFOc3NqNFZZeWPSAXNBVV95cUxPa19UZzNScnJyS0xlRV9MZzZ4TkZQS1lY2hJOTZfZUl5clJrZHEzNmxRc2xqWEZQWUJLazl0UlRPc251aUtQdFlZdTNNd0hmLXplbkRDdU0xckxrSzFKUUJMaEJJeHIyNjRuU1BGTVFVSF9B?oc=5",
-      "source": "땅집고"
+      "label": "자본건전성",
+      "summary": "IBK연금보험과 KDB생명 합병설 보도에서 핵심 관건으로 자본건전성이 제시됐습니다. 보험사 간 결합 검토가 자본 여력과 연결돼 논의되고 있다는 점에서 보험시장 구조 변화의 변수로 볼 수 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1iZTNQU21sbmpJbnd0TWpRc01QQVVtU2tGSEpmYTEtNVUtR0tzWDkzcnQ2QXpqUFU3aEFCeVlBcnlNZlZmMHZIeTFIZmZiUQ?oc=5",
+      "source": "전자신문"
     }
   ],
   "issues": [
     {
-      "tag": "구조개편·자본",
-      "title": "KDB생명·IBK연금보험 합병 검토…생보사 M&A와 자본 문제가 부상",
-      "summary": "KDB생명과 IBK연금보험의 합병 가능성이 거론되는 가운데 기업은행의 고민으로 자본 문제가 지목됐다. 다른 보도에서도 카디프를 둘러싼 한국투자금융과 KDB생명의 행보가 생보사 M&A의 새 국면으로 언급됐다.",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBJWTdCdTNhLUlZTm10YkN1OWJEaE5XWGJEd2ttV2NTWW4wY3Atczljb1NQWXNWa0RFU2Z5NmNYYjRvaDd2ZE82TWc1RXExV0ZPOUo2MEdqZE9lZUc3N2tGemM4MA?oc=5",
-      "source": "에너지경제신문"
+      "tag": "자본·구조조정",
+      "title": "IBK연금보험·KDB생명 합병설, 핵심 쟁점은 자본건전성",
+      "summary": "IBK연금보험과 KDB생명의 합병설이 제기된 가운데, 보도는 합병 검토의 핵심 관건으로 자본건전성을 지목했습니다. 보험사 결합 논의가 자본 여력 문제와 맞물려 있다는 점에서 향후 구조 변화의 쟁점으로 부상했습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1iZTNQU21sbmpJbnd0TWpRc01QQVVtU2tGSEpmYTEtNVUtR0tzWDkzcnQ2QXpqUFU3aEFCeVlBcnlNZlZmMHZIeTFIZmZiUQ?oc=5",
+      "source": "전자신문"
     },
     {
-      "tag": "사이버·운영리스크",
-      "title": "미국 여러 주 보험·실업보험 시스템 사이버 공격 의심…서비스 중단",
-      "summary": "미국 17개 주 실업보험 시스템에서 사이버 공격이 발생했고 메릴랜드에는 비상사태가 선포됐다는 보도가 나왔다. 별도 보도에서는 9개 주 건강보험 거래소도 사이버 공격 의심으로 중단된 것으로 전해져 보험 관련 공공 시스템의 운영 리스크가 부각됐다.",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8ySDNDVG1fc3lQX1ZsUUJQWGNqejlCaXRqeVdyRXAwaVdHWG5hVUx3eldpZWFNMC05TDNZOFVkVlJvOXIzRkw3eVNFR1JDbWFDSzBRNDRZcUF3OWlqTmJlakhwd19OOUlCT1E?oc=5",
-      "source": "AI타임스"
+      "tag": "자본관리",
+      "title": "금리 상승에 공동재보험 활용·거래 유인 엇갈려",
+      "summary": "보험연구원은 금리 상승 시 공동재보험을 선제적으로 활용할 필요가 있다고 제시했습니다. 반면 다른 보도는 금리 상승으로 공동재보험의 몸값이 낮아지고 거래 유인이 약화됐다고 전해, 금리 환경이 자본관리 수단의 활용 판단에 영향을 주고 있음을 보여줍니다.",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83YW5BTkxWYUNHamVTTjNBZGpzb21ZYW85Mm1ScGctRFN3a0RJTXpFdFpDVm1BMlFtLS1mRGYyUlctYUVYaE41dmRRRmZIQkVzeHptTlpVMEw0cERIRW5LTlBlLXlsNFYzYjgzaEVtVk_SAXRBVV95cUxPZV8ySWZfOXdSTzFFemEtQmN6eUdvVDF5enhyc2JDQ1l2aUt0WjFneXpjT3VQZnFYZHdZS2lzay1DNDQxRjZKLWZPVVVOaUI5ZVlxdkh0UGV4ejdVM1owdDJwZkRvM1BSUzNPZW5OS2hKQnRGaw?oc=5",
+      "source": "연합인포맥스"
     },
     {
-      "tag": "소비자보호·판매관행",
-      "title": "AI 보험금 거절 설명·재심 요구권부터 연말 절판마케팅까지",
-      "summary": "AI가 보험금 지급을 거절할 때 설명과 재심 요구권을 보장해야 한다는 주장이 제기됐다. 동시에 연말 보험시장에서 보험료 인상과 보장 축소를 내세운 절판마케팅이 한창이라는 보도가 나와 자동화 심사와 판매 과정의 소비자보호가 함께 쟁점이 됐다.",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jT3ItaDlDODZUY3WOW1CbWhQQ1FTRU1GeVc5RHVTWmhvUGtJVTZ4WUZkcGs4eXkyMklPOVNhelZ0TmVjQUlnaFBzclE4dmdOMXdyM3hTUVlCR2xkN3pUSmFMVkVsdUxw?oc=5",
-      "source": "보험매일"
+      "tag": "디지털 리스크",
+      "title": "해킹 피해 확산 속 사이버보험 성장과 위험관리 과제",
+      "summary": "해킹 피해가 늘면서 사이버보험 시장이 커지고 있지만, 위험관리가 과제로 제시됐습니다. 보험대리점까지 해킹 피해가 발생하고 금융당국이 보안 강화에 나섰다는 보도와 맞물려, 사이버 위험의 인수와 관리가 업계 현안으로 부각됐습니다.",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12X19WYndkdjZyR0dTY0REbnFwSUhvLW11c2c5ZU8yNjhTdHFEbkhLVmtKMkFrNlZ4SjY2amZQYzVEYUd0cnNqdmItQ2NKaXFGU0dZa01FOGFxYmo5aGZqUzFQTllrdHhpR3Q40gFwQVVfeXFMTWxSdXRiaXJzS24zN21SOURFc3ItQ0c2NjFhR29nbkZxM21xcGZBRU9VWUJCTV9POHNqN0QxcjRORVA2Y00yRm0wMGppTmVaQzZ6NGphY0M3NkRKNDh5T2hJWHJQSGdRanExdTRHQWt3SQ?oc=5",
+      "source": "머니투데이"
     },
     {
-      "tag": "상품·보장 진화",
-      "title": "연금·종신·암보험, 수익률·진단비에서 활용·치료·회복 중심으로 확대",
-      "summary": "변액·연금·종신보험은 수익률뿐 아니라 돈의 쓰임새를 강조하는 방향으로, 암보험은 진단비를 넘어 치료와 회복까지 보장하는 방향으로 소개됐다. 상품 설명서 개편과 자동차보험 할인특약 관련 보도까지 이어지며 보험상품의 기능과 전달 방식이 함께 변하고 있음을 보여준다.",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JemZNRW1KMTJ3b0ZiZHB5QVFUYlpJSzhqVThuaGdONjdMUG5UWkpiU1Q0V091dkJWWmpmVVE3WjBGdTZTQmF0UW5rT3RnaS1XRUpjWlRlMUFMenpVeTNacEwtUGJ1Zk9ITUFUems1Yw?oc=5",
-      "source": "보험저널"
+      "tag": "판매채널",
+      "title": "보험 수수료 개편에 GA업계 반발",
+      "summary": "보험 수수료 개편을 두고 GA업계가 설계사 생존권을 위협할 수 있다며 반발하고 있습니다. 수수료 체계 변화가 GA와 설계사의 영업 기반에 영향을 줄 수 있다는 점에서 보험상품 판매채널의 주요 쟁점으로 떠올랐습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WTW8xUURGeWQySXZWeWpLandyR0N3eTBpdmpPSVFhUk5hZFBNSmVmdEVLS3l1ZXo3WlB3R0FoZVg2ZXNhTC11X2ExaUo4NTE3dWhiR3dNbGQxQQ?oc=5",
+      "source": "파이낸셜뉴스"
     },
     {
-      "tag": "판매채널·건전성",
-      "title": "GA 규제 리스크와 자본조달 차이, 보험업계 재편 압력으로 부상",
-      "summary": "대형 GA 한국보험금융이 등록취소 위기에 놓이며 설계사 이탈 우려가 제기됐다. 한편 비슷한 킥스 수준에서도 롯데손보와 ABL생명의 자본조달 결과가 달랐다는 보도와 롯데손보 희망퇴직 소식이 전해져 판매채널과 비용·자본 관리가 업계의 주요 과제로 나타났다.",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTWl1ZEZOLV9iaDhOdEo3N1lLZ2ZzeHVtNTlWejFHYWlqVWVwT3FPaXFHOFNQQlVaRW9sc2NmTEY0Nl9lOS12QV9jRDVFQm1xd3NDNEkyYjlpTG9tRWk4TFdERFdLeVJZNkoxZExqNkdzazM1WDRYWm53OWVpUy1EMNIBlAFBVV95cUxNZzV2NGRJZDFlOUlHM0p5SjlOLUVfYXJEbnpFZzV0c3BLTnVpS1dLcmRQeFhrRjFNSUNFMTRkUEQ0cXF6cDViOHhXY1IzQTdfaEZjVEFYNk9vMlN6Wmhsbjl4TUZfLWRVMEtBMjJZYVBkYjEwVUhuNDhCQ3JZSG5uQjZ0RS0zYUJDNTdzbDZtT1ViWkRO?oc=5",
-      "source": "Chosunbiz"
+      "tag": "고령화·보장",
+      "title": "장기요양보험료 인상과 고령층 보장 수요 확대",
+      "summary": "내년 건강보험료는 동결되지만 장기요양보험료는 5.78% 오르고 국민연금 보험료율은 0.5%포인트 오른다는 보도가 나왔습니다. 건보 진료비에서 65세 이상 고령층 비중이 46%를 차지했다는 기사와 함께, 고령화와 장기요양 비용이 보험·사회보장 시장의 부담과 상품 수요에 연결되고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vaVVIT2lxLVVxbjgyY25EeWVTV0tVYXFKaElFb01PQU1VYnNiVTlKV3dQZ0x3bDR6U1JFUTRJcW9sS29FZjg2MENGQmRsNFRqRXFka3pCSW1EXzhNWE92WUpJU0c?oc=5",
+      "source": "매일일보"
     }
   ]
 }
