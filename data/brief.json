@@ -1,63 +1,69 @@
 {
-  "updatedAt": "2026-12-14T10:53:35.674Z",
+  "updatedAt": "2026-12-15T16:54:00.367Z",
   "articleCount": 45,
-  "editorNote": "보험상품 설명서 개편 관련 보도가 집중된 가운데, 판매수수료 분급제와 청년 고용보험 감소, 가계 보험 해지 및 외화보험 수요가 주요 이슈로 부각됐습니다.",
+  "editorNote": "최근 24시간 기사 중 동일한 금융당국 발표와 동일 상품·시장 동향을 하나의 이슈로 통합했습니다. 제공된 메타데이터에는 미국 금리·국내외 채권금리·환율의 방향이나 부동산시장 지표가 포함돼 있지 않아 금융시장 변수는 확인 가능한 범위만 별도로 표시했습니다.",
   "keywords": [
-    "보험상품 설명서 개편",
-    "보험 판매수수료 분급제",
-    "청년 고용보험 감소",
-    "가계 보험 해지",
-    "달러보험"
+    "보험사기 특별신고",
+    "간병보험",
+    "실손·자동차보험료",
+    "의료행위 재평가",
+    "건강·간편보험"
   ],
-  "marketSummary": "오늘 기사에 나타난 금융시장 변수는 고금리와 외화 수요로, 보험계약 유지 부담과 달러보험 판매 흐름에 각각 연결되는 모습입니다.",
+  "marketSummary": "제공된 기사 메타데이터에는 미국 금리, 채권금리, 환율, 부동산시장 등 금융시장 흐름이 제시되지 않아 보험사의 자산운용·가격·건전성에 영향을 주는 오늘의 시장 방향은 판단하기 어렵습니다.",
   "marketContext": [
     {
-      "label": "고금리·보험계약대출",
-      "summary": "보험계약대출 금리가 높았다는 보도가 나와 고금리가 보험계약 유지와 대출 이용 부담에 영향을 주는 변수로 제시됐습니다. 보험시장에서는 금리 수준이 계약자의 해지 및 대출 선택과 맞물려 상품 가격과 계약 관리 흐름을 점검하게 하는 요인입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5dVlCUEVEZGZqTjdNUkh5ZlRjTnU5NjgtanBUOGFWMHU4ZHhnVTN2UmRUd3U1cmR1MjR1ejhtd0pUUHQ0NEVIR2VYZkhweGR1aGdIS2hnRGc1SV9DRjRRa3FEamNLRm5SZVE?oc=5",
-      "source": "비즈월드"
+      "label": "미국 금리",
+      "summary": "제공된 기사 메타데이터에서 미국 금리의 수준이나 변동 방향은 확인되지 않습니다.",
+      "url": "",
+      "source": "기사 목록 미포함"
     },
     {
-      "label": "환율·외화 수요",
-      "summary": "달러보험 판매가 급증하고 엔화예금이 사상 최대를 기록했다는 보도가 나왔습니다. 이는 외화 관련 금융 수요가 보험상품 판매 흐름과 연결되고 있음을 보여주는 기사상 금융시장 변수입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BY25FdHlfUGJtRDNyQjE3ZXdzbEtETWd1N1MwY0pHS2hSNVFXMkljclQzdWVCN0ZSMmYwdXp3bEZkczlZNkRtQmZ3NUlhWlBkWmJhN1g4U3FPZw?oc=5",
+      "label": "국내외 채권금리·환율",
+      "summary": "국내외 채권금리와 원·달러 등 환율의 수치 또는 방향이 기사에 제시되지 않아 보험사 자산운용과 상품가격에 대한 당일 연결점을 확인할 수 없습니다.",
+      "url": "",
+      "source": "기사 목록 미포함"
+    },
+    {
+      "label": "부동산",
+      "summary": "부동산시장 지표는 제시되지 않았으며, 기사 목록에는 누수에 따른 주택 수리와 보험금 증가를 다룬 개별 손해 이슈만 포함돼 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnLWFwdEFYd3BhRUhETjB0QUhQMk9PNkRGdGx1NVBqdjFoZkt2ejBTMFRMeWxIb1N4UmtMeVRDVlNzU3RkSVliMnZvcjhYbXlDQjVlbE5ub19UQQ?oc=5",
       "source": "한국경제"
     }
   ],
   "issues": [
     {
-      "tag": "소비자보호·상품공시",
-      "title": "내년 4월부터 보험상품 설명서 개편…첫 장에 보험료·보장·해약환급금 요약",
-      "summary": "내년 4월부터 보험상품 설명서 첫 장에 보험료와 보장 내용, 해약환급금 등 핵심정보를 한눈에 보여주고 그림과 큰 글씨도 지원하는 개편이 시행됩니다. 소비자가 긴 설명서를 모두 살펴보지 않아도 주요 계약조건을 먼저 확인하도록 상품 안내 방식이 바뀌는 내용입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWRjdrblUwakFZUjFFS1hxSmRaY2RLU3MtclVzYU90Q0NLdHZNcUh4aElIWmtLa0EzUVZOc0JxT1UxYzdvelpsWnVBR3otYXhkZ2l4VmxSN0d3aUXSAWBBVV95cUxPMkJPc2FlMDFsU0FTblVvNXBpN0VNVzc3TEhLSXE5Q09OOEg3ZC1xXzFYUHBCdXY0aHNSUVB2MFQ1cktMTk5Pclh4VVBJVDVRTURScGhtandmQWxuMWlzaG4?oc=5",
-      "source": "연합뉴스"
+      "tag": "보험사기·실손",
+      "title": "금감원 보험사기 특별신고 155건 접수…55건 수사 착수",
+      "summary": "금융당국의 특별신고에 실손·자동차보험 관련 제보 155건이 접수됐고, 이 가운데 55건은 수사로 이어졌다. 미용시술을 도수치료로 둔갑하거나 병·의원이 보험금을 이중청구한 사례가 주요 내용으로 제시되면서 병원 내부자 제보와 포상금 제도가 부각됐다.",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5XNGVjSkJsM2Y0X255bGVtSHVXNzVJQkxlWUx4MUVNT1FWWWdtTGJoNHNjYWRLZHlma29jbGFULXRzZUdtZVF1dWtxbU5Ndw?oc=5",
+      "source": "전자신문"
     },
     {
-      "tag": "판매채널·수수료",
-      "title": "보험 판매수수료 분급제 임박…GA업계 반발 확산",
-      "summary": "보험 판매수수료를 나눠 지급하는 분급제와 지급 한도 축소를 앞두고 GA업계와 보험설계사들의 반발이 이어지고 있습니다. 관련 보도에서는 설계사 생계 불안과 업계의 제도 시행 부담이 핵심 쟁점으로 제시됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9oVHMwdFF6dkZKWTFYOU52Wi1hazludkh4VDhUTGIxbVV6M1U5UkR6WmJ6V1FTd0NSdEVnMFQtX0JOUVdPbTFidnUycG53RGNDc1N4WGVETzJDbFJp?oc=5",
-      "source": "뉴스핌"
+      "tag": "보험료",
+      "title": "실손·자동차보험료, 내년 인상 여부 관심",
+      "summary": "기사들은 실손보험과 자동차보험의 내년 보험료가 오를 가능성이 있는지를 주요 쟁점으로 다뤘다. 제공된 메타데이터에는 인상 여부나 구체적인 인상률이 확정됐다는 내용은 포함되지 않았다.",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1tdXpER0ZyZVNOWnRpYXZLUkVSNW9tRHN4ZVlvLXdJcWpldC1tZzNsX1IwWDJwb2NUM3NMMzVYV3hsU1ptM3lPU0stMExaUQ?oc=5",
+      "source": "전자신문"
     },
     {
-      "tag": "고용·사회보험",
-      "title": "청년 고용보험 가입자 51개월 연속 감소",
-      "summary": "29세 이하 청년 고용보험 가입자가 51개월 연속 감소해 역대 최장 감소 흐름을 보였다는 보도가 나왔습니다. 기사에서는 경력직 선호와 인공지능 확산이 감소 배경으로 언급돼 청년층의 고용보험 기반 축소가 계속되는 상황을 보여줍니다.",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2aDBUMF91VnpOTEgyMXpDS0RhcHgyTjFLRWJHVGpwaG1qQXd3LW9zWUxyUGlkRVN4R2RDUDd5YUxOejlHbHVxVEt4X2xVeEdkc3RjSVBkVzJONm_SAWBBVV95cUxPMGx1d3dwYXRXR0ZVbGZTemdmTTVMTnhtMFViQ0ZIdkswV1dYS0ZGQURiS0tJcmw3ZHFZb0pRaVR3RXhTUjdaOGZGWDJCdWJ6X2Nqck0weFh3NjNmbHJGb0M?oc=5",
-      "source": "연합뉴스"
+      "tag": "간병보험",
+      "title": "금융당국 모니터링 속 DB손보, 365일 간병일당 신담보 출시",
+      "summary": "금융당국이 간병보험을 모니터링하는 가운데 DB손해보험이 ‘365일 간병일당’ 신담보를 출시했다. 간병 보장 확대와 상품 경쟁이 이어지는 동시에 감독당국의 점검이 병행되고 있다는 점이 핵심이다.",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FZ1laM2ZSSUlSVFRydnF3VUxtdWsyQ18xR3dGbzJ5eTlpOF9raWNoek80cHpWajV3bXZGQ1FjcHhVdERETTdMSDhEaTRkVGJrSXdYMEc5ZTlZUXhiOEM0cEdkNFpOWS1pZGRxd3I4bw?oc=5",
+      "source": "보험저널"
     },
     {
-      "tag": "계약유지·가계부담",
-      "title": "생활비 부담에 가계 보험 해지 늘어",
-      "summary": "생활비 부담으로 가계의 보험 해지가 늘고 있다는 보도가 나왔습니다. 보험료 납부 여력이 낮아지면서 계약 유지 여부가 가계의 지출 부담과 연결되는 흐름이 나타났다는 의미입니다.",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOemtRWjRkYUFHVEhWVm9yTEQzUVExcWpVTURwMDlKLTVYempvRDVTYjNtajJaWE40NWR1N1hsNS15NkpqblVqRjRHSlRXMXMwVTdZX2hnU3BYZHpPMFRfUVlzTDVURzR5ZlJhTVFzLVJwT2FrZmdyLVgzSDR4NnJLSXBuYWxCT0RxY0xtVkJUUWQtakdSdXV0OG05Z3JUaXFVaHB5OEZoUTU0SndubFp1UkRyRThhSHBaeVpNMTFHUjNtOURlR2Y4Qk1UdEt1ZG1iNjZqUFpfQUp3NHlYSUJELVBQODB0cktaTzZERHZOeTIwal9RMGR1OUZR?oc=5",
-      "source": "위클리코리아"
+      "tag": "의료비·지급체계",
+      "title": "건강보험 의료행위 8551개 재평가…보험금 지급체계 영향 주목",
+      "summary": "건강보험 의료행위 8551개에 대한 재평가가 진행되며 수가 조정과 목록 삭제가 검토되고 있다는 내용이 보도됐다. 의료행위의 재분류가 보험금 지급체계에 미칠 영향이 보험업계의 주요 관심사로 제시됐다.",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdFBjTVNRWTlVQVRjZVZZSy1EYW13Zk9URUJhd2J0a3lqcUFFc0c3YmZoXzRvSlJCWG84djRyUHhNWHNkM2ZYUXYzQ0NkZThSS0Z4VDFKS2N2d09HbUpRd204RW1tcnlMWnQxTVRYSFJYRDRhZ1ZDY2pnWFItUThobEhYSDlNVmc3Q0NGcmdUSzYxY3VqekpB0gGrAUFVX3lxTFBmVUZqTGxCLU1FZ21sRzkzdWVleU1zQk9mdVJpX2tSTWZlRkFDREdwRk1CR3ctLXU0bDYtTkRhX3BGeHBOU3QtVk1mZEZ3c1lwVXh6dXFQdUhIRnhzZnJfSFZqTWI2cC1ja3VtUlNibGRqNlkzZUZfNF9heXBkMFRUYWZCZmg2eE5NbUxuZFU2YUlMS0ExRXZnZ3pjQlI3d1F5cTI2V3BNWHhFWQ?oc=5",
+      "source": "Chosunbiz"
     },
     {
-      "tag": "건강보험·상품전략",
-      "title": "보험사, 종합·간편건강보험 연만기 전환에 신중",
-      "summary": "보험사들이 종합·간편건강보험의 연만기 전환을 신중하게 검토하고 있다는 보도가 나왔습니다. 손해율과 손익을 따져 상품 구조를 조정하려는 움직임으로, 건강보험 상품의 수익성과 지속 가능성이 판단 기준으로 제시됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NZ3Mxc291VnVtclB5WmFicng3VnNEYlA1cWN2ZVFZMDNaR3Z1cVlqNFpmbUxSY0ZaRTBzMklXR2c0MF9yeG9MbURxN0d3NU0xSkIyek8ycF94SnlRa18xWkhJTEVGTDNZYVhzbVlmOA?oc=5",
+      "tag": "건강·간편보험",
+      "title": "건강보험 가입 증가와 간편보험 확대…성장·건전성 균형 과제",
+      "summary": "카카오페이손해보험은 건강보험 개정 후 가입자가 178% 증가했다고 보도됐고, 간편보험은 고령층·유병자 보장을 넓히며 시장 주력으로 부상하고 있다. 가입자와 외형 확대가 이어지는 가운데 간편보험의 성장과 건전성 균형이 과제로 제시됐다.",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFN1Qm5NbHBsZndyYkRSWlMtMUFRblFUTEJMX2RaV3NMbVlMNXNjejdEYTBZMzJXci1HTTFucDhYVTlfV2xPWnZ1NGMzdTh5VHpzXzJ3amR2V3J5N3hFNXotaklOUU5mQy1Ua0hWY2NoZw?oc=5",
       "source": "보험저널"
     }
   ]
