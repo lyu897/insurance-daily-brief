@@ -1,70 +1,70 @@
 {
-  "updatedAt": "2026-12-15T16:54:00.367Z",
+  "updatedAt": "2026-12-16T10:14:34.614Z",
   "articleCount": 45,
-  "editorNote": "최근 24시간 기사 중 동일한 금융당국 발표와 동일 상품·시장 동향을 하나의 이슈로 통합했습니다. 제공된 메타데이터에는 미국 금리·국내외 채권금리·환율의 방향이나 부동산시장 지표가 포함돼 있지 않아 금융시장 변수는 확인 가능한 범위만 별도로 표시했습니다.",
+  "editorNote": "제공된 최근 24시간 기사 메타데이터만 기준으로 중복 보도를 통합했습니다. 금융시장 관련 기사와 수치가 포함돼 있지 않아 시장 변수의 당일 방향은 판단하지 않았습니다.",
   "keywords": [
-    "보험사기 특별신고",
-    "간병보험",
-    "실손·자동차보험료",
-    "의료행위 재평가",
-    "건강·간편보험"
+    "GA 모집감독",
+    "보험사기",
+    "AI·디지털 보험",
+    "위험관리",
+    "개인정보 유출"
   ],
-  "marketSummary": "제공된 기사 메타데이터에는 미국 금리, 채권금리, 환율, 부동산시장 등 금융시장 흐름이 제시되지 않아 보험사의 자산운용·가격·건전성에 영향을 주는 오늘의 시장 방향은 판단하기 어렵습니다.",
+  "marketSummary": "제공 기사에는 미국 금리·채권금리·환율·부동산 등 금융시장 흐름이 포함돼 있지 않아, 오늘의 시장 변화를 보험사 자산운용·상품가격·건전성과 연결해 평가할 근거가 없습니다.",
   "marketContext": [
     {
       "label": "미국 금리",
-      "summary": "제공된 기사 메타데이터에서 미국 금리의 수준이나 변동 방향은 확인되지 않습니다.",
+      "summary": "제공된 기사 메타데이터에는 미국 금리의 상승·하락 또는 전망이 언급되지 않았습니다. 따라서 보험사의 해외채권 운용이나 상품가격·건전성에 미친 당일 영향은 판단할 수 없습니다.",
       "url": "",
-      "source": "기사 목록 미포함"
+      "source": "제공 기사 목록"
     },
     {
-      "label": "국내외 채권금리·환율",
-      "summary": "국내외 채권금리와 원·달러 등 환율의 수치 또는 방향이 기사에 제시되지 않아 보험사 자산운용과 상품가격에 대한 당일 연결점을 확인할 수 없습니다.",
+      "label": "국내외 채권금리",
+      "summary": "국내외 채권금리 흐름과 관련한 보도가 제공 기사에 없습니다. 이에 따라 보험사의 채권 평가와 자산운용 여건 변화를 기사 근거만으로 설명할 수 없습니다.",
       "url": "",
-      "source": "기사 목록 미포함"
+      "source": "제공 기사 목록"
     },
     {
-      "label": "부동산",
-      "summary": "부동산시장 지표는 제시되지 않았으며, 기사 목록에는 누수에 따른 주택 수리와 보험금 증가를 다룬 개별 손해 이슈만 포함돼 있습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnLWFwdEFYd3BhRUhETjB0QUhQMk9PNkRGdGx1NVBqdjFoZkt2ejBTMFRMeWxIb1N4UmtMeVRDVlNzU3RkSVliMnZvcjhYbXlDQjVlbE5ub19UQQ?oc=5",
-      "source": "한국경제"
+      "label": "환율·부동산",
+      "summary": "환율이나 부동산시장 변동을 다룬 기사가 제공되지 않았습니다. 보험사의 외화자산 운용, 부동산 관련 자산 및 건전성에 대한 당일 연결점도 확인되지 않습니다.",
+      "url": "",
+      "source": "제공 기사 목록"
     }
   ],
   "issues": [
     {
-      "tag": "보험사기·실손",
-      "title": "금감원 보험사기 특별신고 155건 접수…55건 수사 착수",
-      "summary": "금융당국의 특별신고에 실손·자동차보험 관련 제보 155건이 접수됐고, 이 가운데 55건은 수사로 이어졌다. 미용시술을 도수치료로 둔갑하거나 병·의원이 보험금을 이중청구한 사례가 주요 내용으로 제시되면서 병원 내부자 제보와 포상금 제도가 부각됐다.",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5XNGVjSkJsM2Y0X255bGVtSHVXNzVJQkxlWUx4MUVNT1FWWWdtTGJoNHNjYWRLZHlma29jbGFULXRzZUdtZVF1dWtxbU5Ndw?oc=5",
-      "source": "전자신문"
-    },
-    {
-      "tag": "보험료",
-      "title": "실손·자동차보험료, 내년 인상 여부 관심",
-      "summary": "기사들은 실손보험과 자동차보험의 내년 보험료가 오를 가능성이 있는지를 주요 쟁점으로 다뤘다. 제공된 메타데이터에는 인상 여부나 구체적인 인상률이 확정됐다는 내용은 포함되지 않았다.",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1tdXpER0ZyZVNOWnRpYXZLUkVSNW9tRHN4ZVlvLXdJcWpldC1tZzNsX1IwWDJwb2NUM3NMMzVYV3hsU1ptM3lPU0stMExaUQ?oc=5",
-      "source": "전자신문"
-    },
-    {
-      "tag": "간병보험",
-      "title": "금융당국 모니터링 속 DB손보, 365일 간병일당 신담보 출시",
-      "summary": "금융당국이 간병보험을 모니터링하는 가운데 DB손해보험이 ‘365일 간병일당’ 신담보를 출시했다. 간병 보장 확대와 상품 경쟁이 이어지는 동시에 감독당국의 점검이 병행되고 있다는 점이 핵심이다.",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FZ1laM2ZSSUlSVFRydnF3VUxtdWsyQ18xR3dGbzJ5eTlpOF9raWNoek80cHpWajV3bXZGQ1FjcHhVdERETTdMSDhEaTRkVGJrSXdYMEc5ZTlZUXhiOEM0cEdkNFpOWS1pZGRxd3I4bw?oc=5",
+      "tag": "감독·소비자보호",
+      "title": "금감원, GA 영향력 확대에 모집감독반 신설…상품설명서 개선도 추진",
+      "summary": "금감원이 GA 영향력 확대에 대응해 보험모집감독반을 신설하고 보험 감독·검사 지휘부를 개편했다는 보도가 나왔습니다. 금융당국은 보험상품설명서 첫 페이지에 핵심 내용을 요약하는 등 소비자보호 기조도 강화하고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zcFE5LXY5Sks2Rk03U0J4Z1RaMVg1UGdqOThwa0NHZ0pxOUVQcjc2S0p2cXBMQlJGbmVSY1lvQ083SGptY21KQWRFeWtkclEwMmFCUW5iQlJHSFhsY1pMd0tQWi1nWTRSNERWUDhvcw?oc=5",
       "source": "보험저널"
     },
     {
-      "tag": "의료비·지급체계",
-      "title": "건강보험 의료행위 8551개 재평가…보험금 지급체계 영향 주목",
-      "summary": "건강보험 의료행위 8551개에 대한 재평가가 진행되며 수가 조정과 목록 삭제가 검토되고 있다는 내용이 보도됐다. 의료행위의 재분류가 보험금 지급체계에 미칠 영향이 보험업계의 주요 관심사로 제시됐다.",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdFBjTVNRWTlVQVRjZVZZSy1EYW13Zk9URUJhd2J0a3lqcUFFc0c3YmZoXzRvSlJCWG84djRyUHhNWHNkM2ZYUXYzQ0NkZThSS0Z4VDFKS2N2d09HbUpRd204RW1tcnlMWnQxTVRYSFJYRDRhZ1ZDY2pnWFItUThobEhYSDlNVmc3Q0NGcmdUSzYxY3VqekpB0gGrAUFVX3lxTFBmVUZqTGxCLU1FZ21sRzkzdWVleU1zQk9mdVJpX2tSTWZlRkFDREdwRk1CR3ctLXU0bDYtTkRhX3BGeHBOU3QtVk1mZEZ3c1lwVXh6dXFQdUhIRnhzZnJfSFZqTWI2cC1ja3VtUlNibGRqNlkzZUZfNF9heXBkMFRUYWZCZmg2eE5NbUxuZFU2YUlMS0ExRXZnZ3pjQlI3d1F5cTI2V3BNWHhFWQ?oc=5",
-      "source": "Chosunbiz"
+      "tag": "보험사기",
+      "title": "의료계 제보부터 교통사고 위장까지 보험사기 대응 이슈 부상",
+      "summary": "의사·간호사 등의 보험사기 제보 155건 가운데 55건이 수사로 이어졌다는 보도가 나왔습니다. 설계사가 교통사고를 위장해 보험금을 가로챈 사건과 가족·지인을 동원한 보험사기 사건도 함께 보도돼 모집채널과 보험금 지급 과정의 관리 필요성을 보여줍니다.",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00UHdDTHRkWUptcjEtaUpXWFN3RktydkZRbUhDRGMxeXZ2emV3VDlERGY5SWFFS25Vd0VlQ3VsTmNjbkJWNHhIc2lvalo1MzJSa3hLdklBNXlqZnpYcl9rWjIyUWVZclFw?oc=5",
+      "source": "녹색경제신문"
     },
     {
-      "tag": "건강·간편보험",
-      "title": "건강보험 가입 증가와 간편보험 확대…성장·건전성 균형 과제",
-      "summary": "카카오페이손해보험은 건강보험 개정 후 가입자가 178% 증가했다고 보도됐고, 간편보험은 고령층·유병자 보장을 넓히며 시장 주력으로 부상하고 있다. 가입자와 외형 확대가 이어지는 가운데 간편보험의 성장과 건전성 균형이 과제로 제시됐다.",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFN1Qm5NbHBsZndyYkRSWlMtMUFRblFUTEJMX2RaV3NMbVlMNXNjejdEYTBZMzJXci1HTTFucDhYVTlfV2xPWnZ1NGMzdTh5VHpzXzJ3amR2V3J5N3hFNXotaklOUU5mQy1Ua0hWY2NoZw?oc=5",
-      "source": "보험저널"
+      "tag": "AI·디지털",
+      "title": "AI, 보험 운영·건강보험 심사·소비자 대응 전반으로 확산",
+      "summary": "카카오페이손해보험이 AI 기반 보험 서비스 혁신으로 CIO상을 받았고, 심평원은 건강보험 심사기준을 AI가 읽을 수 있는 데이터 형식으로 공개했습니다. AI를 활용한 실손보험 소송에서 가입자가 승소했다는 보도까지 이어지며 보험의 업무 효율화와 소비자 대응 양쪽에서 AI 활용이 부각됐습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjRVB2cGg1THlpSDRlU0FZZ2JMNi1INEJVcE5ZN3I5VFlaQ0hvV2VfcmM4RWFKVzNrSFZUUTJjOEZxdnFOd2tCLTdCRXA4c1h4UGY0QnQ3UkdDUGZ1SFhLZmVVaWJmUHZJRTdn?oc=5",
+      "source": "라이센스뉴스"
+    },
+    {
+      "tag": "위험관리",
+      "title": "소방·방재·보험 위험관리포럼 출범…예방과 보험 연계 추진",
+      "summary": "화재보험협회가 한국화재소방학회·한국보험학회 등과 함께 소방·방재·보험 위험관리포럼을 출범시키고 기념 세미나를 열었습니다. 보도는 재난 예방과 보험을 연계하는 위험관리 협력의 출발을 전했습니다.",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzemZyVXR4aEFZU0FrNUpmT09ubnIwczlBQkVGOXRiN0VMaDlYNW1lWHk4QndYRUdfWVI5eEI3cnA2R21XRl9rUjlLOHJOZmxGem93OWVTSlFGclhHelJORjdvMjRqYm13M0Vz?oc=5",
+      "source": "보험신보"
+    },
+    {
+      "tag": "사이버보안",
+      "title": "메트라이프 미국 단체보험 포털 데이터 노출 인정",
+      "summary": "메트라이프가 미국 단체보험 포털의 데이터 노출 사실을 인정했지만 피해 규모는 공개하지 않았다는 보도가 나왔습니다. 사고 규모가 확인되지 않은 가운데 보험사의 고객정보 보호와 사이버 리스크 관리가 핵심 쟁점으로 제기됐습니다.",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94cG11SXJZVGZmOGNmWTVhZG1Xc05IaE1hQWtFbnVxSTFrSUxFWE12N2dyNnYtS0J5UmlNazdTWlMxUkV6OFJiUHladXJ2MXNJVVVhLVF0WDA0RjJ2WTQ3NzRZQVZDQ2pCUUE0?oc=5",
+      "source": "보안뉴스"
     }
   ]
 }
