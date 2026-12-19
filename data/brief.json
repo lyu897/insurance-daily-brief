@@ -1,64 +1,70 @@
 {
-  "updatedAt": "2026-12-18T02:32:53.861Z",
+  "updatedAt": "2026-12-19T02:24:50.702Z",
   "articleCount": 45,
-  "editorNote": "최근 24시간 기사 중 동일 내용을 반복 보도한 기사는 하나의 이슈로 묶었으며, 제공된 기사 메타데이터에 나타난 사실만 반영했습니다.",
+  "editorNote": "최근 24시간 기사 메타데이터를 기준으로 유사 보도를 통합했습니다. 제공된 목록에는 미국 금리·채권금리·환율·부동산 가격의 구체적 흐름이 없어 해당 변수의 영향은 판단을 유보했습니다.",
   "keywords": [
     "선박 사이버보험",
-    "저축성보험 비과세",
-    "보험중개사 시험",
-    "실손보험",
-    "보험 AI"
+    "AI·디지털 전환",
+    "포용금융",
+    "자동차보험",
+    "저축성보험 비과세"
   ],
-  "marketSummary": "미국 주간 신규 실업보험 청구가 시장 전망치를 밑돈 가운데, 제공된 기사에서는 국내 보험시장과 직접 연결되는 금리·환율·부동산 흐름은 확인되지 않았습니다.",
+  "marketSummary": "제공된 기사 목록에서는 금리·환율·부동산 등 금융시장 흐름을 확인할 수 없어 보험사의 자산운용·상품가격·건전성에 대한 당일 시장 방향은 판단하기 어렵습니다.",
   "marketContext": [
     {
-      "label": "미국 고용지표",
-      "summary": "미국 주간 신규 실업보험 청구 건수는 18만1천건으로 시장 전망치를 밑돌았습니다. 제공된 기사만으로는 이 지표가 보험사의 자산운용, 상품가격 또는 건전성에 미친 구체적 영향은 확인되지 않습니다.",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByX1pOVFpJWTM4eXUwb3hPZmlEUkNPbkxIUVVsYWtPTmZhYV8zWnJnVENCaWxiSU82bTdid2c5S2xhSFBjQ1RRa1J5OHR3QkRmdkZ3MWF4RTVlLU16S3lrNmQzRHYtVmZiWVBKb01VZzU?oc=5",
-      "source": "연합인포맥스"
+      "label": "미국 금리",
+      "summary": "관련 기사나 수치가 제공되지 않아 최근 흐름은 확인할 수 없습니다. 따라서 보험사 자산운용과 상품가격에 미치는 영향도 이 자료만으로는 판단할 수 없습니다.",
+      "url": "",
+      "source": "제공 기사 목록"
     },
     {
-      "label": "국내외 금리·환율·부동산",
-      "summary": "제공된 기사 목록에는 국내외 채권금리, 미국 금리, 원·달러 환율 및 부동산 가격의 최근 흐름을 다룬 내용이 없습니다. 따라서 해당 변수와 보험사의 자산운용·상품가격·건전성 간의 구체적 연결점은 이번 브리프에서 제시하지 않습니다.",
+      "label": "국내외 채권금리",
+      "summary": "관련 기사나 수치가 제공되지 않아 최근 흐름은 확인할 수 없습니다. 보험사 자산운용 및 건전성과의 연결점도 기사 자료만으로는 확인되지 않습니다.",
+      "url": "",
+      "source": "제공 기사 목록"
+    },
+    {
+      "label": "환율·부동산",
+      "summary": "환율과 부동산 시장의 움직임을 다룬 기사가 없어 최근 흐름과 보험시장 영향을 판단할 수 없습니다.",
       "url": "",
       "source": "제공 기사 목록"
     }
   ],
   "issues": [
     {
-      "tag": "신상품·위험보장",
-      "title": "현대해상, 선박 사이버보험 국내 도입 추진",
-      "summary": "현대해상이 한국선급 및 영국 비즐리와 선박 사이버보험 도입·개발을 위한 업무협약을 체결했다는 보도가 여러 매체에서 나왔습니다. 해운업계의 사이버 위험에 대응하는 보험 안전망을 국내에 마련하려는 협력으로 보도됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xcFJhZkNLSmZhaW9qUnNZTl9pQkZIS0xyVkRNSzJmRVY0Sk5nYUFDWDdhOTdhMFRsVzN1UzFONmJXeTFkYlhsa2VVYkJQU0lfazd6S1Y0dnQ0UHM?oc=5",
-      "source": "연합뉴스"
+      "tag": "신상품·위험관리",
+      "title": "현대해상·한국선급·비즐리, 선박 사이버보험 국내 도입 추진",
+      "summary": "현대해상과 한국선급, 비즐리가 해운업계의 사이버 위험에 대응하기 위해 선박 사이버보험 시장을 공동 공략하거나 국내 도입을 추진한다는 보도가 여러 매체에서 나왔습니다. 해운 분야의 사이버 위험을 별도 보험상품으로 다루려는 협력 움직임이 이번 보도의 핵심입니다.",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5MRXZYdVFXdUMzd2VHTThqSm9naVg3Wm9rM2ZndS0xWFRVbWRkaWhjc2lpanFETWJ5NUljYUEwX3RvSEQzVnZWeDZ1UmJGTG9xN2V4T2NiMlg0Ml9ScmJoSVpHc2llTWxNRHZfQXRBa2M5dWs?oc=5",
+      "source": "한국해운신문 외"
+    },
+    {
+      "tag": "디지털 전환·사이버리스크",
+      "title": "AI·데이터 기반 보험 서비스와 사이버 위험 대응 확대",
+      "summary": "보험 플랫폼에서 설계사 없이 진단·가입하는 서비스가 확대되고, 라이나생명은 AI 비서와 협력을 추진했으며 보험업계의 AI·데이터 기반 디지털 전환 사례도 소개됐습니다. 동시에 AI발 사이버 공격 증가에 따른 보험·재보험시장 우려도 제기돼 디지털 활용과 위험관리 과제가 함께 부각됐습니다.",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFN1bWxiNl9uUXhXTWkwQndjWmdjcURwYVJwTFdNdFBYSU0xUTJFMDRVMkxfaEt5eXN6U1NPQk0wLTA1RW5Nb0paRlRPTzNxci1zZWc5VnVHMmR1b1dIN3Y0c0swLU1oeVNQc2dWaWdDWlfSAXRBVV95cUxPdTQ5bHBOMGYwNDRaazlON1BaTlRzcm1UZkxvRlZ9bFYyYU04RC0yN0RkTEtJVjRmR05WclVhRFV5Qi1rMkkwWmZDYS11M3UxOXhfZTNwS282MkRGVzdBZFI1cTVlXzEzdGZnMU1wTnVLaGpoaQ?oc=5",
+      "source": "IT조선 외"
+    },
+    {
+      "tag": "포용금융·안전망",
+      "title": "화재보험협회와 지자체, 보험 사각지대 대응",
+      "summary": "화재보험협회가 ‘사람 살리는 금융’ 또는 포용금융 캠페인에 참여했고, 지자체들은 마을회관의 AI CCTV 설치와 발달장애인 배상책임보험 지원을 추진했습니다. 캠페인과 지역 지원을 통해 보험 접근성이 낮거나 안전관리 공백이 있는 대상에 대응하려는 움직임이 보도됐습니다.",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10RTZlUTFtZGgxZjMyVkhQMGhXekFHN0VNMWk5SkhWdDdTdG9USUxHTmR0Zy1wMUxEVUwwbTVXakVLN0ZfeUxfVkUxS1FNY2RfQTVMNldITzF3RV9uZk9FMHl1YV9kRVM5c0tFVzFB?oc=5",
+      "source": "산업인뉴스 외"
+    },
+    {
+      "tag": "자동차보험",
+      "title": "자동차보험 의료비 환수·사기 등 손해사정 이슈 부각",
+      "summary": "자동차보험 지불보증 뒤 진료비 환수와 관련해 병원들의 승소가 이어졌다는 보도와 조직형 자동차보험사기 사례가 전해졌습니다. 의료비 지급·환수 기준과 보험사기 대응이 자동차보험의 보상 및 손해관리 쟁점으로 제시됐습니다.",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFM0bnNicXc4bnZPQmE0Z2tIMGxuTlJBZjhWWkIweXh6b3FnbElJX3dlRkN6bEtNSlR5a0c2eHhEYkpjR3hmQ0xzUXY2Y014WUJrakJVWm9ORlJrRlVIaG9YREdNQWFHUGx0WjliMWVIMms?oc=5",
+      "source": "메디칼타임즈 외"
     },
     {
       "tag": "상품·세제",
-      "title": "저축성보험 비과세 한도 확대 논의",
-      "summary": "보험연구원은 저축성보험의 비과세 한도 확대를 검토해야 한다고 제안했으며, 관련 보도는 가입자 다수가 비과세 혜택을 주요 가입 이유로 꼽았다고 전했습니다. 비과세 한도가 노후 준비와 저축성·연금보험 가입 결정에 영향을 준다는 문제의식이 제기됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90Yk9sbHFOWHVZQmFYTjU1VGExUTZRVFItYk9VeVQ2YzVocl9SMW9vNUZyOVJQNG83OGY4dGNPb292eDZscG9vbmlXN2JMTHg2NGNRSkJveVVzZWhBOU5rQ0k4N2hMQUo3N1hvUmd3QjbSAXRBVV95cUxObHZhQ2ppQ1R3YXYtbXZpTU9CSFFVX1kyNFQ2MjZEUHNpRmkwSXpZejUyMnlSMDl5Tkw5M2dsajI4dE42UDJqZzFhUXpFdU40Z0lmOGJELTRDRk82ck9VTVQyMTNGYVpSVmtBS21wNm00c1gyVw?oc=5",
-      "source": "연합인포맥스"
-    },
-    {
-      "tag": "보장성보험·의료",
-      "title": "실손보험 30년과 비급여 의료시장",
-      "summary": "실손보험이 의료시장에 미친 영향과 비급여 진료의 양면성을 짚는 기획 및 기자수첩 기사가 보도됐습니다. 실손보험의 역할을 돌아보는 동시에 비급여를 둘러싼 보험과 의료시장의 관계가 주요 쟁점으로 제시됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYeDNUMTJUWDJtbDBaODNid2RfMU4yb0UzSXFRNm8tQkt0Y3NPYnc2UUFacE1hMjJLZ0NDOElhd1VfZVhzb25nWjFZNDllM0l2bTNIVTNCTktjRVRsWmVnbElLSk50Tkltdy040gFvQVVfeXFMTVNoT04wSTVNSjQwX0tHRmZTMmw5NXFHNmF6RkxYMEdrZTFDMkJEUkZZcXp5ZGxwbzNvMFVGWDBNYkxvZkhLbUtSR0lpdkpvRXY3bnVycFdGZmR2b1BxWEhBalF6MkNZNEtXNHptYWZR?oc=5",
-      "source": "투데이신문"
-    },
-    {
-      "tag": "디지털·판매채널",
-      "title": "라이나생명, AI 에이전트와 보험서비스 결합",
-      "summary": "라이나생명이 AI 비서 ‘피클’과 협력해 보험서비스와 AI 에이전트를 결합한다고 밝혔다는 보도가 나왔습니다. 보험 가입자와의 서비스 접점을 AI 비서로 확대하려는 시도로 소개됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wOC1udF9BMXRiNF92cU1yTTJlZTN4YzlvWkhWUG1menE2LXpoWW5MNEVBZnh4cGhQYnUtN3kxS2J4dDVHeE1fTHcyYXItTmhzR0tvVUVYLV8ta3VJc0NyRE1uWGthZ1lRR3ZF?oc=5",
-      "source": "보험신보"
-    },
-    {
-      "tag": "인력·자격",
-      "title": "보험중개사 최종 합격자 327명",
-      "summary": "올해 보험중개사 최종 합격자는 327명으로 지난해보다 139명 늘었고, 합격률은 40.1%로 보도됐습니다. 손해보험중개사 합격자 증가와 함께 보험중개 전문인력 규모 변화가 주요 내용으로 다뤄졌습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tZ2I0cHAzQXVmdTdVUlF5bmNaSndCTkNjR1JnazZhdmZUZk5nYWZscXREWkxxVU4ycUwxOHBJZTIxVzhoRDk0WEt1S18zdVFyS2E0X25kOXA3SG_SAWBBVV95cUxPeWVTMlN6cEg5dVJYb1JRVnBoMzF6cFVlM1I1N2daRG5oLVZoaUMzNFNiV0JTdTlSdnpONHludUUxaGFCUlhTRER3QTJXMlphelBOWmo2bnRsdFpxd0ROTUM?oc=5",
-      "source": "연합뉴스"
+      "title": "저축성보험 비과세 한도와 가입 수요 논쟁",
+      "summary": "저축성보험 가입자 가운데 비과세 한도가 늘면 추가 가입하겠다는 응답이 65%라는 조사 보도와 비과세 축소에 따른 노후자금 이탈 우려가 함께 나왔습니다. 비과세 제도 변화가 저축성보험 가입 의향과 노후자금 운용에 영향을 줄 수 있다는 점이 쟁점으로 제시됐습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNRGVnN3VGbW1obnVoMnNGRXdwQW4zZk1yVHFlR2FZbDZBTExldWM1djZWSC0tZEpTWXM5emthRmJXN3l6U1ExRVFDeWFxQVJKVVlySE1hYnE3b0JOTEE?oc=5",
+      "source": "뉴스투데이 외"
     }
   ]
 }
