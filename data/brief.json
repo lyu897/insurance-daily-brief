@@ -1,70 +1,70 @@
 {
-  "updatedAt": "2026-12-19T02:24:50.702Z",
+  "updatedAt": "2026-12-20T02:03:26.335Z",
   "articleCount": 45,
-  "editorNote": "최근 24시간 기사 메타데이터를 기준으로 유사 보도를 통합했습니다. 제공된 목록에는 미국 금리·채권금리·환율·부동산 가격의 구체적 흐름이 없어 해당 변수의 영향은 판단을 유보했습니다.",
+  "editorNote": "실손보험료 인상 전망과 자동차보험 추가 인상 가능성 관련 보도가 대부분을 차지했으며, 제공된 기사 목록에는 미국 금리·채권금리·환율·부동산 등 금융시장 흐름을 직접 다룬 기사가 없습니다.",
   "keywords": [
-    "선박 사이버보험",
-    "AI·디지털 전환",
-    "포용금융",
-    "자동차보험",
-    "저축성보험 비과세"
+    "실손보험료 인상",
+    "자동차보험료",
+    "보험업계 적자",
+    "KDB생명 인수",
+    "펫보험 청구 간소화"
   ],
-  "marketSummary": "제공된 기사 목록에서는 금리·환율·부동산 등 금융시장 흐름을 확인할 수 없어 보험사의 자산운용·상품가격·건전성에 대한 당일 시장 방향은 판단하기 어렵습니다.",
+  "marketSummary": "제공된 기사만으로는 미국 금리·채권금리·환율·부동산 등 금융시장 흐름을 확인할 수 없어 보험사의 자산운용과 상품가격에 미친 영향을 판단하기 어렵습니다.",
   "marketContext": [
     {
       "label": "미국 금리",
-      "summary": "관련 기사나 수치가 제공되지 않아 최근 흐름은 확인할 수 없습니다. 따라서 보험사 자산운용과 상품가격에 미치는 영향도 이 자료만으로는 판단할 수 없습니다.",
+      "summary": "최근 미국 금리 흐름을 직접 언급한 기사가 없어 보험사의 채권 운용수익이나 상품가격에 대한 연결점을 확인할 수 없습니다.",
       "url": "",
-      "source": "제공 기사 목록"
+      "source": ""
     },
     {
       "label": "국내외 채권금리",
-      "summary": "관련 기사나 수치가 제공되지 않아 최근 흐름은 확인할 수 없습니다. 보험사 자산운용 및 건전성과의 연결점도 기사 자료만으로는 확인되지 않습니다.",
+      "summary": "국내외 채권금리 관련 정보가 제공되지 않아 보험사의 자산운용과 건전성에 미치는 영향을 평가할 수 없습니다.",
       "url": "",
-      "source": "제공 기사 목록"
+      "source": ""
     },
     {
       "label": "환율·부동산",
-      "summary": "환율과 부동산 시장의 움직임을 다룬 기사가 없어 최근 흐름과 보험시장 영향을 판단할 수 없습니다.",
+      "summary": "환율이나 부동산시장 변수를 다룬 기사가 없어 해외자산 평가, 부동산 익스포저, 지급여력에 대한 영향을 기사 근거로 설명할 수 없습니다.",
       "url": "",
-      "source": "제공 기사 목록"
+      "source": ""
     }
   ],
   "issues": [
     {
-      "tag": "신상품·위험관리",
-      "title": "현대해상·한국선급·비즐리, 선박 사이버보험 국내 도입 추진",
-      "summary": "현대해상과 한국선급, 비즐리가 해운업계의 사이버 위험에 대응하기 위해 선박 사이버보험 시장을 공동 공략하거나 국내 도입을 추진한다는 보도가 여러 매체에서 나왔습니다. 해운 분야의 사이버 위험을 별도 보험상품으로 다루려는 협력 움직임이 이번 보도의 핵심입니다.",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5MRXZYdVFXdUMzd2VHTThqSm9naVg3Wm9rM2ZndS0xWFRVbWRkaWhjc2lpanFETWJ5NUljYUEwX3RvSEQzVnZWeDZ1UmJGTG9xN2V4T2NiMlg0Ml9ScmJoSVpHc2llTWxNRHZfQXRBa2M5dWs?oc=5",
-      "source": "한국해운신문 외"
+      "tag": "상품가격·손해율",
+      "title": "실손보험료 내년 8~9% 인상 전망, 자동차보험도 추가 인상 가능성",
+      "summary": "다수 매체가 내년 실손보험료가 8~9% 오를 것으로 전망했고, 자동차보험료도 추가 인상 또는 2년 연속 인상이 추진될 수 있다고 보도했습니다. 실손보험의 최근 5년간 누적 적자 10조원이 인상 압박의 배경으로 제시되면서 가계의 보험료 부담 확대 우려가 커지고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BczRaQWhuajJpZ1l1eXpuNVhuakhEVjd5Q190MmxXdnAtMjlRRjlQT1BnbXJuOHMtanEwLWM4MFgwRFpLd211cTVkdUMyRGphaUxWS0F2NFpUMlHSAWBBVV95cUxNODhfME5VMkZYMUJrZFRqSW15b0hGR0dFc1ZWV1ZqMEtEcWkteS02MUVpOTd6azFiRDJxeGFkejBkYjJUV3B0RmdFSEw5WWpDeTJZQWJoV2VUWDk1STU1Uko?oc=5",
+      "source": "연합뉴스"
     },
     {
-      "tag": "디지털 전환·사이버리스크",
-      "title": "AI·데이터 기반 보험 서비스와 사이버 위험 대응 확대",
-      "summary": "보험 플랫폼에서 설계사 없이 진단·가입하는 서비스가 확대되고, 라이나생명은 AI 비서와 협력을 추진했으며 보험업계의 AI·데이터 기반 디지털 전환 사례도 소개됐습니다. 동시에 AI발 사이버 공격 증가에 따른 보험·재보험시장 우려도 제기돼 디지털 활용과 위험관리 과제가 함께 부각됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFN1bWxiNl9uUXhXTWkwQndjWmdjcURwYVJwTFdNdFBYSU0xUTJFMDRVMkxfaEt5eXN6U1NPQk0wLTA1RW5Nb0paRlRPTzNxci1zZWc5VnVHMmR1b1dIN3Y0c0swLU1oeVNQc2dWaWdDWlfSAXRBVV95cUxPdTQ5bHBOMGYwNDRaazlON1BaTlRzcm1UZkxvRlZ9bFYyYU04RC0yN0RkTEtJVjRmR05WclVhRFV5Qi1rMkkwWmZDYS11M3UxOXhfZTNwS282MkRGVzdBZFI1cTVlXzEzdGZnMU1wTnVLaGpoaQ?oc=5",
-      "source": "IT조선 외"
+      "tag": "신시장·특종보험",
+      "title": "선박 사이버보험 국내 출시 추진",
+      "summary": "한국선급과 현대해상 등이 업무협약을 맺고 선박 사이버보험의 국내 출시를 추진합니다. 선박의 사이버 위험을 보험으로 보장하는 새로운 상품 영역이 국내에 마련될 가능성을 보여줍니다.",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wQ1c3MGtIbS1CdDNnNnhaZ1hrLTJTZEE5UHNvNTM1MldOTmJzWGtjWXllek1hcEg5Y2pFdzlta3lWZG05WUlmMmFKRkJPWm1nQS1XODhsVkFPVnVXN3FiSnRXdDdaOTQ?oc=5",
+      "source": "연합뉴스TV"
     },
     {
-      "tag": "포용금융·안전망",
-      "title": "화재보험협회와 지자체, 보험 사각지대 대응",
-      "summary": "화재보험협회가 ‘사람 살리는 금융’ 또는 포용금융 캠페인에 참여했고, 지자체들은 마을회관의 AI CCTV 설치와 발달장애인 배상책임보험 지원을 추진했습니다. 캠페인과 지역 지원을 통해 보험 접근성이 낮거나 안전관리 공백이 있는 대상에 대응하려는 움직임이 보도됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10RTZlUTFtZGgxZjMyVkhQMGhXekFHN0VNMWk5SkhWdDdTdG9USUxHTmR0Zy1wMUxEVUwwbTVXakVLN0ZfeUxfVkUxS1FNY2RfQTVMNldITzF3RV9uZk9FMHl1YV9kRVM5c0tFVzFB?oc=5",
-      "source": "산업인뉴스 외"
+      "tag": "산업재편·자본",
+      "title": "KDB생명 인수전, 보험업계 M&A 향방에 관심",
+      "summary": "KDB생명 인수전이 보험업계 M&A의 마지막 퍼즐이 될지, 부실 위험을 떠넘기는 거래가 될지를 두고 관심이 커지고 있습니다. 거래 성사 여부와 인수 주체의 자본 부담이 보험산업 재편의 주요 변수로 거론됩니다.",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93Mk1NWDlZVVNnWWZiM0hQQktXZ3FnSHFxeHFtSVpvRnRjVVF5WnpmQmtHUXl5cm9vb0VLMGl4NkMyekdva0ZNeHBMXzJhaER2dHJ0LTFFUXp5MF9ma21GOVNSRjA?oc=5",
+      "source": "매일일보"
     },
     {
-      "tag": "자동차보험",
-      "title": "자동차보험 의료비 환수·사기 등 손해사정 이슈 부각",
-      "summary": "자동차보험 지불보증 뒤 진료비 환수와 관련해 병원들의 승소가 이어졌다는 보도와 조직형 자동차보험사기 사례가 전해졌습니다. 의료비 지급·환수 기준과 보험사기 대응이 자동차보험의 보상 및 손해관리 쟁점으로 제시됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFM0bnNicXc4bnZPQmE0Z2tIMGxuTlJBZjhWWkIweXh6b3FnbElJX3dlRkN6bEtNSlR5a0c2eHhEYkpjR3hmQ0xzUXY2Y014WUJrakJVWm9ORlJrRlVIaG9YREdNQWFHUGx0WjliMWVIMms?oc=5",
-      "source": "메디칼타임즈 외"
+      "tag": "소비자보호·상품구조",
+      "title": "보험약관의 방대한 분량과 해약환급금준비금 완화 논의",
+      "summary": "가입하지 않은 특약까지 포함해 보험약관이 1611쪽에 이르는 사례가 보도되며 소비자의 약관 이해와 알 권리 문제가 제기됐습니다. 해약환급금준비금 완화 가능성을 두고는 보험업계 내부에서도 의견이 엇갈리는 것으로 전해졌습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xUjBCSC1PSFBKeFBOXzZ3bF92QlVJNlFTamYyc09UaGZxUWRQa0pPZEFjcEd5dXloS2p5VHRRd3ZQSnFDZlFSc0sycWR0SzV6UTNvX3hoWEtGZw?oc=5",
+      "source": "브릿지경제"
     },
     {
-      "tag": "상품·세제",
-      "title": "저축성보험 비과세 한도와 가입 수요 논쟁",
-      "summary": "저축성보험 가입자 가운데 비과세 한도가 늘면 추가 가입하겠다는 응답이 65%라는 조사 보도와 비과세 축소에 따른 노후자금 이탈 우려가 함께 나왔습니다. 비과세 제도 변화가 저축성보험 가입 의향과 노후자금 운용에 영향을 줄 수 있다는 점이 쟁점으로 제시됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNRGVnN3VGbW1obnVoMnNGRXdwQW4zZk1yVHFlR2FZbDZBTExldWM1djZWSC0tZEpTWXM5emthRmJXN3l6U1ExRVFDeWFxQVJKVVlySE1hYnE3b0JOTEE?oc=5",
-      "source": "뉴스투데이 외"
+      "tag": "보험서비스·펫보험",
+      "title": "펫보험 표준영수증 도입으로 청구 간소화",
+      "summary": "22일부터 동물병원 50여곳에서 펫보험 청구에 활용할 수 있는 표준영수증이 발급됩니다. 보험금 청구를 위해 동물병원을 두 번 방문해야 하는 불편이 줄어들 것으로 보도됐습니다.",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOODZmNl81R2lueWNEMzFMbXNuQ0dsOUx6UTFCNnR0Uy1qSGxpWmZLSk5QRXM1NnJSQ3lfb090M3c3OHNoTGVsc3lJQk5MVDdyT1ZLeXpkdFdETlJPX3M3UGZ6ME94WmhndkxjNUFpbnk5ZzdUVkE1YURxRVZDMU5Xbw?oc=5",
+      "source": "이데일리"
     }
   ]
 }
