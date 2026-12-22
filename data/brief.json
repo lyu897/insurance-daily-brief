@@ -1,64 +1,70 @@
 {
-  "updatedAt": "2026-12-21T02:25:00.084Z",
+  "updatedAt": "2026-12-22T04:00:24.094Z",
   "articleCount": 45,
-  "editorNote": "최근 24시간 기사 중 동일한 사실을 반복 보도한 기사는 하나의 이슈로 통합했으며, 기사 제목과 메타데이터에 확인되는 내용만 반영했습니다.",
+  "editorNote": "최근 24시간 기사 중 동일한 내용의 실손보험료 절감·5세대 전환 기사, 전남·광주 농작물재해보험 가입기간 연장 기사, 보험개발원장의 ‘사람 살리는 금융’ 캠페인 기사, NH농협손보 디지털 개편 기사, 의료 AI 건강보험 등재 논의 기사는 각각 하나의 이슈로 통합했습니다. 제공된 기사 메타데이터에는 미국 금리·국내외 채권금리·환율·부동산 등 금융시장 수치나 흐름이 없어 해당 변수의 실제 움직임은 판단하지 않았습니다.",
   "keywords": [
-    "실손보험료 인상",
-    "자동차보험료",
-    "보험사기",
-    "펫보험 청구 간소화",
-    "기후보험"
+    "실손보험 5세대 전환",
+    "보험료 인상·인하",
+    "펫보험 활성화",
+    "보험 사각지대",
+    "농작물재해보험"
   ],
-  "marketSummary": "제공된 기사 기준으로 고금리와 증시 변동성이 가계의 보험료 부담과 변액보험 판매 여건에 동시에 영향을 주는 흐름이 나타났습니다.",
+  "marketSummary": "제공된 기사 메타데이터에는 미국 금리, 국내외 채권금리, 환율, 부동산 등 금융시장 흐름에 관한 정보가 없어 이를 보험사의 자산운용·상품가격·건전성과 연결해 판단할 수 없습니다.",
   "marketContext": [
     {
-      "label": "고금리",
-      "summary": "기사들은 고물가·고금리 상황에서 내년 실손보험료 인상이 가계 부담을 키울 수 있다고 전했습니다. 보험시장에서는 보험료 인상 논의가 소비자의 가입·유지 부담과 연결되는 변수로 부각됩니다.",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02VU05TDlvMFNjNG0wX0ZfSS0wUEV3eHc0Q1EzQ0JKMGV4Q3MwczFNQkJ3MXQ4cjNXeFFhMnl4Y1BfQjdObkVFcmgxX0w4OEdVTGljQUpyN2VKbGRiUXIzYlpFNE5BMW1tUGhYLWFuMVZBOFU0cmfSAWZBVV95cUxQNXVWenhUSkhIbGF6U2xBel9kYkN5TTZOQXRWTGo0WDBDY2UtSGc4WXJGTDh5NG5pWGdlR1F6b3BFclNMcGc5U3BlNG04QTB4R1VKdnlJdmdrbnY1bXBsVWVLdmhzRGc?oc=5",
-      "source": "동아일보"
+      "label": "미국 금리",
+      "summary": "제공된 기사에 미국 금리의 변동이나 전망이 언급되지 않아 보험사 자산운용, 상품가격, 건전성에 미치는 영향을 이 자료만으로 설명할 수 없습니다.",
+      "url": "",
+      "source": "제공 기사 없음"
     },
     {
-      "label": "증시 변동성",
-      "summary": "증시가 롤러코스터처럼 움직이면서 AI 변액보험이 고전하고 있다는 보도가 나왔습니다. 이는 시장 변동성이 주식형 자산과 연계된 보험상품의 판매·운용 여건과 맞물릴 수 있음을 보여줍니다.",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LR1ZEekx2NzFrb3dUNURCWmdHbVU3dXpKS2M5dDAyVkpqd2ZCNjU2SnVQRm1ZbXNuSlBZZnZJX21vRG5taTkyak15SFp5RmgwVHEwSUt6VFpFcEtnR1JaemZVSnVZLXJj?oc=5",
-      "source": "보험매일"
+      "label": "국내외 채권금리",
+      "summary": "제공된 기사에 국내외 채권금리 수준이나 변동이 포함돼 있지 않아 보험사의 채권 운용 및 건전성과의 연결점을 확인할 수 없습니다.",
+      "url": "",
+      "source": "제공 기사 없음"
+    },
+    {
+      "label": "환율·부동산",
+      "summary": "제공된 기사에 환율이나 부동산 시장의 움직임이 제시되지 않아 외화자산, 부동산자산 또는 관련 상품가격에 대한 영향을 판단할 수 없습니다.",
+      "url": "",
+      "source": "제공 기사 없음"
     }
   ],
   "issues": [
     {
-      "tag": "보험료·손해율",
-      "title": "내년 실손보험료 8~9% 인상 전망…자동차보험료도 인상 추진",
-      "summary": "여러 매체가 내년 실손보험료가 8~9% 오를 것으로 전망했고, 자동차보험료도 인상 검토 또는 추진 움직임이 있다고 보도했습니다. 실손보험의 누적 적자와 자동차보험의 손해율·보험료 부담이 함께 부각되며 상품가격 조정 압력이 핵심 쟁점으로 떠올랐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fYm91cXY0ODJlTWNJeW51WDlUUk5HLXNoR21IX1J4VlhQOS1LTEpkSnB3ZDBSRGwxaGstMS02VHFsTFZYZmFvYjcxSGhVdW5PWWNJZko1OWV0Yk9pYUVqN1JNN01Vcmc?oc=5",
-      "source": "연합뉴스TV"
-    },
-    {
-      "tag": "보험범죄",
-      "title": "고의 사고·피해 부풀리기 자동차보험사기 1,265건 적발, 360명 검거",
-      "summary": "경기남부경찰청 수사에서 고가 수입차 등을 이용해 고의 사고를 내고 피해를 부풀린 자동차보험사기 1,265건이 적발됐으며 360명이 검거됐습니다. 자동차보험금 누수를 유발하는 조직적 사기 수사가 이어지면서 보험금 지급 심사와 사기 대응이 주요 과제로 제시됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBUMmRpajQ1bFphQ3l4YlMtQ1c5bDVjUTQ1alJXSGxBQnBfM05ERFRpeEhaRm9qYXZtNGdFU1NfQ0NYTTA4TEtRYksxNHFzamdMNld3R01lSDFZS1B6VmtOX1dmUVhFUEloeWlIYVkxNE1wMl82RXpCLdIBeEFVX3lxTFBYU1VHQkxfZElvbmtqODRXVFMzYnRPcW5BWDUzMHZJQXoyLWtGdUE4WkNyOWY3ZktBR2F6SHVTRWJ1enotM0FjVjlzSTZSMVc5cTRGakg2ZlAzeVpDTTVkSUlCWGNVZEkxWkVYQkFmdFFXcVNOdVQ4aw?oc=5",
-      "source": "MBC 뉴스"
+      "tag": "상품가격·실손",
+      "title": "실손보험료 인상과 5세대 전환 할인 안내가 동시에 부상",
+      "summary": "내년 자동차보험료는 1% 인하되는 반면 실손보험료는 9% 인상될 것으로 보도됐고, 금융감독원과 여러 매체는 5세대 실손 전환 및 선택형 할인특약을 통한 보험료 절감 방안을 안내했습니다. 다만 비급여 진료가 잦은 가입자는 5세대 전환을 신중히 판단해야 한다는 점도 함께 제시돼, 보험료 부담 완화와 보장 축소 가능성을 함께 비교해야 하는 이슈로 부각됐습니다.",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTWh1aHhTRGJvQVhMN09HZTRfV1pIZkRfaURCaXc2NDVXYURMTngwSXA2QVlaT0RwNXpHaHNtMVZXTlRoNjdUMnhjSjhfV051OHZ5MmJHWHoxd1ZFMzJRcGU2YTVUVmpMSUtRUTQ5d1o4ZFJ6NlZDanl6S3BhRWZEaUVTQjgxMHE3T0laYnRn?oc=5",
+      "source": "조선일보"
     },
     {
       "tag": "펫보험",
-      "title": "동물병원 표준영수증 도입 추진…펫보험 청구 간소화",
-      "summary": "동물병원 표준영수증이 22일부터 도입돼 펫보험 청구 때마다 서류를 발급받는 불편을 줄이는 방안이 추진됩니다. 진료비 증빙이 표준화되면서 펫보험 청구 절차를 간소화하려는 제도 변화가 보험 이용 경험에 영향을 줄 전망입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBteE05RS0ySk9kYlhaVTA2WkNWVnBYci1nblFUbmJyUnVkZjkzeGh4OW1Uay1Zb1RQUWJXQmc5alJ3aEVfQV9YTzlWaTFqOU4yZzY4YlQ1WmtuN2hJaVFHMdIBYEFVX3lxTFBteE05RS0ySk9kYlhaVTA2WkNWVnBYci1nblFUbmJyUnVkZjkzeGh4OW1Uay1Zb1RQUWJXQmc5alJ3aEVfQV9YTzlWaTFqOU4yZzY4YlQ1WmtuN2hJaVFHMQ?oc=5",
+      "title": "진료비 표준화와 실시간 보험금 지급으로 펫보험 활성화 모색",
+      "summary": "동물병원 진료비 표준영수증 시범사업이 펫보험 활성화를 목적으로 시행되고, 마이브라운은 실시간 보험금 지급과 제휴 동물병원 720곳 돌파를 내세웠습니다. 한편 예방 의료비가 보장 밖에 놓이는 사례도 보도돼, 청구 편의성 개선과 보장 공백 해소가 시장 확대의 과제로 제시됐습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VdEFXa19XYV8wZUViMEMxOVZnaDRkTWI3LVFhRjVZLVlobHJ2RDAyR1VqWnRhd3hNQWVBVW8wZVRwbk9HOWpKblA4ZXNoSnB6OG9yRkd3RHM?oc=5",
+      "source": "데일리벳"
+    },
+    {
+      "tag": "농작물재해보험",
+      "title": "전남·광주 밀·보리·귀리 재해보험 가입기간 연장",
+      "summary": "이상기후로 전남·광주 지역의 맥류 파종이 지연되면서 밀·보리·귀리 농작물재해보험 가입기간이 24일까지 연장됐습니다. 기상 여건 변화가 보험 가입 일정과 농업 재해보장 수요에 직접 연결된 사례입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmM0hmTmR4Z3dfMm11dm5DNThoZE5naXlOcmxjLXZQSkg2czNpMk9hMXJuZGd4WVA2RHZtTHhRVzRESzJlT0JQNUh3T1NSVGQ2UzQzXzduRWVmRnPSAWBBVV95cUxPTV9RUzZBNWhJLUIzRGlKa25GRzJQZ0dOREJkLTVydGtrYWRENmFCRm5tTHZmMmlXMm45dHV0TEt3anVmS2RQclFxMnJranR6NV9kdnhOZXNVa2ZmbFJzRGg?oc=5",
       "source": "연합뉴스"
     },
     {
-      "tag": "기후보험",
-      "title": "경기도, 한파·폭설 피해에 기후보험 보장…진단비·사고위로금 지급",
-      "summary": "경기도는 한랭질환 진단비 15만원과 빙판길 사고 등 피해에 대한 사고위로금 30만원을 지급하는 경기 기후보험 활용을 당부했습니다. 한파와 폭설 관련 보장이 지역 단위 기후위험 대응 수단으로 소개됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pYzZ2SWZqektCTWpyTFI1aE9WWlNvYTJ6ZERWTVhDTXFBMWNxQ2dyZmEta29Odl9mT050Tk9GNlRIOVQ3b204dnJSYVlkQUwzTkZIbVFlMHFEQdIBX0FVX3lxTFBfTjFhcXJPc1R4U3M0am9hRmhIT1k4dGZJekNXeHJXamhZRWdhY0Y3ckpCWTYwdF9NUW9iV2lHYWFSYTNxM3lSVV9ZOWNWQVk0bDAtYlNOOHA5VVNrX0M4?oc=5",
-      "source": "경향신문"
+      "tag": "보험 사각지대·공공안전망",
+      "title": "필수의료·발달장애인·산재보험 등 공공성 보험의 보장 확대 논의",
+      "summary": "필수의료 배상보험의 전문의 가입률이 90%를 넘었지만 자발적 가입 유도가 우선이라는 의견이 나왔고, 발달장애인 배상보험은 지역별 공백이 지적됐습니다. 정부의 2027년 경제정책에는 5인 미만 사업장의 산재보험 사각지대 해소 추진이 포함돼 공공 안전망의 가입 확대와 지역·대상별 격차가 주요 과제로 나타났습니다.",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FRjF3ODFJSmJCazN6YzdENUFGRS1BSkRlSWM2amJEa0J5b191VjYzODlfUGF1RUY2ZDlJQ3VmelZPel8zUWcxY3JGblh5eHZlUENrZm41b2NCWUhvUnBERWJjclQxQZnemxnTzlhelHSAXRBVV95cUxQSU5wUGF0VXBZSGE2QWpRLXBVRWhnVWxMNGRrc0Jld2YzbHlOd3dsaTREQlMyZkUwTFM5Z0JhaUlDcGV0blROSWxrR0FQdXNKeEZwV240TEN3OWNkaHBrM1RjYUdHV1lXSEo3a3VfT0JiWHBrYw?oc=5",
+      "source": "청년의사"
     },
     {
-      "tag": "의료배상",
-      "title": "필수의료 배상보험 가입률 91.1%…책임보험 의무화 앞두고 공제조합 경쟁",
-      "summary": "필수의료 배상보험 가입률이 91.1%, 전공의 가입률이 85%라는 보도가 나왔고 책임보험 의무화를 앞둔 의료배상공제조합의 공제료·특화 혜택 경쟁도 소개됐습니다. 의료기관과 의료인의 배상보험 가입 확대와 상품 조건이 제도 변화의 핵심으로 부상했습니다.",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAxXzZXTi1YTU1nbmZNcW85WWIxd1dZRUViWmVkZ1VZam5McUs3ZG1jZmI1YjhId29pLThlemNnMDR3OEtoOUFCSy12dmlRODdyWXFrRFh3NnBSRHc3bXh2NV82SDlXclZ0Zy1LMTBBbw?oc=5",
-      "source": "데일리메디"
+      "tag": "헬스케어·보험",
+      "title": "의료 AI의 건강보험 정식 등재 방안 국회 논의 예고",
+      "summary": "한국의료기기산업협회 등이 의료 AI의 건강보험 정식 등재 방안을 논의하는 국회토론회를 예고했습니다. 의료 AI를 건강보험 체계에 정식으로 포함할 수 있을지가 업계와 국회 논의의 대상으로 부상했습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBMRTlJY2tWNmlYNDhJQkdxMnZVc252QWhGNUJPQlgwY1VYU0tsRnRRSzBtYjY2OW1Gd2VFRDlCVVNVOVZKSGE0X3E4dmlXVWVGV3pVTlAwbw?oc=5",
+      "source": "MEDI:GATE NEWS"
     }
   ]
 }
