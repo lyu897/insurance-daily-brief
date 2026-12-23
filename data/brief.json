@@ -1,70 +1,70 @@
 {
-  "updatedAt": "2026-12-22T04:00:24.094Z",
+  "updatedAt": "2026-12-23T03:28:05.139Z",
   "articleCount": 45,
-  "editorNote": "최근 24시간 기사 중 동일한 내용의 실손보험료 절감·5세대 전환 기사, 전남·광주 농작물재해보험 가입기간 연장 기사, 보험개발원장의 ‘사람 살리는 금융’ 캠페인 기사, NH농협손보 디지털 개편 기사, 의료 AI 건강보험 등재 논의 기사는 각각 하나의 이슈로 통합했습니다. 제공된 기사 메타데이터에는 미국 금리·국내외 채권금리·환율·부동산 등 금융시장 수치나 흐름이 없어 해당 변수의 실제 움직임은 판단하지 않았습니다.",
+  "editorNote": "동일한 사실을 반복 보도한 기사는 하나의 이슈로 통합했습니다. 제공된 메타데이터에 금융시장 수치나 금리·환율·부동산 흐름은 포함돼 있지 않아 해당 변수의 방향성은 판단하지 않았습니다.",
   "keywords": [
-    "실손보험 5세대 전환",
-    "보험료 인상·인하",
-    "펫보험 활성화",
-    "보험 사각지대",
-    "농작물재해보험"
+    "실손보험료",
+    "보험사 자산운용",
+    "공공기관 지방 이전",
+    "수출기업 소송보험",
+    "보험개발원 인사"
   ],
-  "marketSummary": "제공된 기사 메타데이터에는 미국 금리, 국내외 채권금리, 환율, 부동산 등 금융시장 흐름에 관한 정보가 없어 이를 보험사의 자산운용·상품가격·건전성과 연결해 판단할 수 없습니다.",
+  "marketSummary": "오늘 보험시장 뉴스는 실손보험료 부담 완화와 보험사 제도·조직 변화가 중심이며, 보험사 자산운용과 직접 연결되는 금융시장 흐름은 제공된 기사 메타데이터만으로 확인되지 않습니다.",
   "marketContext": [
     {
-      "label": "미국 금리",
-      "summary": "제공된 기사에 미국 금리의 변동이나 전망이 언급되지 않아 보험사 자산운용, 상품가격, 건전성에 미치는 영향을 이 자료만으로 설명할 수 없습니다.",
-      "url": "",
-      "source": "제공 기사 없음"
+      "label": "주가",
+      "summary": "보험 해약 대비 준비금 활용을 둘러싼 논란이 주가 부양 목적이라는 주장과 그렇지 않다는 반론으로 보도됐습니다. 따라서 이 기사에서 확인되는 보험시장과의 연결점은 준비금 운용 논쟁이 보험사 주가와 연결돼 제기됐다는 점이며, 실제 주가 흐름은 메타데이터에 제시되지 않았습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOenY3WUxyaThBRW9HVkx5V084Qy1lWHFTVS1jd2tTbjlyMnByNExfXzluZjV5ZGJfMGxFYXBSRXBjaDNmbi16UmVQTDltT0l2S3NjS2xsUUIzRlVKVC1UVFVwZGh6TmlpeU1hV3BJS1AzWWNjLUV1OS0xci1wZ2ZPdVRBbTVSTUlLbzFn?oc=5",
+      "source": "조선일보"
     },
     {
-      "label": "국내외 채권금리",
-      "summary": "제공된 기사에 국내외 채권금리 수준이나 변동이 포함돼 있지 않아 보험사의 채권 운용 및 건전성과의 연결점을 확인할 수 없습니다.",
-      "url": "",
-      "source": "제공 기사 없음"
+      "label": "변액보험·시장 경쟁",
+      "summary": "변액보험 시장에서 미래에셋을 뒤쫓는 한국투자 관련 보도가 나와 보험사 간 시장 경쟁이 이슈로 제시됐습니다. 다만 변액보험 수익률이나 자산운용 성과 등 구체적인 시장 지표는 기사 메타데이터에 없습니다.",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTF5nSDQ3?oc=5",
+      "source": "머니투데이"
     },
     {
-      "label": "환율·부동산",
-      "summary": "제공된 기사에 환율이나 부동산 시장의 움직임이 제시되지 않아 외화자산, 부동산자산 또는 관련 상품가격에 대한 영향을 판단할 수 없습니다.",
+      "label": "금리·채권금리·환율·부동산",
+      "summary": "제공된 기사 목록에는 미국 금리, 국내외 채권금리, 환율 또는 부동산의 당일 흐름이 언급되지 않았습니다. 따라서 보험사 자산운용·상품가격·건전성에 미치는 구체적 영향은 이번 자료만으로 설명할 수 없습니다.",
       "url": "",
-      "source": "제공 기사 없음"
+      "source": "기사 목록상 확인 불가"
     }
   ],
   "issues": [
     {
-      "tag": "상품가격·실손",
-      "title": "실손보험료 인상과 5세대 전환 할인 안내가 동시에 부상",
-      "summary": "내년 자동차보험료는 1% 인하되는 반면 실손보험료는 9% 인상될 것으로 보도됐고, 금융감독원과 여러 매체는 5세대 실손 전환 및 선택형 할인특약을 통한 보험료 절감 방안을 안내했습니다. 다만 비급여 진료가 잦은 가입자는 5세대 전환을 신중히 판단해야 한다는 점도 함께 제시돼, 보험료 부담 완화와 보장 축소 가능성을 함께 비교해야 하는 이슈로 부각됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTWh1aHhTRGJvQVhMN09HZTRfV1pIZkRfaURCaXc2NDVXYURMTngwSXA2QVlaT0RwNXpHaHNtMVZXTlRoNjdUMnhjSjhfV051OHZ5MmJHWHoxd1ZFMzJRcGU2YTVUVmpMSUtRUTQ5d1o4ZFJ6NlZDanl6S3BhRWZEaUVTQjgxMHE3T0laYnRn?oc=5",
+      "tag": "실손보험",
+      "title": "실손보험료 부담 완화와 5세대 전환 방법 보도 집중",
+      "summary": "실손보험료가 월 17만~18만원에서 2만원대로 줄어들 수 있는 방법과 5세대 상품 전환의 유불리를 다룬 기사가 여러 매체에서 반복 보도됐습니다. 보험료 부담을 낮추는 선택지가 소개됐지만, 갈아타지 않고 줄이는 방법을 함께 다뤄 가입자별 보장 차이와 선택이 핵심 쟁점으로 제시됐습니다.",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53OUlkQmlBSXZiaUdZOTdySG4tdzFEOHdpRVVJR2dmeEhnZzlaVGQ0SVJKcjBPUFMwZnM3UXB3UTFEdVVlZEEwbVFncWlOaDcxQ2taV0NmdFU0S3JtOTJZRjRWOTdaanQ2VE1V0gFwQVVfeXFMTW1BMy1RN3lGQS1xSDRzcm9XdFpZbXRDZ0hFcGdYVFNlXzA3dTd6ajh4VWpnOW52c3hBc0ltSGlLT1NZeDg5WW1SbV9Db2J0OG9BN1JwT2Rtb2FFVWRJRnVsWGR4VGJ1ZFdTYWxmRjc0cQ?oc=5",
+      "source": "머니투데이"
+    },
+    {
+      "tag": "제도·지배구조",
+      "title": "보험 해약 대비 준비금 활용을 둘러싼 찬반 논란",
+      "summary": "보험 해약에 대비해 쌓아둔 준비금을 푸는 방안을 두고 ‘주가 부양용’이라는 주장과 그렇지 않다는 반론이 맞섰습니다. 준비금 활용 여부가 보험사의 자본·건전성과 주가 논란으로 동시에 이어질 수 있는 사안으로 보도됐습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOenY3WUxyaThBRW9HVkx5V084Qy1lWHFTVS1jd2tTbjlyMnByNExfXzluZjV5ZGJfMGxFYXBSRXBjaDNmbi16UmVQTDltT0l2S3NjS2xsUUIzRlVKVC1UVFVwZGh6TmlpeU1hV3BJS1AzWWNjLUV1OS0xci1wZ2ZPdVRBbTVSTUlLbzFn?oc=5",
       "source": "조선일보"
     },
     {
-      "tag": "펫보험",
-      "title": "진료비 표준화와 실시간 보험금 지급으로 펫보험 활성화 모색",
-      "summary": "동물병원 진료비 표준영수증 시범사업이 펫보험 활성화를 목적으로 시행되고, 마이브라운은 실시간 보험금 지급과 제휴 동물병원 720곳 돌파를 내세웠습니다. 한편 예방 의료비가 보장 밖에 놓이는 사례도 보도돼, 청구 편의성 개선과 보장 공백 해소가 시장 확대의 과제로 제시됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VdEFXa19XYV8wZUViMEMxOVZnaDRkTWI3LVFhRjVZLVlobHJ2RDAyR1VqWnRhd3hNQWVBVW8wZVRwbk9HOWpKblA4ZXNoSnB6OG9yRkd3RHM?oc=5",
-      "source": "데일리벳"
+      "tag": "정책·기관",
+      "title": "서울보증보험 등 공공기관 지방 이전 추진",
+      "summary": "한국은행·예금보험공사·서울보증보험 등 공공기관의 세종·부산 등 지방 이전 추진 소식이 여러 매체에서 보도됐고, 일부 기관은 이전 대상에서 제외된 것으로 전해졌습니다. 서울보증보험의 부산 이전과 공공기관 이전에 대한 현장 반발도 함께 제기돼 보험 관련 기관의 입지 변화가 주요 정책 이슈가 됐습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nYkdNdy1vTktYakRpLXI1dHVZS3I5MVRtVmxBbjNkWF8yUjB1eWNqalBhaVdMbjE4SkRYNzN4NE95S24yeHBfUXNKTWk2Y2tsa05BdF9janJR?oc=5",
+      "source": "뉴스1"
     },
     {
-      "tag": "농작물재해보험",
-      "title": "전남·광주 밀·보리·귀리 재해보험 가입기간 연장",
-      "summary": "이상기후로 전남·광주 지역의 맥류 파종이 지연되면서 밀·보리·귀리 농작물재해보험 가입기간이 24일까지 연장됐습니다. 기상 여건 변화가 보험 가입 일정과 농업 재해보장 수요에 직접 연결된 사례입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmM0hmTmR4Z3dfMm11dm5DNThoZE5naXlOcmxjLXZQSkg2czNpMk9hMXJuZGd4WVA2RHZtTHhRVzRESzJlT0JQNUh3T1NSVGQ2UzQzXzduRWVmRnPSAWBBVV95cUxPTV9RUzZBNWhJLUIzRGlKa25GRzJQZ0dOREJkLTVydGtrYWRENmFCRm5tTHZmMmlXMm45dHV0TEt3anVmS2RQclFxMnJranR6NV9kdnhOZXNVa2ZmbFJzRGg?oc=5",
-      "source": "연합뉴스"
+      "tag": "기업보험",
+      "title": "DB손해보험·코트라, 수출 중소기업 기술분쟁 소송보험 지원",
+      "summary": "DB손해보험과 코트라가 해외 진출 중소기업의 기술분쟁에 대비한 소송보험을 지원하고 보험료도 지원하는 내용이 여러 매체에서 보도됐습니다. 수출 중소기업의 해외 기술분쟁 위험을 보험으로 보장하고 공공기관과 보험사가 지원에 참여한다는 점이 의미로 제시됩니다.",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEcnEwNjNRd3IyaExPaVh6bEh6NmdBYWgwVnNsbjEyUGVVNUVRS2txcUtFN0pDMXFWcmVpZlBrSGd1OU1RMkhkT2l0NDlQa2RCY013ZDU4aEQxcjZmRFFRRDluTk5mT25KWTZB?oc=5",
+      "source": "보험신보"
     },
     {
-      "tag": "보험 사각지대·공공안전망",
-      "title": "필수의료·발달장애인·산재보험 등 공공성 보험의 보장 확대 논의",
-      "summary": "필수의료 배상보험의 전문의 가입률이 90%를 넘었지만 자발적 가입 유도가 우선이라는 의견이 나왔고, 발달장애인 배상보험은 지역별 공백이 지적됐습니다. 정부의 2027년 경제정책에는 5인 미만 사업장의 산재보험 사각지대 해소 추진이 포함돼 공공 안전망의 가입 확대와 지역·대상별 격차가 주요 과제로 나타났습니다.",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FRjF3ODFJSmJCazN6YzdENUFGRS1BSkRlSWM2amJEa0J5b191VjYzODlfUGF1RUY2ZDlJQ3VmelZPel8zUWcxY3JGblh5eHZlUENrZm41b2NCWUhvUnBERWJjclQxQZnemxnTzlhelHSAXRBVV95cUxQSU5wUGF0VXBZSGE2QWpRLXBVRWhnVWxMNGRrc0Jld2YzbHlOd3dsaTREQlMyZkUwTFM5Z0JhaUlDcGV0blROSWxrR0FQdXNKeEZwV240TEN3OWNkaHBrM1RjYUdHV1lXSEo3a3VfT0JiWHBrYw?oc=5",
-      "source": "청년의사"
-    },
-    {
-      "tag": "헬스케어·보험",
-      "title": "의료 AI의 건강보험 정식 등재 방안 국회 논의 예고",
-      "summary": "한국의료기기산업협회 등이 의료 AI의 건강보험 정식 등재 방안을 논의하는 국회토론회를 예고했습니다. 의료 AI를 건강보험 체계에 정식으로 포함할 수 있을지가 업계와 국회 논의의 대상으로 부상했습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBMRTlJY2tWNmlYNDhJQkdxMnZVc252QWhGNUJPQlgwY1VYU0tsRnRRSzBtYjY2OW1Gd2VFRDlCVVNVOVZKSGE0X3E4dmlXVWVGV3pVTlAwbw?oc=5",
-      "source": "MEDI:GATE NEWS"
+      "tag": "인사",
+      "title": "보험개발원 신임 부원장에 임주혁 선임",
+      "summary": "보험개발원이 임주혁 손해보험부문장 또는 상무를 신임 부원장으로 선임했다는 보도가 다수 매체에서 반복됐습니다. 임 신임 부원장은 손해보험 분야 경력을 바탕으로 보험개발원 부원장에 선임된 것으로 소개됐습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBvSWZpdDJ4M01VTlJ1c1E2TEs5SmtRX3k2Z3N6MVpXc0hYUzZtV1hYRVdrM2Z1RTJkTWE4UmdJZkI4QTRfdkVIVVFCaXFLTHI0eXFsaVJQLVdGSVlE?oc=5",
+      "source": "뉴스핌"
     }
   ]
 }
