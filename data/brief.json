@@ -1,70 +1,70 @@
 {
-  "updatedAt": "2026-12-23T03:28:05.139Z",
+  "updatedAt": "2026-12-24T03:32:30.227Z",
   "articleCount": 45,
-  "editorNote": "동일한 사실을 반복 보도한 기사는 하나의 이슈로 통합했습니다. 제공된 메타데이터에 금융시장 수치나 금리·환율·부동산 흐름은 포함돼 있지 않아 해당 변수의 방향성은 판단하지 않았습니다.",
+  "editorNote": "최근 24시간 기사 메타데이터를 기준으로 동일 사안을 통합했으며, 기사 제목에 확인되지 않는 해석이나 수치는 추가하지 않았습니다.",
   "keywords": [
-    "실손보험료",
-    "보험사 자산운용",
-    "공공기관 지방 이전",
-    "수출기업 소송보험",
-    "보험개발원 인사"
+    "실손보험료 인상",
+    "자동차보험 손해율",
+    "보험 소비자보호",
+    "보험부채·준비금",
+    "생성형 AI"
   ],
-  "marketSummary": "오늘 보험시장 뉴스는 실손보험료 부담 완화와 보험사 제도·조직 변화가 중심이며, 보험사 자산운용과 직접 연결되는 금융시장 흐름은 제공된 기사 메타데이터만으로 확인되지 않습니다.",
+  "marketSummary": "미국 고용지표와 보험부채·준비금 관련 논의가 이어지는 가운데, 실손보험료 인상과 자동차보험료 인하가 엇갈리며 보험사의 상품가격과 수익성 관리가 핵심 변수로 부각됐습니다.",
   "marketContext": [
     {
-      "label": "주가",
-      "summary": "보험 해약 대비 준비금 활용을 둘러싼 논란이 주가 부양 목적이라는 주장과 그렇지 않다는 반론으로 보도됐습니다. 따라서 이 기사에서 확인되는 보험시장과의 연결점은 준비금 운용 논쟁이 보험사 주가와 연결돼 제기됐다는 점이며, 실제 주가 흐름은 메타데이터에 제시되지 않았습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOenY3WUxyaThBRW9HVkx5V084Qy1lWHFTVS1jd2tTbjlyMnByNExfXzluZjV5ZGJfMGxFYXBSRXBjaDNmbi16UmVQTDltT0l2S3NjS2xsUUIzRlVKVC1UVFVwZGh6TmlpeU1hV3BJS1AzWWNjLUV1OS0xci1wZ2ZPdVRBbTVSTUlLbzFn?oc=5",
-      "source": "조선일보"
+      "label": "미국 고용지표",
+      "summary": "미국의 주간 신규 실업보험 청구 건수가 18만1천건으로 시장 전망치를 밑돌았다는 보도가 나왔습니다. 미국 고용 흐름은 보험사의 해외자산 운용 여건과 금리 변동을 살필 때 참고할 수 있는 금융시장 변수입니다.",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrVjg3enlUcDN5UmU3WmdJMTY0d1JDS0MxWHA4NFhacWJLWktpZTctVzdjLUhiOE1DQWNaNGJSRnI1OUpkRlo0bEVCSnRPSUVtR1AyZ05iYmN4cF9wWi1tZ1hfR1BvdENmQ1N6TVJIbGg?oc=5",
+      "source": "연합인포맥스"
     },
     {
-      "label": "변액보험·시장 경쟁",
-      "summary": "변액보험 시장에서 미래에셋을 뒤쫓는 한국투자 관련 보도가 나와 보험사 간 시장 경쟁이 이슈로 제시됐습니다. 다만 변액보험 수익률이나 자산운용 성과 등 구체적인 시장 지표는 기사 메타데이터에 없습니다.",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTF5nSDQ3?oc=5",
-      "source": "머니투데이"
+      "label": "시장금리와 보험부채",
+      "summary": "같은 시장금리에서도 보험부채가 달라질 수 있다는 논의가 제기됐습니다. 이는 시장금리와 보험부채 평가의 관계가 보험사의 건전성과 준비금 부담에 연결될 수 있음을 보여주는 변수입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OOGJnTGNwcFExT19TTE5kQ0FVQmxnZmFsTm5qQzhBN21CYjVUSUFPN1JMV1poQUxVNkRLemk2cWZ3VzY0M2NoaVZYT2prZGJRRVVqaVlJakFGREpPbnduc3N1M1pnek9Z?oc=5",
+      "source": "보험매일"
     },
     {
-      "label": "금리·채권금리·환율·부동산",
-      "summary": "제공된 기사 목록에는 미국 금리, 국내외 채권금리, 환율 또는 부동산의 당일 흐름이 언급되지 않았습니다. 따라서 보험사 자산운용·상품가격·건전성에 미치는 구체적 영향은 이번 자료만으로 설명할 수 없습니다.",
-      "url": "",
-      "source": "기사 목록상 확인 불가"
+      "label": "준비금 부담과 배당 여력",
+      "summary": "보험사의 준비금 부담 완화가 배당 재개를 앞당길 수 있다는 분석이 보도됐고, 준비금 70% 지급 가능성과 보험주 재평가 기대를 다룬 기사도 나왔습니다. 준비금 부담은 보험사의 건전성 관리와 주주환원 여력에 영향을 주는 변수로 제시됐습니다.",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOHppV3RhTUc5NGxkb2g5TmpaWUdqSk50TmtpUE9wSE9MMWo1NzBlU3ZUZVItSUt0SHFaSTB2ekVLSXBSZlpXNDhOZHNibGR5WUIybkE4MVozV1p5WHV4OHFBVURkbVVQME1wTWxWRFVOV2lMTldBaThSRHFCLU15Rg?oc=5",
+      "source": "이데일리"
     }
   ],
   "issues": [
     {
-      "tag": "실손보험",
-      "title": "실손보험료 부담 완화와 5세대 전환 방법 보도 집중",
-      "summary": "실손보험료가 월 17만~18만원에서 2만원대로 줄어들 수 있는 방법과 5세대 상품 전환의 유불리를 다룬 기사가 여러 매체에서 반복 보도됐습니다. 보험료 부담을 낮추는 선택지가 소개됐지만, 갈아타지 않고 줄이는 방법을 함께 다뤄 가입자별 보장 차이와 선택이 핵심 쟁점으로 제시됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53OUlkQmlBSXZiaUdZOTdySG4tdzFEOHdpRVVJR2dmeEhnZzlaVGQ0SVJKcjBPUFMwZnM3UXB3UTFEdVVlZEEwbVFncWlOaDcxQ2taV0NmdFU0S3JtOTJZRjRWOTdaanQ2VE1V0gFwQVVfeXFMTW1BMy1RN3lGQS1xSDRzcm9XdFpZbXRDZ0hFcGdYVFNlXzA3dTd6ajh4VWpnOW52c3hBc0ltSGlLT1NZeDg5WW1SbV9Db2J0OG9BN1JwT2Rtb2FFVWRJRnVsWGR4VGJ1ZFdTYWxmRjc0cQ?oc=5",
-      "source": "머니투데이"
+      "tag": "상품가격·실손",
+      "title": "내년 실손보험료 평균 9.2% 인상…1~4세대 모두 올라",
+      "summary": "내년 실손의료보험료가 평균 9.2% 오르고 1~4세대 상품이 모두 인상 대상이 된다는 보도가 연이어 나왔습니다. 5년 만의 최대 폭 인상으로 보도되면서 가입자의 보험료 부담과 5세대 전환 움직임에 관심이 쏠립니다.",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQT1lvM24tSWJNR2Iwd2dVMFQ5TTItazQ5Y0otcnBjeFJPXzFuQjdZXzZqOW5qcjZhdElkakdWZ21wcTg5ZFlrdmxVV3F2UlM3dXFYa3dZeVhQSXfSAWBBVV95cUxNcmpQUWJxTVVYWk53TTBSODNXeG90Yi1sdnB2MElENF9oV1JmdG5TQVRndi01ODY5N3AxM2lWckZlZ0dNMDN6cnpyb3hjOGE4Y0xGMmdDTEUtUkpaOTgyd0g?oc=5",
+      "source": "연합뉴스"
     },
     {
-      "tag": "제도·지배구조",
-      "title": "보험 해약 대비 준비금 활용을 둘러싼 찬반 논란",
-      "summary": "보험 해약에 대비해 쌓아둔 준비금을 푸는 방안을 두고 ‘주가 부양용’이라는 주장과 그렇지 않다는 반론이 맞섰습니다. 준비금 활용 여부가 보험사의 자본·건전성과 주가 논란으로 동시에 이어질 수 있는 사안으로 보도됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOenY3WUxyaThBRW9HVkx5V084Qy1lWHFTVS1jd2tTbjlyMnByNExfXzluZjV5ZGJfMGxFYXBSRXBjaDNmbi16UmVQTDltT0l2S3NjS2xsUUIzRlVKVC1UVFVwZGh6TmlpeU1hV3BJS1AzWWNjLUV1OS0xci1wZ2ZPdVRBbTVSTUlLbzFn?oc=5",
-      "source": "조선일보"
+      "tag": "상품가격·자동차보험",
+      "title": "자동차보험 손해율 하락 속 보험료 인하 논의",
+      "summary": "11월 자동차보험 손해율이 80.9%로 1년 전보다 11.1%포인트 하락했고, 11개월 누적 손해율도 83.7%로 낮아졌다는 보도가 나왔습니다. 실손보험료가 오르는 상황에서 자동차보험료는 1% 내리는 방향이 거론되며 종목별 가격 정책이 엇갈리고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjdGQwTGhiMG5qVVJBLVQ3MVJnZG1xWkVmdE5VVE9LZlhmbVlPLVBOcjdEMnF0a0MyUEo0SE5uTHdBejVZSVBEbzJzVEQ1eEk1ZlFRZFM2VkFVYjDSAWBBVV95cUxOUDN2MHdmb0E2NllKbXg2VHluM0tqMWxDd05SWlVXQkhpdkwyQm1rSXdJLXZDSzRnd1NpM0FfNGVqM1U5VGVGT3d3eE1aWxVdlVIWVI5SjhOT2NYQjA4dmc?oc=5",
+      "source": "연합뉴스"
     },
     {
-      "tag": "정책·기관",
-      "title": "서울보증보험 등 공공기관 지방 이전 추진",
-      "summary": "한국은행·예금보험공사·서울보증보험 등 공공기관의 세종·부산 등 지방 이전 추진 소식이 여러 매체에서 보도됐고, 일부 기관은 이전 대상에서 제외된 것으로 전해졌습니다. 서울보증보험의 부산 이전과 공공기관 이전에 대한 현장 반발도 함께 제기돼 보험 관련 기관의 입지 변화가 주요 정책 이슈가 됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nYkdNdy1vTktYakRpLXI1dHVZS3I5MVRtVmxBbjNkWF8yUjB1eWNqalBhaVdMbjE4SkRYNzN4NE95S24yeHBfUXNKTWk2Y2tsa05BdF9janJR?oc=5",
-      "source": "뉴스1"
+      "tag": "소비자보호·판매규제",
+      "title": "보험 불완전판매 방지와 수수료 분급 규제 강화 움직임",
+      "summary": "보험 불완전판매 방지 법안 발의, 대형 GA의 상품 비교·설명 의무 위반 시 과태료 부과, 보험설계사 수수료의 4년 분급 방안이 보도됐습니다. 판매 과정의 설명 책임과 사후 관리 강화를 통해 소비자 보호를 높이려는 제도 변화가 이어지고 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBwN1lyc3RtUFRyWjFVZzFacExMTUxqVElRdTlxZDh3WjZLRFhxZWZJb0dEUFdfSzlfSnVnaHpTVUFSVEdlVmJZdUIxRVV1azA5SEVaY0M1MHVlcVZsbXRNLTgyQlMxMXdv?oc=5",
+      "source": "보험매일"
     },
     {
-      "tag": "기업보험",
-      "title": "DB손해보험·코트라, 수출 중소기업 기술분쟁 소송보험 지원",
-      "summary": "DB손해보험과 코트라가 해외 진출 중소기업의 기술분쟁에 대비한 소송보험을 지원하고 보험료도 지원하는 내용이 여러 매체에서 보도됐습니다. 수출 중소기업의 해외 기술분쟁 위험을 보험으로 보장하고 공공기관과 보험사가 지원에 참여한다는 점이 의미로 제시됩니다.",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEcnEwNjNRd3IyaExPaVh6bEh6NmdBYWgwVnNsbjEyUGVVNUVRS2txcUtFN0pDMXFWcmVpZlBrSGd1OU1RMkhkT2l0NDlQa2RCY013ZDU4aEQxcjZmRFFRRDluTk5mT25KWTZB?oc=5",
-      "source": "보험신보"
+      "tag": "보험부채·건전성",
+      "title": "시장금리별 보험부채와 준비금 부담 논의",
+      "summary": "같은 시장금리에서도 보험부채가 달라질 수 있다는 내용과 준비금 부담 완화가 배당 재개를 앞당길 수 있다는 분석이 보도됐습니다. 보험부채 평가와 준비금 부담이 보험사의 건전성 및 배당 여력과 연결되는 이슈로 제시됐습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OOGJnTGNwcFExT19TTE5kQ0FVQmxnZmFsTm5qQzhBN21CYjVUSUFPN1JMV1poQUxVNkRLemk2cWZ3VzY0M2NoaVZYT2prZGJRRVVqaVlJakFGREpPbnduc3N1M1pnek9Z?oc=5",
+      "source": "보험매일"
     },
     {
-      "tag": "인사",
-      "title": "보험개발원 신임 부원장에 임주혁 선임",
-      "summary": "보험개발원이 임주혁 손해보험부문장 또는 상무를 신임 부원장으로 선임했다는 보도가 다수 매체에서 반복됐습니다. 임 신임 부원장은 손해보험 분야 경력을 바탕으로 보험개발원 부원장에 선임된 것으로 소개됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBvSWZpdDJ4M01VTlJ1c1E2TEs5SmtRX3k2Z3N6MVpXc0hYUzZtV1hYRVdrM2Z1RTJkTWE4UmdJZkI4QTRfdkVIVVFCaXFLTHI0eXFsaVJQLVdGSVlE?oc=5",
-      "source": "뉴스핌"
+      "tag": "상품개발·디지털전환",
+      "title": "건강·연금 결합 상품과 보험업계 생성형 AI 확산",
+      "summary": "건강기능식품과 보험을 결합한 헬스인슈 상품의 내년 출시 및 라이선스 계약 소식이 전해졌고, 고환급률 연금보험이 단기납종신보험의 대체재로 주목받는다는 보도도 나왔습니다. 동시에 보험사의 생성형 AI 활용과 AI 에이전트 개발 사례가 소개되며 상품 설계와 업무 효율화가 주요 흐름으로 나타났습니다.",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80dDJTSWszSEdzck9VWVJLVEN0eGN1VTNSMUJLQWg4cEFIQnNrM0gteGJmMm1DQ3FtNHdZeFloaFJCRHBZcnFfQjkySkVjTDBLcnVtZUwtVzJ5SjB3cDlzQVk0QTZUeE1tMFdnWg?oc=5",
+      "source": "바이오타임즈"
     }
   ]
 }
