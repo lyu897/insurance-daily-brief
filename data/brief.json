@@ -1,70 +1,70 @@
 {
-  "updatedAt": "2026-12-24T03:32:30.227Z",
+  "updatedAt": "2026-12-25T03:15:36.230Z",
   "articleCount": 45,
-  "editorNote": "최근 24시간 기사 메타데이터를 기준으로 동일 사안을 통합했으며, 기사 제목에 확인되지 않는 해석이나 수치는 추가하지 않았습니다.",
+  "editorNote": "최근 24시간 기사 중 동일 사실을 반복 보도한 기사는 하나의 이슈로 통합했습니다. 제공된 기사 목록에는 미국 금리·채권금리·환율·부동산 등 금융시장 수치나 흐름을 다룬 기사가 없어 시장 변수는 확인 불가로 표시했습니다.",
   "keywords": [
-    "실손보험료 인상",
-    "자동차보험 손해율",
-    "보험 소비자보호",
-    "보험부채·준비금",
-    "생성형 AI"
+    "실손보험료",
+    "사이버보험",
+    "AI 전환",
+    "보험 규제",
+    "건전성·수익구조"
   ],
-  "marketSummary": "미국 고용지표와 보험부채·준비금 관련 논의가 이어지는 가운데, 실손보험료 인상과 자동차보험료 인하가 엇갈리며 보험사의 상품가격과 수익성 관리가 핵심 변수로 부각됐습니다.",
+  "marketSummary": "제공된 기사 목록에서는 금융시장 흐름보다 실손보험료 인상, 사이버보험 수요 확대, 보험사의 AI 전환과 규제 이슈가 두드러졌으며 금리·환율·부동산 관련 흐름은 확인되지 않았습니다.",
   "marketContext": [
     {
-      "label": "미국 고용지표",
-      "summary": "미국의 주간 신규 실업보험 청구 건수가 18만1천건으로 시장 전망치를 밑돌았다는 보도가 나왔습니다. 미국 고용 흐름은 보험사의 해외자산 운용 여건과 금리 변동을 살필 때 참고할 수 있는 금융시장 변수입니다.",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrVjg3enlUcDN5UmU3WmdJMTY0d1JDS0MxWHA4NFhacWJLWktpZTctVzdjLUhiOE1DQWNaNGJSRnI1OUpkRlo0bEVCSnRPSUVtR1AyZ05iYmN4cF9wWi1tZ1hfR1BvdENmQ1N6TVJIbGg?oc=5",
-      "source": "연합인포맥스"
+      "label": "미국 금리",
+      "summary": "제공된 최근 24시간 기사 목록에 미국 금리의 변동이나 전망을 다룬 내용이 없어 보험사 자산운용·상품가격·건전성과의 연결점은 판단할 수 없습니다.",
+      "url": "",
+      "source": "제공 기사 목록"
     },
     {
-      "label": "시장금리와 보험부채",
-      "summary": "같은 시장금리에서도 보험부채가 달라질 수 있다는 논의가 제기됐습니다. 이는 시장금리와 보험부채 평가의 관계가 보험사의 건전성과 준비금 부담에 연결될 수 있음을 보여주는 변수입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OOGJnTGNwcFExT19TTE5kQ0FVQmxnZmFsTm5qQzhBN21CYjVUSUFPN1JMV1poQUxVNkRLemk2cWZ3VzY0M2NoaVZYT2prZGJRRVVqaVlJakFGREpPbnduc3N1M1pnek9Z?oc=5",
-      "source": "보험매일"
+      "label": "국내외 채권금리",
+      "summary": "국내외 채권금리 수준이나 변동을 다룬 기사가 확인되지 않아 보험사의 채권 운용 및 상품가격에 미치는 영향은 본 자료만으로 설명할 수 없습니다.",
+      "url": "",
+      "source": "제공 기사 목록"
     },
     {
-      "label": "준비금 부담과 배당 여력",
-      "summary": "보험사의 준비금 부담 완화가 배당 재개를 앞당길 수 있다는 분석이 보도됐고, 준비금 70% 지급 가능성과 보험주 재평가 기대를 다룬 기사도 나왔습니다. 준비금 부담은 보험사의 건전성 관리와 주주환원 여력에 영향을 주는 변수로 제시됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOHppV3RhTUc5NGxkb2g5TmpaWUdqSk50TmtpUE9wSE9MMWo1NzBlU3ZUZVItSUt0SHFaSTB2ekVLSXBSZlpXNDhOZHNibGR5WUIybkE4MVozV1p5WHV4OHFBVURkbVVQME1wTWxWRFVOV2lMTldBaThSRHFCLU15Rg?oc=5",
-      "source": "이데일리"
+      "label": "환율·부동산",
+      "summary": "환율 또는 부동산 시장의 최근 흐름과 관련한 기사가 없어 보험사의 자산운용·건전성에 미치는 영향은 확인할 수 없습니다.",
+      "url": "",
+      "source": "제공 기사 목록"
     }
   ],
   "issues": [
     {
-      "tag": "상품가격·실손",
-      "title": "내년 실손보험료 평균 9.2% 인상…1~4세대 모두 올라",
-      "summary": "내년 실손의료보험료가 평균 9.2% 오르고 1~4세대 상품이 모두 인상 대상이 된다는 보도가 연이어 나왔습니다. 5년 만의 최대 폭 인상으로 보도되면서 가입자의 보험료 부담과 5세대 전환 움직임에 관심이 쏠립니다.",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQT1lvM24tSWJNR2Iwd2dVMFQ5TTItazQ5Y0otcnBjeFJPXzFuQjdZXzZqOW5qcjZhdElkakdWZ21wcTg5ZFlrdmxVV3F2UlM3dXFYa3dZeVhQSXfSAWBBVV95cUxNcmpQUWJxTVVYWk53TTBSODNXeG90Yi1sdnB2MElENF9oV1JmdG5TQVRndi01ODY5N3AxM2lWckZlZ0dNMDN6cnpyb3hjOGE4Y0xGMmdDTEUtUkpaOTgyd0g?oc=5",
+      "tag": "상품가격",
+      "title": "실손보험료 5년 만에 최대 인상…자동차보험은 인하 가닥",
+      "summary": "실손보험료가 5년 만에 최대 폭으로 오를 수 있다는 보도가 나왔고, 자동차보험료는 인하 방향이 거론됐습니다. 보험 종목별 손해율과 가격 조정 이슈가 동시에 부각된 내용입니다.",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE40bGN5SHJ5ZXNrNU9hQnNuZ3F6a3ZhZ1g4cHppdjVwblllb0wtQ1RaOFltTlN3dXVEZ25fRDF0R3B3UjlfN211ODlrWEJPWlQ4ZTB4bmZlQ3RKRkFpVHFoZFloZ1o4aGF3N0E4VFdWNVhrZ9IBdkFVX3lxTE9HSThmOWhBM214MVZLRmJsUS1hdzlQQjdHcFVaZk1XbWtDQVVoSjRWTUx1RV9zYWN2VDU1UVJROXhSMGlmWnFubm95dDVrMjd6b0JlNmZIRC1ReFMxRWFsWE45enVBYmpOZldmNTJyU0cyc1l6dUE?oc=5",
+      "source": "시사저널e"
+    },
+    {
+      "tag": "사이버보험",
+      "title": "해킹 사고 확산에 사이버보험 수요 확대…기업 피해 보장 주목",
+      "summary": "해킹 사고가 이어지면서 기업의 사이버보험 지출이 지난해 연간 규모를 앞섰다는 보도가 여러 매체에서 나왔습니다. 기업 자체 피해 보장과 패키지보험의 성장세가 시장 확대의 핵심 내용으로 제시됐습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzbmxVZERYVHN4TEc2MmNBZWdlbTVWWUtXQVFQSWVvbkNpXzI4dm9ycUNfajRVOXllWkxYSVBJOE9ZbE5OcWl3XzN3cEdpLU90MTZQdmJKUmRLOTQ?oc=5",
       "source": "연합뉴스"
     },
     {
-      "tag": "상품가격·자동차보험",
-      "title": "자동차보험 손해율 하락 속 보험료 인하 논의",
-      "summary": "11월 자동차보험 손해율이 80.9%로 1년 전보다 11.1%포인트 하락했고, 11개월 누적 손해율도 83.7%로 낮아졌다는 보도가 나왔습니다. 실손보험료가 오르는 상황에서 자동차보험료는 1% 내리는 방향이 거론되며 종목별 가격 정책이 엇갈리고 있습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjdGQwTGhiMG5qVVJBLVQ3MVJnZG1xWkVmdE5VVE9LZlhmbVlPLVBOcjdEMnF0a0MyUEo0SE5uTHdBejVZSVBEbzJzVEQ1eEk1ZlFRZFM2VkFVYjDSAWBBVV95cUxOUDN2MHdmb0E2NllKbXg2VHluM0tqMWxDd05SWlVXQkhpdkwyQm1rSXdJLXZDSzRnd1NpM0FfNGVqM1U5VGVGT3d3eE1aWxVdlVIWVI5SjhOT2NYQjA4dmc?oc=5",
-      "source": "연합뉴스"
+      "tag": "기업보험",
+      "title": "AI 시대 IDC 위험 커지며 IT보험 인수 문턱 높아져",
+      "summary": "AI 시대 데이터센터(IDC) 규모가 커지는 가운데 보험사들이 배터리와 UPS를 새로운 변수로 보고 인수 기준을 엄격하게 하고 있다는 보도가 나왔습니다. 데이터센터의 설비 위험이 IT보험의 인수와 보장 논의에 영향을 주는 사안으로 제시됐습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FWW04ci1XSjU5SWxYNUk5RktlNVdUcHotdWkxUUdvMHBBb2Nsbkg5Uk40Zk8xS2dZakVnX2RnTkZRTWllYW1tdnRMTGlwMVpwMElGQTMwS2JyTlZ0UmEzQzFrcnY?oc=5",
+      "source": "디지털데일리"
     },
     {
-      "tag": "소비자보호·판매규제",
-      "title": "보험 불완전판매 방지와 수수료 분급 규제 강화 움직임",
-      "summary": "보험 불완전판매 방지 법안 발의, 대형 GA의 상품 비교·설명 의무 위반 시 과태료 부과, 보험설계사 수수료의 4년 분급 방안이 보도됐습니다. 판매 과정의 설명 책임과 사후 관리 강화를 통해 소비자 보호를 높이려는 제도 변화가 이어지고 있습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBwN1lyc3RtUFRyWjFVZzFacExMTUxqVElRdTlxZDh3WjZLRFhxZWZJb0dEUFdfSzlfSnVnaHpTVUFSVEdlVmJZdUIxRVV1azA5SEVaY0M1MHVlcVZsbXRNLTgyQlMxMXdv?oc=5",
-      "source": "보험매일"
+      "tag": "경영전략",
+      "title": "KB손해보험, AI 전환 중심 조직개편·임원 인사",
+      "summary": "KB손해보험이 경영전략부문을 신설하고 보험 업무 전반의 AI 도입과 AX 추진체계를 강화하는 조직개편 및 임원 인사를 실시했다는 보도가 이어졌습니다. 조직과 인사를 AI 전환 및 채널·플랫폼 경쟁력 강화에 맞추는 움직임으로 소개됐습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kRU0teFdwbXdkTGgwcnUwNWF3RDVKXzE3b1pMZ0o1NC1lZ01BWWpOaUVkUEhqRkwxZFIyVXBUYlpjV0l3ZTNrUzJfT3FXYlVCc0xCX0tERDNGU0hw?oc=5",
+      "source": "뉴스핌"
     },
     {
-      "tag": "보험부채·건전성",
-      "title": "시장금리별 보험부채와 준비금 부담 논의",
-      "summary": "같은 시장금리에서도 보험부채가 달라질 수 있다는 내용과 준비금 부담 완화가 배당 재개를 앞당길 수 있다는 분석이 보도됐습니다. 보험부채 평가와 준비금 부담이 보험사의 건전성 및 배당 여력과 연결되는 이슈로 제시됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OOGJnTGNwcFExT19TTE5kQ0FVQmxnZmFsTm5qQzhBN21CYjVUSUFPN1JMV1poQUxVNkRLemk2cWZ3VzY0M2NoaVZYT2prZGJRRVVqaVlJakFGREpPbnduc3N1M1pnek9Z?oc=5",
-      "source": "보험매일"
-    },
-    {
-      "tag": "상품개발·디지털전환",
-      "title": "건강·연금 결합 상품과 보험업계 생성형 AI 확산",
-      "summary": "건강기능식품과 보험을 결합한 헬스인슈 상품의 내년 출시 및 라이선스 계약 소식이 전해졌고, 고환급률 연금보험이 단기납종신보험의 대체재로 주목받는다는 보도도 나왔습니다. 동시에 보험사의 생성형 AI 활용과 AI 에이전트 개발 사례가 소개되며 상품 설계와 업무 효율화가 주요 흐름으로 나타났습니다.",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80dDJTSWszSEdzck9VWVJLVEN0eGN1VTNSMUJLQWg4cEFIQnNrM0gteGJmMm1DQ3FtNHdZeFloaFJCRHBZcnFfQjkySkVjTDBLcnVtZUwtVzJ5SjB3cDlzQVk0QTZUeE1tMFdnWg?oc=5",
-      "source": "바이오타임즈"
+      "tag": "감독·소비자보호",
+      "title": "삼성생명, 간편심사보험 부당인수 등으로 과징금·과태료",
+      "summary": "삼성생명이 간편심사보험 부당인수 등과 관련해 과징금과 과태료 25억8520만원을 부과받았다는 보도가 나왔습니다. 간편심사보험 인수 절차와 소비자보호 관련 내부통제가 제재 이슈로 부각됐습니다.",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWdjNTcFUyODFvU1NHRFd1SDZEUjQ4ZFRTbDI2QW0wZjhVSV9aVW9zYWEwQjJ5WGZ3d1pZd1U3dF9IRHJfNm5zRFFtanRIcVVwNHVaY0Z5QkplbHdSNUd6aElfUThfTzRXYkdNVQ?oc=5",
+      "source": "머니앤로"
     }
   ]
 }
