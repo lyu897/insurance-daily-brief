@@ -1,70 +1,70 @@
 {
-  "updatedAt": "2026-12-25T03:15:36.230Z",
-  "articleCount": 45,
-  "editorNote": "최근 24시간 기사 중 동일 사실을 반복 보도한 기사는 하나의 이슈로 통합했습니다. 제공된 기사 목록에는 미국 금리·채권금리·환율·부동산 등 금융시장 수치나 흐름을 다룬 기사가 없어 시장 변수는 확인 불가로 표시했습니다.",
+  "updatedAt": "2026-12-26T03:12:37.993Z",
+  "articleCount": 36,
+  "editorNote": "최근 24시간 기사 메타데이터를 기준으로 동일한 보도는 하나의 이슈로 통합했으며, 기사 제목과 제공된 정보만 반영했습니다.",
   "keywords": [
-    "실손보험료",
-    "사이버보험",
-    "AI 전환",
-    "보험 규제",
-    "건전성·수익구조"
+    "실손보험료 9.2% 인상",
+    "사이버보험 성장",
+    "비급여 가격통제",
+    "보험 해약준비금",
+    "상품설명서 개편"
   ],
-  "marketSummary": "제공된 기사 목록에서는 금융시장 흐름보다 실손보험료 인상, 사이버보험 수요 확대, 보험사의 AI 전환과 규제 이슈가 두드러졌으며 금리·환율·부동산 관련 흐름은 확인되지 않았습니다.",
+  "marketSummary": "제공된 메타데이터에서 확인되는 금융시장 흐름은 현대해상·한화손해보험 주가 약세와 흥국화재 상승이며, 미국 금리·채권금리·환율·부동산 가격의 방향은 확인되지 않는다.",
   "marketContext": [
     {
-      "label": "미국 금리",
-      "summary": "제공된 최근 24시간 기사 목록에 미국 금리의 변동이나 전망을 다룬 내용이 없어 보험사 자산운용·상품가격·건전성과의 연결점은 판단할 수 없습니다.",
-      "url": "",
-      "source": "제공 기사 목록"
+      "label": "국내 보험주 주가",
+      "summary": "기사 제목은 현대해상과 한화손해보험이 2%대 하락하고 흥국화재가 1%대 상승했다고 전했다. 보험시장에서는 손해보험사의 주가 흐름이 투자심리와 기업가치 평가에 연결될 수 있지만, 변동 원인은 제공된 메타데이터만으로 판단할 수 없다.",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZTmdQT0x4T2dENDU5TWZsaXo3U1REMmJhSGpReVc2RFhjbXM1RHY1NHlldzZsNlBTTEdzRWtwRUxZY19YU2I1eWpiMFhhdUhzVjlMS2tlZVJWaWUwalNoT3VKUS1jZHVz?oc=5",
+      "source": "CBC뉴스"
     },
     {
-      "label": "국내외 채권금리",
-      "summary": "국내외 채권금리 수준이나 변동을 다룬 기사가 확인되지 않아 보험사의 채권 운용 및 상품가격에 미치는 영향은 본 자료만으로 설명할 수 없습니다.",
-      "url": "",
-      "source": "제공 기사 목록"
+      "label": "부동산·담보대출",
+      "summary": "한 기사 제목은 보험설계사가 건물값을 지급하지 않고 담보대출로 빚을 돌려막은 사례를 다뤘다. 부동산 가격이나 담보대출 시장의 전반적 방향은 제시되지 않아 보험사 자산운용·건전성에 미치는 시장 영향은 확인할 수 없다.",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yUHp5cWZrdC10dWd6TGJONmNjd2d6dms1d1ZWU0dMUGtRZFQzYjFEWUJBVmdnQ0p0aXJieWpfT2drMnotRWFhNGlxZmY4ZHNNbVlaUlZCZHBpTWszWXJpOGV2d2o3alIyeGdoTGJ0Z9IBc0FVX3lxTE53eUFRMjlwNFFSZlpUbFNIVDNKT0UwQldxaVBaa3hIM2tJYXAxRmt5ZHBPeE1oWkdqM09iUGdXVV9xNW9tYU5NVU1EN2F4SU1mV0pwajduZWNXQU1aSEQyR2FWdUpXQk9sRGVBSEFlZk5TbzQ?oc=5",
+      "source": "대전일보"
     },
     {
-      "label": "환율·부동산",
-      "summary": "환율 또는 부동산 시장의 최근 흐름과 관련한 기사가 없어 보험사의 자산운용·건전성에 미치는 영향은 확인할 수 없습니다.",
+      "label": "미국 금리·채권금리·환율",
+      "summary": "제공된 기사 메타데이터에는 미국 금리, 국내외 채권금리, 환율의 수준이나 변동 방향이 포함돼 있지 않다. 따라서 보험사의 운용수익률, 상품가격, 지급여력에 대한 해당 변수의 당일 영향은 이 자료만으로 평가할 수 없다.",
       "url": "",
-      "source": "제공 기사 목록"
+      "source": "제공 기사 메타데이터"
     }
   ],
   "issues": [
     {
       "tag": "상품가격",
-      "title": "실손보험료 5년 만에 최대 인상…자동차보험은 인하 가닥",
-      "summary": "실손보험료가 5년 만에 최대 폭으로 오를 수 있다는 보도가 나왔고, 자동차보험료는 인하 방향이 거론됐습니다. 보험 종목별 손해율과 가격 조정 이슈가 동시에 부각된 내용입니다.",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE40bGN5SHJ5ZXNrNU9hQnNuZ3F6a3ZhZ1g4cHppdjVwblllb0wtQ1RaOFltTlN3dXVEZ25fRDF0R3B3UjlfN211ODlrWEJPWlQ4ZTB4bmZlQ3RKRkFpVHFoZFloZ1o4aGF3N0E4VFdWNVhrZ9IBdkFVX3lxTE9HSThmOWhBM214MVZLRmJsUS1hdzlQQjdHcFVaZk1XbWtDQVVoSjRWTUx1RV9zYWN2VDU1UVJROXhSMGlmWnFubm95dDVrMjd6b0JlNmZIRC1ReFMxRWFsWE45enVBYmpOZldmNTJyU0cyc1l6dUE?oc=5",
-      "source": "시사저널e"
+      "title": "내년 실손보험료 평균 9.2% 인상",
+      "summary": "여러 매체가 내년 실손보험료가 평균 9.2% 오르며 5년 만에 최대 폭이라는 내용을 보도했고, 소비자의 보험료 부담과 상품 유지·전환 고민이 쟁점으로 부상했다. 병원 이용이 없는데도 보험료가 오르는 이유와 보험료를 줄이거나 갈아타는 방법을 설명하는 기사도 함께 나왔다.",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QYmZZWmJiaUUwNFdfWjk5SEtLNFJXQjNNT290dGozTGU2THJzV2JMbXlzVGk4NThwUVUtZUpaWl9Pd0xZQWF6Qjl1VXFiWkktTE4yTnNySm1FQ0FJSGZsUTZmNm05cVkz?oc=5",
+      "source": "FETV"
     },
     {
-      "tag": "사이버보험",
-      "title": "해킹 사고 확산에 사이버보험 수요 확대…기업 피해 보장 주목",
-      "summary": "해킹 사고가 이어지면서 기업의 사이버보험 지출이 지난해 연간 규모를 앞섰다는 보도가 여러 매체에서 나왔습니다. 기업 자체 피해 보장과 패키지보험의 성장세가 시장 확대의 핵심 내용으로 제시됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzbmxVZERYVHN4TEc2MmNBZWdlbTVWWUtXQVFQSWVvbkNpXzI4dm9ycUNfajRVOXllWkxYSVBJOE9ZbE5OcWl3XzN3cEdpLU90MTZQdmJKUmRLOTQ?oc=5",
-      "source": "연합뉴스"
+      "tag": "신시장",
+      "title": "잇단 해킹에 사이버보험 시장 확대",
+      "summary": "기업의 해킹·개인정보 유출 우려가 커지면서 사이버보험 가입과 기업 자체 피해 보장 상품이 늘었다는 보도가 이어졌다. 올해 11월 누적 사이버보험 실적이 597억원으로 집계됐고, 일부 기사에서는 패키지보험 또는 자체 피해 보장 보험료가 45% 급증했다고 전했다.",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYQmpoT19ReXVXSG9LSUh1cnVEb2hXUkw1dUNOVUNDTXEwek5fX0FMbDVfQTNEQmFEdFF1LW5FOUR1VzUxN0gyNlZocjc3M0ZfWVlEeVM1ZjlkQdIBX0FVX3lxTE4yT1VpWHNOYnhOYjdkSDQyNmZwNVFnblY1S05ibVllVmxQalJwUW10S3o3UXh3a0NILWRJVkpDWUtlWWxhSDBVTEV0eW0zWndsNjA0UklsRVBwblI1Vmtz?oc=5",
+      "source": "경향신문"
     },
     {
-      "tag": "기업보험",
-      "title": "AI 시대 IDC 위험 커지며 IT보험 인수 문턱 높아져",
-      "summary": "AI 시대 데이터센터(IDC) 규모가 커지는 가운데 보험사들이 배터리와 UPS를 새로운 변수로 보고 인수 기준을 엄격하게 하고 있다는 보도가 나왔습니다. 데이터센터의 설비 위험이 IT보험의 인수와 보장 논의에 영향을 주는 사안으로 제시됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FWW04ci1XSjU5SWxYNUk5RktlNVdUcHotdWkxUUdvMHBBb2Nsbkg5Uk40Zk8xS2dZakVnX2RnTkZRTWllYW1tdnRMTGlwMVpwMElGQTMwS2JyTlZ0UmEzQzFrcnY?oc=5",
-      "source": "디지털데일리"
+      "tag": "제도·건전성",
+      "title": "보험 해약준비금 제도, 정교한 손질 필요성 제기",
+      "summary": "보험 해약준비금 제도를 손질할 때 제도의 취지와 보험사의 건전성 영향을 함께 고려해야 한다는 문제 제기가 나왔다. 기사 제목은 제도 개편이 단순한 조정보다 정교한 접근을 필요로 한다는 의미를 제시한다.",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxa09oVldGWk9mcV95RkI0cHoxUkgwTlFRODdVN2J3VVhOVzFJeFB4Z2VVakNodm1zX3c2UnBUeXdPRlFMc1gteFpJTGdvUlV5djI3SVd6eHZEQQ?oc=5",
+      "source": "한국경제"
     },
     {
-      "tag": "경영전략",
-      "title": "KB손해보험, AI 전환 중심 조직개편·임원 인사",
-      "summary": "KB손해보험이 경영전략부문을 신설하고 보험 업무 전반의 AI 도입과 AX 추진체계를 강화하는 조직개편 및 임원 인사를 실시했다는 보도가 이어졌습니다. 조직과 인사를 AI 전환 및 채널·플랫폼 경쟁력 강화에 맞추는 움직임으로 소개됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kRU0teFdwbXdkTGgwcnUwNWF3RDVKXzE3b1pMZ0o1NC1lZ01BWWpOaUVkUEhqRkwxZFIyVXBUYlpjV0l3ZTNrUzJfT3FXYlVCc0xCX0tERDNGU0hw?oc=5",
-      "source": "뉴스핌"
+      "tag": "실손·의료비",
+      "title": "비급여 가격통제 입법, 실손 손해율 변수로 부상",
+      "summary": "비급여 가격통제 입법이 실손보험 손해율에 새로운 변수가 될 수 있다는 분석이 제기됐다. 비급여 의료비 관리가 실손보험의 보험금 지출과 손해율에 연결될 수 있다는 점에서 상품가격과 제도 논의의 핵심으로 다뤄졌다.",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kU0hfbUUyV1dyNW1wc1JZdm5QZWREcVAwZGlOc0w5SmFjMENxNGlvUlJmNXNiYlVqVW94cmxxMXU2MzJ6Q3NOOVdRM0hMNGNmNXlUV2V4WU4yQl9zRnBOOW41T3lzcjI3?oc=5",
+      "source": "보험매일"
     },
     {
-      "tag": "감독·소비자보호",
-      "title": "삼성생명, 간편심사보험 부당인수 등으로 과징금·과태료",
-      "summary": "삼성생명이 간편심사보험 부당인수 등과 관련해 과징금과 과태료 25억8520만원을 부과받았다는 보도가 나왔습니다. 간편심사보험 인수 절차와 소비자보호 관련 내부통제가 제재 이슈로 부각됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWdjNTcFUyODFvU1NHRFd1SDZEUjQ4ZFRTbDI2QW0wZjhVSV9aVW9zYWEwQjJ5WGZ3d1pZd1U3dF9IRHJfNm5zRFFtanRIcVVwNHVaY0Z5QkplbHdSNUd6aElfUThfTzRXYkdNVQ?oc=5",
-      "source": "머니앤로"
+      "tag": "소비자보호",
+      "title": "보험상품 설명서, 2027년 4월부터 주요 계약정보를 첫 장에 요약",
+      "summary": "보험상품 설명서의 첫 장에 주요 계약정보를 요약하는 방식이 2027년 4월부터 새로 바뀐다는 내용이 소개됐다. 상품 핵심정보를 앞부분에 제시하는 변화로, 보험 가입 과정의 설명과 소비자 이해 방식에 영향을 줄 수 있다.",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYVQ5NlpPbVBBWi0tMjljVFJrNXRTNXZhamY4OWNtX1djMlI5QjFQTkVnZ2dwX1BTWWFXdDhESW9ta21HTXR3d1VxZkdCcW40WmFRZk9IR1gwRFlVelZDM1JVdnlxakl1anJ4UjB2bkNEb1RzdjFBV21ZNFN6WnBSY1ZiNlVHNlJBNl9BVGI4eldFWnpPZkpYNGg3aw?oc=5",
+      "source": "네이버 프리미엄콘텐츠"
     }
   ]
 }
