@@ -1,70 +1,63 @@
 {
-  "updatedAt": "2026-12-26T03:12:37.993Z",
-  "articleCount": 36,
-  "editorNote": "최근 24시간 기사 메타데이터를 기준으로 동일한 보도는 하나의 이슈로 통합했으며, 기사 제목과 제공된 정보만 반영했습니다.",
+  "updatedAt": "2026-12-27T02:41:47.742Z",
+  "articleCount": 33,
+  "editorNote": "제공된 기사 메타데이터에 금융시장 수치나 미국·국내외 금리·환율·부동산 흐름은 포함돼 있지 않아 해당 변수의 방향과 보험시장 영향을 사실로 제시하지 않았습니다.",
   "keywords": [
-    "실손보험료 9.2% 인상",
-    "사이버보험 성장",
-    "비급여 가격통제",
-    "보험 해약준비금",
-    "상품설명서 개편"
+    "5세대 실손보험",
+    "실손보험료 인상",
+    "판매수수료 분급",
+    "기본자본 규제"
   ],
-  "marketSummary": "제공된 메타데이터에서 확인되는 금융시장 흐름은 현대해상·한화손해보험 주가 약세와 흥국화재 상승이며, 미국 금리·채권금리·환율·부동산 가격의 방향은 확인되지 않는다.",
+  "marketSummary": "제공 기사에서 금융시장 흐름은 확인되지 않았으며, 보험시장에서는 5세대 실손 전환과 보험료·보장 조정, 판매수수료 및 자본규제 개편이 핵심 흐름으로 나타났습니다.",
   "marketContext": [
     {
-      "label": "국내 보험주 주가",
-      "summary": "기사 제목은 현대해상과 한화손해보험이 2%대 하락하고 흥국화재가 1%대 상승했다고 전했다. 보험시장에서는 손해보험사의 주가 흐름이 투자심리와 기업가치 평가에 연결될 수 있지만, 변동 원인은 제공된 메타데이터만으로 판단할 수 없다.",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZTmdQT0x4T2dENDU5TWZsaXo3U1REMmJhSGpReVc2RFhjbXM1RHY1NHlldzZsNlBTTEdzRWtwRUxZY19YU2I1eWpiMFhhdUhzVjlMS2tlZVJWaWUwalNoT3VKUS1jZHVz?oc=5",
-      "source": "CBC뉴스"
-    },
-    {
-      "label": "부동산·담보대출",
-      "summary": "한 기사 제목은 보험설계사가 건물값을 지급하지 않고 담보대출로 빚을 돌려막은 사례를 다뤘다. 부동산 가격이나 담보대출 시장의 전반적 방향은 제시되지 않아 보험사 자산운용·건전성에 미치는 시장 영향은 확인할 수 없다.",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yUHp5cWZrdC10dWd6TGJONmNjd2d6dms1d1ZWU0dMUGtRZFQzYjFEWUJBVmdnQ0p0aXJieWpfT2drMnotRWFhNGlxZmY4ZHNNbVlaUlZCZHBpTWszWXJpOGV2d2o3alIyeGdoTGJ0Z9IBc0FVX3lxTE53eUFRMjlwNFFSZlpUbFNIVDNKT0UwQldxaVBaa3hIM2tJYXAxRmt5ZHBPeE1oWkdqM09iUGdXVV9xNW9tYU5NVU1EN2F4SU1mV0pwajduZWNXQU1aSEQyR2FWdUpXQk9sRGVBSEFlZk5TbzQ?oc=5",
-      "source": "대전일보"
-    },
-    {
-      "label": "미국 금리·채권금리·환율",
-      "summary": "제공된 기사 메타데이터에는 미국 금리, 국내외 채권금리, 환율의 수준이나 변동 방향이 포함돼 있지 않다. 따라서 보험사의 운용수익률, 상품가격, 지급여력에 대한 해당 변수의 당일 영향은 이 자료만으로 평가할 수 없다.",
+      "label": "금리·채권금리",
+      "summary": "제공된 기사 메타데이터에 미국 금리와 국내외 채권금리 관련 내용이 없어 보험사 자산운용 및 건전성과의 연결점을 확인할 수 없습니다.",
       "url": "",
-      "source": "제공 기사 메타데이터"
+      "source": "제공 기사 목록"
+    },
+    {
+      "label": "환율·부동산",
+      "summary": "제공된 기사 메타데이터에 환율과 부동산시장 관련 내용이 없어 보험상품 가격이나 보험사 자산건전성에 미친 영향을 확인할 수 없습니다.",
+      "url": "",
+      "source": "제공 기사 목록"
     }
   ],
   "issues": [
     {
-      "tag": "상품가격",
-      "title": "내년 실손보험료 평균 9.2% 인상",
-      "summary": "여러 매체가 내년 실손보험료가 평균 9.2% 오르며 5년 만에 최대 폭이라는 내용을 보도했고, 소비자의 보험료 부담과 상품 유지·전환 고민이 쟁점으로 부상했다. 병원 이용이 없는데도 보험료가 오르는 이유와 보험료를 줄이거나 갈아타는 방법을 설명하는 기사도 함께 나왔다.",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QYmZZWmJiaUUwNFdfWjk5SEtLNFJXQjNNT290dGozTGU2THJzV2JMbXlzVGk4NThwUVUtZUpaWl9Pd0xZQWF6Qjl1VXFiWkktTE4yTnNySm1FQ0FJSGZsUTZmNm05cVkz?oc=5",
-      "source": "FETV"
-    },
-    {
-      "tag": "신시장",
-      "title": "잇단 해킹에 사이버보험 시장 확대",
-      "summary": "기업의 해킹·개인정보 유출 우려가 커지면서 사이버보험 가입과 기업 자체 피해 보장 상품이 늘었다는 보도가 이어졌다. 올해 11월 누적 사이버보험 실적이 597억원으로 집계됐고, 일부 기사에서는 패키지보험 또는 자체 피해 보장 보험료가 45% 급증했다고 전했다.",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYQmpoT19ReXVXSG9LSUh1cnVEb2hXUkw1dUNOVUNDTXEwek5fX0FMbDVfQTNEQmFEdFF1LW5FOUR1VzUxN0gyNlZocjc3M0ZfWVlEeVM1ZjlkQdIBX0FVX3lxTE4yT1VpWHNOYnhOYjdkSDQyNmZwNVFnblY1S05ibVllVmxQalJwUW10S3o3UXh3a0NILWRJVkpDWUtlWWxhSDBVTEV0eW0zWndsNjA0UklsRVBwblI1Vmtz?oc=5",
-      "source": "경향신문"
-    },
-    {
-      "tag": "제도·건전성",
-      "title": "보험 해약준비금 제도, 정교한 손질 필요성 제기",
-      "summary": "보험 해약준비금 제도를 손질할 때 제도의 취지와 보험사의 건전성 영향을 함께 고려해야 한다는 문제 제기가 나왔다. 기사 제목은 제도 개편이 단순한 조정보다 정교한 접근을 필요로 한다는 의미를 제시한다.",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxa09oVldGWk9mcV95RkI0cHoxUkgwTlFRODdVN2J3VVhOVzFJeFB4Z2VVakNodm1zX3c2UnBUeXdPRlFMc1gteFpJTGdvUlV5djI3SVd6eHZEQQ?oc=5",
+      "tag": "실손보험",
+      "title": "3년간 보험료 반값 효과로 5세대 실손 전환 증가",
+      "summary": "5세대 실손보험의 3년간 보험료 50% 할인과 관련해 1·2세대 가입자의 전환이 늘었다는 기사가 여러 매체에서 보도됐습니다. 가입자에게는 보험료 절감 기회가 될 수 있지만, 보장 차이와 전환에 따른 득실을 따져야 한다는 의미가 함께 제시됩니다.",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56MFJ3Q3NNVUdGdkwyd3NGR243V1NpYzZpQnBESWZ0S0JSSFh5QlhxejRGS1RaRkxmbVN2Z0t2dlI4NkJxRmpyM0dETVpvdFMyLVJFbV9Ga3lrdw?oc=5",
       "source": "한국경제"
     },
     {
-      "tag": "실손·의료비",
-      "title": "비급여 가격통제 입법, 실손 손해율 변수로 부상",
-      "summary": "비급여 가격통제 입법이 실손보험 손해율에 새로운 변수가 될 수 있다는 분석이 제기됐다. 비급여 의료비 관리가 실손보험의 보험금 지출과 손해율에 연결될 수 있다는 점에서 상품가격과 제도 논의의 핵심으로 다뤄졌다.",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kU0hfbUUyV1dyNW1wc1JZdm5QZWREcVAwZGlOc0w5SmFjMENxNGlvUlJmNXNiYlVqVW94cmxxMXU2MzJ6Q3NOOVdRM0hMNGNmNXlUV2V4WU4yQl9zRnBOOW41T3lzcjI3?oc=5",
+      "tag": "실손보험",
+      "title": "내년 실손보험료 인상과 보장한도 조정 논의",
+      "summary": "내년 실손보험료가 9.2% 오를 수 있다는 보도와 함께, 병원 이용 여부와 무관하게 보험료가 오르는 구조가 다뤄졌습니다. 건강보험 보장한도 손질은 손해율 개선 기대를 높이지만 보험사와 가입자 모두에게 보장 및 부담 변화를 가져올 수 있는 사안으로 제시됩니다.",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNcnp1UlFMU2o4Wi1heVE2c2VuNTRRRTA3Ujc3cThRcFhkVlNVSmlTLXB3aHVZX014eXNyT01RdTNLQUl3dTZTZjlpMl9QNVZvTEHSAVNBVV95cUxPRkN3eXBURjZmWXRuUHMzMTNnVTk3S2x2MnFJSEhWa1U2QWoxcGNkbjRIM3lnM0RXZXQzNU5JTjByTDdsX0ZuZ2NvWUlDWFdBSHhwTQ?oc=5",
+      "source": "서울경제"
+    },
+    {
+      "tag": "판매제도·자본규제",
+      "title": "판매수수료 분급·기본자본 규제로 보험시장 재편",
+      "summary": "2027년 보험제도로 판매수수료 분급과 기본자본 규제가 거론되면서 보험시장 재편 가능성이 제시됐습니다. 설계사 변경 뒤 관리가 끊기는 ‘고아계약’ 문제와 수수료 체계 개편 논의가 연결되며 판매와 계약관리 방식의 변화가 쟁점이 됐습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02eTRvOERJb3NZbGNkNFRTdEJvLTBjOGdhZElNVjFGMS01aUM2SnNHbzRLNHl6aThzaWg0NDc2dHp1YkYwLTZZeURRYkd2TFR2NVpkTzZkUEFkMzR3UVJnOFJYVEJBN3dW?oc=5",
       "source": "보험매일"
     },
     {
-      "tag": "소비자보호",
-      "title": "보험상품 설명서, 2027년 4월부터 주요 계약정보를 첫 장에 요약",
-      "summary": "보험상품 설명서의 첫 장에 주요 계약정보를 요약하는 방식이 2027년 4월부터 새로 바뀐다는 내용이 소개됐다. 상품 핵심정보를 앞부분에 제시하는 변화로, 보험 가입 과정의 설명과 소비자 이해 방식에 영향을 줄 수 있다.",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYVQ5NlpPbVBBWi0tMjljVFJrNXRTNXZhamY4OWNtX1djMlI5QjFQTkVnZ2dwX1BTWWFXdDhESW9ta21HTXR3d1VxZkdCcW40WmFRZk9IR1gwRFlVelZDM1JVdnlxakl1anJ4UjB2bkNEb1RzdjFBV21ZNFN6WnBSY1ZiNlVHNlJBNl9BVGI4eldFWnpPZkpYNGg3aw?oc=5",
-      "source": "네이버 프리미엄콘텐츠"
+      "tag": "보험그룹 전략",
+      "title": "농협금융, 보험 부문 수익구조 재정비와 쇄신 추진",
+      "summary": "농협금융이 은행 부문은 안정, 보험 부문은 쇄신을 기조로 수익구조를 재정비한다는 내용이 보도됐습니다. 보험 부문의 수익성 개선과 사업 운영 변화가 금융그룹 차원의 주요 과제로 부각됐다는 의미입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xRzRIZlU0OFRhYlFHTGRPczVkaGxZajh1Uk9rd0liS05WRDhtc3lUN0tNTFY2dVdhTDJTeTV6RE5CdmhoQnM0QjQ1ZU9DZzRBSktrOXNtUXVjUG02V3ZQVkFrOFY?oc=5",
+      "source": "서울경제TV"
+    },
+    {
+      "tag": "소비자보호·감독",
+      "title": "보험상품 비교설명 법제화와 보험업법 위반 제재 부각",
+      "summary": "보험상품 3개 이상 비교 설명을 법제화하는 방안이 추진되는 한편, 삼성생명과 현대해상에 대한 보험업법 위반 제재 보도도 나왔습니다. 상품 판매 과정의 비교·설명 의무와 보험사의 준법·감독 대응이 함께 주목받는 흐름입니다.",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wRm8zMHdzUmkyZ05fS3JNYnFYMERfX2dLejBKa1BoQXRXT05SQmZJMnh3ODltdVRFQXNhbVVtOTluRVBteFB4Zmxtbmx1dXlHZDhUTmRHamFKVHMxSTRnbXhXRU1iWGY3VVFvag?oc=5",
+      "source": "중도일보"
     }
   ]
 }
