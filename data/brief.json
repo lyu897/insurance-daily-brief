@@ -1,63 +1,70 @@
 {
-  "updatedAt": "2026-12-27T02:41:47.742Z",
-  "articleCount": 33,
-  "editorNote": "제공된 기사 메타데이터에 금융시장 수치나 미국·국내외 금리·환율·부동산 흐름은 포함돼 있지 않아 해당 변수의 방향과 보험시장 영향을 사실로 제시하지 않았습니다.",
+  "updatedAt": "2026-12-29T04:47:35.933Z",
+  "articleCount": 45,
+  "editorNote": "최근 24시간 기사 메타데이터의 제목과 출처만 기준으로 중복 보도를 통합했습니다. 제공된 목록에 없는 금융시장 수치나 방향은 추가하지 않았습니다.",
   "keywords": [
-    "5세대 실손보험",
-    "실손보험료 인상",
-    "판매수수료 분급",
-    "기본자본 규제"
+    "고용보험 개편",
+    "재난보험 보장 강화",
+    "온라인 펫보험",
+    "보험부채·해약환급금준비금",
+    "GA 분급제"
   ],
-  "marketSummary": "제공 기사에서 금융시장 흐름은 확인되지 않았으며, 보험시장에서는 5세대 실손 전환과 보험료·보장 조정, 판매수수료 및 자본규제 개편이 핵심 흐름으로 나타났습니다.",
+  "marketSummary": "제공된 기사에는 미국 금리·국내외 채권금리·환율·부동산의 당일 흐름이 제시되지 않았으며, 보험시장에서는 해약환급금준비금 축소와 배당 기대가 자본·주주환원 이슈로 부각됐다.",
   "marketContext": [
     {
-      "label": "금리·채권금리",
-      "summary": "제공된 기사 메타데이터에 미국 금리와 국내외 채권금리 관련 내용이 없어 보험사 자산운용 및 건전성과의 연결점을 확인할 수 없습니다.",
+      "label": "미국 금리 및 국내외 채권금리",
+      "summary": "기사 목록에는 미국 금리와 국내외 채권금리의 당일 움직임이나 수치가 없다. 다만 채권금리는 보험사의 운용자산 평가와 보험부채 부담, 장기상품 가격 및 건전성에 연결되는 핵심 변수이므로 이번 기사만으로 방향성을 판단할 수 없다.",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9xN2xac0xfenhVa1U5UVYwaV9abUtIUElYY2YyNW1LUDRoUjRnTmpoZ1AxQm52UTNSTENJWDVLTWVVcmxSamx6SXRjQzEtT0Uxa2ZYNHE3aGIwZFJ4Nmc?oc=5",
+      "source": "뉴스투데이"
+    },
+    {
+      "label": "환율",
+      "summary": "제공된 기사에는 원·달러 환율이나 기타 환율의 변동이 언급되지 않았다. 환율은 해외자산 운용성과와 외화성 자산·부채의 평가, 해외 보험사업의 가격 및 자본 변동과 연결될 수 있지만 오늘의 영향은 확인할 수 없다.",
       "url": "",
       "source": "제공 기사 목록"
     },
     {
-      "label": "환율·부동산",
-      "summary": "제공된 기사 메타데이터에 환율과 부동산시장 관련 내용이 없어 보험상품 가격이나 보험사 자산건전성에 미친 영향을 확인할 수 없습니다.",
+      "label": "부동산",
+      "summary": "기사 목록에는 국내외 부동산 가격이나 거래 흐름에 관한 내용이 없다. 부동산은 보험사의 관련 투자자산 가치와 대체투자 건전성, 재산보험의 위험평가에 영향을 줄 수 있으나 이번 자료에서는 구체적 연결점을 확인할 수 없다.",
       "url": "",
       "source": "제공 기사 목록"
     }
   ],
   "issues": [
     {
-      "tag": "실손보험",
-      "title": "3년간 보험료 반값 효과로 5세대 실손 전환 증가",
-      "summary": "5세대 실손보험의 3년간 보험료 50% 할인과 관련해 1·2세대 가입자의 전환이 늘었다는 기사가 여러 매체에서 보도됐습니다. 가입자에게는 보험료 절감 기회가 될 수 있지만, 보장 차이와 전환에 따른 득실을 따져야 한다는 의미가 함께 제시됩니다.",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56MFJ3Q3NNVUdGdkwyd3NGR243V1NpYzZpQnBESWZ0S0JSSFh5QlhxejRGS1RaRkxmbVN2Z0t2dlI4NkJxRmpyM0dETVpvdFMyLVJFbV9Ga3lrdw?oc=5",
-      "source": "한국경제"
+      "tag": "제도·사회보험",
+      "title": "고용보험 가입 기준을 시간에서 소득으로 바꾸고 실업급여 보험료율 인상",
+      "summary": "내년부터 고용보험 가입 기준을 월 60시간에서 월 80만원 소득 기준으로 바꾸고, 여러 일자리의 소득을 합산 신청하도록 하는 내용이 보도됐다. 실업급여 보험료율은 1.8%에서 2.0%로 인상되는 방향이 제시돼 가입 범위와 보험료 부담 변화가 핵심이다.",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Ld2VLb2VZSjNBRXJUX2d3WWFiaktyaU5DVE55UGY1QkZISjFMSUZaSTJjYnpIY0tleU1PelJOWTRCeU5lZUtuNFVpTkdYR1EyRkFCb1htQUpGSmPSAWBBVV95cUxPQXRza25nSUYwTGphMHNKcHJYa0Z6QUNXNEo1YWNHR2dkb3lWT2hoX0ZSeUpKZzVBYXFRbWREektyNXRXbU9idnkxcFZZNVBqTWhiWGRWLVc3VnpWSWlEdlM?oc=5",
+      "source": "연합뉴스"
     },
     {
-      "tag": "실손보험",
-      "title": "내년 실손보험료 인상과 보장한도 조정 논의",
-      "summary": "내년 실손보험료가 9.2% 오를 수 있다는 보도와 함께, 병원 이용 여부와 무관하게 보험료가 오르는 구조가 다뤄졌습니다. 건강보험 보장한도 손질은 손해율 개선 기대를 높이지만 보험사와 가입자 모두에게 보장 및 부담 변화를 가져올 수 있는 사안으로 제시됩니다.",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNcnp1UlFMU2o4Wi1heVE2c2VuNTRRRTA3Ujc3cThRcFhkVlNVSmlTLXB3aHVZX014eXNyT01RdTNLQUl3dTZTZjlpMl9QNVZvTEHSAVNBVV95cUxPRkN3eXBURjZmWXRuUHMzMTNnVTk3S2x2MnFJSEhWa1U2QWoxcGNkbjRIM3lnM0RXZXQzNU5JTjByTDdsX0ZuZ2NvWUlDWFdBSHhwTQ?oc=5",
-      "source": "서울경제"
+      "tag": "상품·유통",
+      "title": "DB손해보험, 이마트 몰리스 연계 온라인 펫보험 판매 확대",
+      "summary": "DB손해보험이 이마트 몰리스와 연계한 ‘올라! 펫보험’의 온라인 가입 서비스를 시작했다는 보도가 여러 매체에서 반복됐다. 오프라인 제휴 고객을 대상으로 전용 홈페이지와 온라인 채널을 제공해 반려동물보험의 가입 접근성을 높이는 내용이다.",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0zWXJQZF9IM3pqaXZmcE9OSF9PTURRejRubEMxeUtxMUEwTUJ1bjY5aFFial9wVzlFZEtBc1lXMkxBb21DbEVKWjhqUUZ0SnpSMjRtY01TaFFSejI3cDJDRzgxTFFzaHVPQUlB?oc=5",
+      "source": "보험신보"
     },
     {
-      "tag": "판매제도·자본규제",
-      "title": "판매수수료 분급·기본자본 규제로 보험시장 재편",
-      "summary": "2027년 보험제도로 판매수수료 분급과 기본자본 규제가 거론되면서 보험시장 재편 가능성이 제시됐습니다. 설계사 변경 뒤 관리가 끊기는 ‘고아계약’ 문제와 수수료 체계 개편 논의가 연결되며 판매와 계약관리 방식의 변화가 쟁점이 됐습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02eTRvOERJb3NZbGNkNFRTdEJvLTBjOGdhZElNVjFGMS01aUM2SnNHbzRLNHl6aThzaWg0NDc2dHp1YkYwLTZZeURRYkd2TFR2NVpkTzZkUEFkMzR3UVJnOFJYVEJBN3dW?oc=5",
-      "source": "보험매일"
+      "tag": "재난·기후보험",
+      "title": "2027년 풍수해·지진보험 보장 사각지대 축소 추진",
+      "summary": "풍수해·지진보험에 기상특보 사각지대 피해를 보상하기 위한 기상감정 도입과 2027년 재난보험 강화 방안이 보도됐다. 기후·재난 위험에 대한 보상 범위를 넓히고 보험 사각지대를 줄이는 제도 변화가 핵심이다.",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfTUJwVzVhQWhlbjV0djhLdlBJVTBrRU9OYVlDcGx3RHpib1RycjNVdVF2c2hsOE9UTTFVdUt6b0F1MDB4ZUxXZ1VHRklHV21oS0R3MnVsX1JTN0xDeG0yUmpxOUZsX2ZjdlpxTNIBcEFVX3lxTE9SZTZIYlUzYU8tRWRhZElHcXJfWjcycjlkOGVTVzBQSUk0MnM4ODR6dXgtVkZrSHM0RFdkRi1fNWJTeUU3TEFtYVp3VE8zeF8wLTJaZzNwREVlekpTNktmdVM2RnVlaXNPejM2MzVZdEs?oc=5",
+      "source": "전기신문"
     },
     {
-      "tag": "보험그룹 전략",
-      "title": "농협금융, 보험 부문 수익구조 재정비와 쇄신 추진",
-      "summary": "농협금융이 은행 부문은 안정, 보험 부문은 쇄신을 기조로 수익구조를 재정비한다는 내용이 보도됐습니다. 보험 부문의 수익성 개선과 사업 운영 변화가 금융그룹 차원의 주요 과제로 부각됐다는 의미입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xRzRIZlU0OFRhYlFHTGRPczVkaGxZajh1Uk9rd0liS05WRDhtc3lUN0tNTFY2dVdhTDJTeTV6RE5CdmhoQnM0QjQ1ZU9DZzRBSktrOXNtUXVjUG02V3ZQVkFrOFY?oc=5",
-      "source": "서울경제TV"
+      "tag": "자본·건전성",
+      "title": "해약환급금준비금 축소와 표준보험부채를 둘러싼 자본·배당 논의",
+      "summary": "보험업계 해약환급금준비금이 57.4% 축소됐다는 보도와 함께 생명보험사의 배당 기대가 확산되고 있다는 분석이 나왔다. 동시에 표준보험부채를 둘러싼 규제가 ‘그림자 결산’을 강제할 수 있다는 비판이 제기돼 자본관리와 건전성 공시가 쟁점으로 부상했다.",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9xN2xac0xfenhVa1U5UVYwaV9abUtIUElYY2YyNW1LUDRoUjRnTmpoZ1AxQm52UTNSTENJWDVLTWVVcmxSamx6SXRjQzEtT0Uxa2ZYNHE3aGIwZFJ4Nmc?oc=5",
+      "source": "뉴스투데이"
     },
     {
-      "tag": "소비자보호·감독",
-      "title": "보험상품 비교설명 법제화와 보험업법 위반 제재 부각",
-      "summary": "보험상품 3개 이상 비교 설명을 법제화하는 방안이 추진되는 한편, 삼성생명과 현대해상에 대한 보험업법 위반 제재 보도도 나왔습니다. 상품 판매 과정의 비교·설명 의무와 보험사의 준법·감독 대응이 함께 주목받는 흐름입니다.",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wRm8zMHdzUmkyZ05fS3JNYnFYMERfX2dLejBKa1BoQXRXT05SQmZJMnh3ODltdVRFQXNhbVVtOTluRVBteFB4Zmxtbmx1dXlHZDhUTmRHamFKVHMxSTRnbXhXRU1iWGY3VVFvag?oc=5",
-      "source": "중도일보"
+      "tag": "판매채널·제도",
+      "title": "GA업계, 보험판매전문회사 법제화와 분급제 안착 추진",
+      "summary": "GA협회장이 2027년 핵심 과제로 보험판매전문회사 법제화와 분급제 안착을 제시하고 ‘질적 성장’을 추진하겠다고 밝혔다. 판매조직의 제도적 지위와 수수료 지급 방식의 변화가 GA 시장의 주요 과제로 제시됐다.",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE13MXJSYm9LUjhTWkJyQ3lGcmtrUE1mUkZhTm5OZk1GV3JNZHl1ZW5aNDJacGliRXJMMEdtblhQVVAwSnRxN0pyQ0NsZHZmZw?oc=5",
+      "source": "전자신문"
     }
   ]
 }
