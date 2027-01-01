@@ -1,70 +1,70 @@
 {
-  "updatedAt": "2026-12-31T03:46:27.327Z",
+  "updatedAt": "2027-01-01T03:53:21.790Z",
   "articleCount": 45,
-  "editorNote": "최근 24시간 기사 중 동일한 신년사·제도 변경·실손보험금 안내 보도는 하나의 이슈로 묶었습니다. 기사 제목과 메타데이터에 확인되는 내용만 반영했으며, 구체적인 금리·환율·부동산 가격 흐름은 기사 목록에 제시되지 않아 단정하지 않았습니다.",
+  "editorNote": "최근 24시간 기사 메타데이터의 제목과 출처만 기준으로 유사 보도를 묶었습니다. 금리·환율·부동산 관련 구체적 수치나 방향은 기사 목록에 없어 판단에서 제외했습니다.",
   "keywords": [
-    "실손보험금 청구 안내",
-    "연금보험·K-ICS",
-    "비급여·자동차보험 수익구조",
-    "보험설계사 수수료 분할",
-    "변액보험·주식시장"
+    "2027년 보험제도",
+    "실손보험료 9.2% 인상",
+    "보험 판매수수료 분급제",
+    "건강보험 보장 확대",
+    "자동차보험 수익구조 정상화"
   ],
-  "marketSummary": "변액보험 관련 보도에서 주식시장 변동성과 수익률이 부각된 가운데, 보험업계는 실손·자동차보험 수익구조 정상화와 자본건전성 강화를 새해 핵심 과제로 제시했습니다.",
+  "marketSummary": "미국 주간 신규 실업보험 청구가 18만8천건으로 시장 전망치를 웃돌았다는 자료만 확인돼, 금리·채권·환율·부동산의 방향성은 판단할 수 없는 가운데 보험시장에서는 금리와 자산운용·상품가격·건전성의 연결고리를 추가 확인해야 하는 상황이다.",
   "marketContext": [
     {
-      "label": "주식시장·변액보험",
-      "summary": "변액보험 보도는 ‘롤러코스피’와 수익률 변동, 주식형 상품의 비중을 다뤘습니다. 주식시장 흐름은 변액보험 가입자의 수익률과 상품 선호에 연결되는 변수로 제시됩니다.",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PME5QU253MTRMSjQ1VTlBRnNJem4zVXZwQ3V6a3oxR1FyS3AyaEpYNTlUUjBjbmFhcHB3VFc3UFVqMExDLTlKdXhLUmEyeVltUnZLdnJoTExGWDNvS003cF9rQnN3X3kwaXRQWXFpWW4?oc=5",
+      "label": "미국 고용지표",
+      "summary": "미국 주간 신규 실업보험 청구가 18만8천건으로 시장 전망치를 웃돌았다는 보도가 나왔다. 고용 관련 지표는 금리 기대와 연결될 수 있어 보험사의 채권 중심 자산운용, 상품가격, 건전성에 영향을 줄 수 있지만, 이번 기사만으로 금리 방향이나 실제 보험사 영향을 단정할 수는 없다.",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yN3RXVXZUVVBLM0lSYUtyWFVTNkNiUVZyTDBLZ1c4Umc4clFZR1JTQjNpVUIwRUZJejJuQ3RMRVNOVFZZTVZjQWxfVk5aVk9yUXNvZXNibmY0ZE4xSVdqQ0ZVRGpZemJHZG5OZFNVODQ?oc=5",
       "source": "연합인포맥스"
     },
     {
-      "label": "부동산·주택금융",
-      "summary": "KB국민은행의 모기지보험과 대환대출 재개 보도가 나왔습니다. 주택금융 및 대출시장 여건은 모기지보험 수요와 관련 상품 운용에 영향을 줄 수 있는 시장 변수로 연결됩니다.",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE85U04zVEZZX2ZiMWRaUXVpVF9TYlFGLW5JVF8ta3lINkx1bEtCVy1VdmJQSm1SdzZZWjh4S1Z3OFlZYndSbktkSXdBTENkblp3NXc?oc=5",
-      "source": "매일경제 마켓"
+      "label": "국내외 채권금리·시장금리",
+      "summary": "기사 목록에는 국내외 채권금리나 시장금리의 수준·변동에 관한 구체적인 내용이 없다. 따라서 보험사의 채권 평가와 자산운용 수익, 금리 민감형 상품의 가격, K-ICS 등 건전성에 미친 영향은 이번 자료만으로 평가할 수 없다.",
+      "url": "",
+      "source": "기사 목록 확인 결과"
     },
     {
-      "label": "보험 자본건전성 규제",
-      "summary": "생명보험협회장 신년사에서 K-ICS 안착이 언급됐고, 별도 보도에서는 보험사 기본자본 50% 규제가 제시됐습니다. 자본규제 변화는 보험사의 자산운용 여력과 상품·자본관리 전략에 연결되는 변수입니다.",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtUUprQnNRanR0ZTRfT1YwWk54LXdqb2x0UzJXOE1RbXYyX1JYNWU1TnBhVEdmczZMVktSRDhLeTJJUlE2WG1TMjF1RWVsTnd4LUl6TGtQRU9EVGRzMEFRZ2ZSam9QSkdZLTFV?oc=5",
-      "source": "파이낸셜신문"
+      "label": "환율·부동산",
+      "summary": "기사 목록에는 환율이나 부동산 시장의 움직임을 다룬 기사가 없다. 이에 따라 외화자산 운용, 부동산 관련 자산가치와 보험사 건전성·상품가격의 연결 효과도 확인할 수 없다.",
+      "url": "",
+      "source": "기사 목록 확인 결과"
     }
   ],
   "issues": [
     {
       "tag": "제도·소비자",
-      "title": "미청구 실손보험금, 앱 조회·안내로 청구 편의 강화",
-      "summary": "새해부터 과거 3년치 미청구 실손보험금을 앱으로 조회하거나 안내받는 내용의 보험제도 변경 보도가 잇따랐습니다. 보험금 청구 누락을 줄이고 소비자 중심의 보험 서비스로 전환하려는 흐름이 핵심입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBnSUphVVJ5TE1QRmpN0FEWE8xbXd4YjVCWDdPc0xHYnRtSlQ3Z0pqRjRoLTNTQkcxc19YdHZBRVg3MGhMMTZyWnBHTlMxdGZLY2MwMVpqRDk?oc=5",
-      "source": "포커스타임즈"
+      "title": "2027년 보험제도 변화: 실손보험료 인상과 수수료 분급제 시행",
+      "summary": "2027년부터 실손보험료가 평균 9.2% 인상되고, 놓친 실손보험금을 찾도록 돕는 제도와 소비자 편의 개선이 추진된다는 보도가 묶였다. 보험 판매수수료 분급제는 1일부터 시행되고 2029년부터 최대 7년 분할 지급된다는 내용도 함께 제시돼, 보험료 부담과 판매 관행이 동시에 바뀌는 이슈다.",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlQXNfeHN6Uk9hdDQ1UmxobXZNVXNSbHdkNmJfcWpiSGVTRmZxX0NxWUtzYndxRFdFNktrcHFpb3ZoaXNmYkpfUEFXdUNvQmJnOHdNMGxkcWdsbEptdkZDTmQ4ZG5SUndV?oc=5",
+      "source": "FETV"
     },
     {
-      "tag": "생명보험",
-      "title": "생보업계, 연금보험 활성화·K-ICS 안착·수수료체계 개편 추진",
-      "summary": "김철주 생명보험협회장은 신년사에서 연금보험 활성화와 K-ICS 안착, 수수료체계 개편 등 본업 경쟁력 강화를 제시했습니다. 고령화 대응 상품과 자본·판매체계 정비를 통해 생보업의 경쟁력을 높이겠다는 방향입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mYUN4SHd6TXBkTTY3YXJFVDRrbGk4RDhubnhKQmNRZ1FERzJ2UlFZWHVxVnBVazRGU04yQmpfcXJUZVpURzdZcUFvM1FLdU1hSUJrczdhaUhGSzTSAWBBVV95cUxNNDJPU0xkRTc5N0o4eDlTcm5nNzl6b2dmSE1uLVdtdy1Va0QyaG9ZY2ZjdHZ5SmNUTDhSNnVlSlhvYUh3dHFwTXpmQ05aZlVtbi1TbkN3NmQyVy1jX0dmU0o?oc=5",
-      "source": "연합뉴스"
+      "tag": "건강보험·보장성",
+      "title": "중증·희귀질환 치료제 건강보험 적용 확대",
+      "summary": "새해부터 프루자클라·텍베일리·오페브 등 중증·희귀질환 치료제에 건강보험 적용이 확대된다는 보도가 나왔다. 대장암 신약의 건강보험 적용도 별도로 보도돼, 치료제 보장 범위 확대가 이날 건강보험 관련 핵심 이슈로 부각됐다.",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92TkF4YU91T3NsclhYNzNiZnVEekRjRWFaTDdvUXQ2ZGV3X2JkVmpVQlpBSmdnb2p4X3BaQ1lCQ2phbnBuU3pYcngyWFA4dUMxaHZQa3JR?oc=5",
+      "source": "데일리팜"
     },
     {
-      "tag": "손해보험",
-      "title": "손보업계, 실손·자동차보험 수익구조 정상화와 비급여 관리에 집중",
-      "summary": "이병래 손해보험협회장은 보험시장 포화 속에서 수익구조 정상화와 비급여 관리 강화를 주요 과제로 제시했고, 실손·자동차보험 구조 개선도 언급됐습니다. 손해율 안정과 함께 AI·기후위기에서 미래 성장동력을 찾겠다는 전략입니다.",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNHI4OThXX2ZnT1hkZUF5THJ0UE5BZXFzclNJRHZXZ3hDZzc2V3B5ZzJ5Mm9BRjFCZ0V3Y01uaGFVQnhWS3ZZbmpmaG9HcFJiUG1DY0V0M29Mc0RZZXFQenR1UkFQYU5XRC0xeDJ6bXJza2xvUG9JYlhOUVBkN3Q3btIBlAFBVV95cUxPc2R1QThrSlJFcG50N08yOVdzTmRtclkyZFRpendmNFFkT1E1UU1UR2JibWNuU214UXoyT2EzNVg5WWI1SVY5bzF1d3JvdVF1N05xY2xndzFNMzFGeVVCdDVOUDY2WDRjcE9XZ0YwWUhheUNreE5aamZoY1Rib1Nrd214b2gyNnRnb2hqdHNQeVVEZEpS?oc=5",
-      "source": "Chosunbiz"
+      "tag": "손해보험·비급여",
+      "title": "실손·자동차보험 수익구조 정상화와 비급여 관리",
+      "summary": "자동차보험 진료비 심사에서 의과 도수치료가 타깃으로 거론되고, 손해보험업계는 실손·자동차보험의 수익구조 정상화와 비급여 관리법 제정을 요구하는 신년 구상을 내놨다. 실손보험료 인상과 자동차보험료 조정 가능성까지 함께 보도돼 손해보험 가격과 손해율 관리 이슈로 묶인다.",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vTjUzSWRqWFBoREExYS1tMnpXS0tSVzR6OS1mQUQyUkhUTDRXTnR2RTAxaU1ZSkVFVnlzTE5FYzc4VWVsVW13dTNOQWk0elVtMHh6R0hkQUlsd0w2UXRZQ0lCSQ?oc=5",
+      "source": "데일리메디"
     },
     {
-      "tag": "판매채널",
-      "title": "보험설계사 수수료 분할 지급 및 GA 조직개편",
-      "summary": "1월부터 보험설계사 수수료를 나눠 지급하는 제도 변화가 소개됐고, GA협회는 조직개편과 홍보·교육 기능 강화를 단행했습니다. 판매자 보상체계와 GA의 교육·정책 대응 기능이 새해 보험영업의 주요 변화로 부상했습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoRklpdkU3N0d3bkEybDVycUlsMlNlQnpSYUlUV1NMSmZqTEh6Zlo1MzFPSUdtWEg0eHlvLTJEdjFhZ3cwNDZwX0NTVjJ2VXFoV3F2Vmx0TUUybk4teUhnRFdfWV8ySVBS0gFsQVVfeXFMT2FlXzA0RlFzTVhabXZISlJUNExCSVpGa2phOGNQd2h2QTB2NlkwOGxiQ05Rb2VlSzVRSXhVVV9qTWk2RVdUd1ZTNVNGWjNnVGJvTDh6WFhMYzZJUUp3Z2ZwMzFBam1nYTM2Y3lT?oc=5",
-      "source": "리얼캐스트"
+      "tag": "자본·건전성",
+      "title": "K-ICS 정착과 롯데손보 무상감자",
+      "summary": "생명보험협회 신년사에서는 기본자본 K-ICS 정착 지원이 제시됐고, 롯데손해보험은 임시주총에서 2,793억원 규모 무상감자를 의결했다. 두 보도는 보험사의 자본관리와 건전성 기반을 둘러싼 별도 움직임으로, 보험산업의 자본 부담과 대응을 보여주는 이슈다.",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FNHpjcTZQRW5RZnZPSTl0WE5NZ2V5cEl5UVF3dDA2OTF6VEJqSDk0cnpfOVJlTHA4OEZWY1FpQlkxcDV0N2dBOGp4Y0t5cXVJNWQ3b3pIMEVYNTduT0RVWmVfTzRiZTFw?oc=5",
+      "source": "FETV"
     },
     {
-      "tag": "상품·보장제도",
-      "title": "배상책임·풍수해·자동차보험 등 보장제도 변화 확대",
-      "summary": "새해부터 키즈풀·병원·문신업소 배상보험 의무화, 풍수해보험 보장 확대, 사고차량 시세하락 손해 보상 문제가 보도됐습니다. 의무보험과 재난·자동차 보장 범위의 변화가 보험상품과 소비자 보장 논의의 폭을 넓히고 있습니다.",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wUk9PZ1htQVlkZkM0UTZYZFhJbkpVWUtDeW5UUVR1ZVVNdUY2TnFBRVZadURubzJWbWNob1JXbWRrY3B4a2prMWgtUUJMd1NDZ25kQkR3?oc=5",
-      "source": "지디넷코리아"
+      "tag": "산업전략",
+      "title": "2027년 보험산업의 데이터·AI·연금·전문성 강화 의제",
+      "summary": "보험개발원은 작은 데이터부터 미래 위험까지 산업 변화에 대응하겠다는 방향을 제시했고, 보험연수원은 독립경영과 글로벌 AI 보험연수원 도약을 내걸었다. 생명보험협회는 연금보험 활성화, 보험계리사회는 국제 경쟁력과 계리 전문성 강화를 강조해 새해 산업 전략의 주요 축으로 묶인다.",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CQTgtSExxUlpDTXlNN2ZTcUVZVHE0UHl0QmppTWxIZkVHTF9TZWNwWldGZWczUHJHMlMtaXgtTGRrMkRJRnQzckRSVHdIbTVsWHNuX2Jtdkl0ODlYYzczZURFaFZkSVJ2WEZB0gFvQVVfeXFMTWVQUm1FcG83XzNtU0c0ZFlfVUJ3TzJBd3BxaF9ibEVZcFY3TXBYa3d2SDFRMDRkR1dpelBOSXlTWVFnQzJvdF9uazlTUFFSRElpSkVVbFFfR0J5aXhhQ0VHcUtKR1lHbFlTajlHSUpv?oc=5",
+      "source": "한국보험신문"
     }
   ]
 }
